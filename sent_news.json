@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/economy/12219702",
-    "https://www.mk.co.kr/news/economy/12219695",
-    "https://www.mk.co.kr/news/economy/12219671",
     "https://www.mk.co.kr/news/economy/12219672",
     "https://www.mk.co.kr/news/economy/12219669",
     "https://www.mk.co.kr/news/economy/12219668",
@@ -4999,7 +4996,10 @@
     "https://www.chosun.com/culture-life/book/2026/11/29/QTGYRL7VBJHP5ENSBJT6LHIHNE/",
     "https://www.chosun.com/national/people/2026/11/29/YFGHR5PNYNHQLANUIK5G3J5FRQ/",
     "https://www.chosun.com/jp/sports-jp/2026/11/29/EAR2AYWFMFAJLADKGO6JADCPVY/",
-    "https://www.chosun.com/jp/sports-jp/2026/11/29/NV5BPRJLJFBEPBQ7EFNFC74ZBY/"
+    "https://www.chosun.com/jp/sports-jp/2026/11/29/NV5BPRJLJFBEPBQ7EFNFC74ZBY/",
+    "https://www.chosun.com/sports/world-football/2026/11/29/GM3GIYLDGJSWMYZZMNTDOYRQGM/",
+    "https://www.chosun.com/jp/sports-jp/2026/11/29/ZX2I63HVUNHAJHFAUL5R2KQTUQ/",
+    "https://www.yna.co.kr/view/AKR20261129002600091"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "李대통령지지율359조작기소특검증시급락원인",
     "국회문턱넘은조작기소특검법靑내일아닌다음주국무회의상정예정",
     "靑조작기소특검법다음주국무회의상정1주일여유뒀다",
     "증시반대매매완화했지만폭탄돌리기우려도",
@@ -9031,7 +9030,8 @@
     "2022년거래절벽재현되나표영호가진단한금리인상기의부동산",
     "페루군용헬기코카재배구역에서추락8명사망",
     "페루군용헬기코카재배구역서추락8명사망",
-    "ai주급락에도美개미사자가계금융자산중주식비중최고"
+    "ai주급락에도美개미사자가계금융자산중주식비중최고",
+    "美la인근해상에규모50지진쓰나미위험은없어"
   ],
   "opinion_date": "2026-11-28",
   "seen_opinion_links": [
