@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261127123800001",
-    "https://www.yna.co.kr/view/AKR20261127123100704",
-    "https://www.yna.co.kr/view/AKR20261127122900051",
-    "https://www.yna.co.kr/view/AKR20261127119500030",
-    "https://www.yna.co.kr/view/AKR20261127121400065",
-    "https://www.yna.co.kr/view/AKR20261127122200083",
-    "https://www.yna.co.kr/view/AKR20261127114300055",
-    "https://www.yna.co.kr/view/AKR20261127118600054",
-    "https://www.yna.co.kr/view/AKR20261127117200053",
-    "https://www.yna.co.kr/view/AKR20261127122700008",
-    "https://www.yna.co.kr/view/AKR20261127114500017",
-    "https://www.yna.co.kr/view/AKR20261127122600008",
-    "https://www.yna.co.kr/view/AKR20261127122500008",
     "https://www.yna.co.kr/view/AKR20261127116800104",
     "https://www.yna.co.kr/view/AKR20261127120900371",
     "https://www.yna.co.kr/view/AKR20261127122400008",
@@ -4999,7 +4986,20 @@
     "https://www.mk.co.kr/news/realestate/12220203",
     "https://www.mk.co.kr/news/business/12220212",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866961&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233127"
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233127",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxYTY5dHA0OWJvUDlYZUhGUzB3TVRLSDFNclhkaUJoQ09ONHRVZXNfa0JRZFE2dERJY3ZNTjY0S3BCWTJUMDFMbWtrNTAzSGh6WWhHZHVNXzZUUjg?oc=5",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE4wS2lrZFBhSThxSi10WVpnZHlYLXJDdk1xTTdacVhVNXNTX2E4QklTZ0FoMXNaQWYwNkw5WkhxbTFic1R0R0F0SDN4amVSWkR2bzRrLVY0TmZBNkVQSmJ5THFsOC1aSnhUNGlhdVdnUmpxRXhxSGN30gF3QVVfeXFMTkdZby1mWnRLVlZ0Q25obzRPTVZaUy11YzBQSEgzRGJlSVVua0VnX2pYTXFkUjhDVVo5eDA3aW13TWREbWVkNHp1aENmY0MxcGRyV3JQMjc4ajFFb1RBSW1pT1ZGTjJXVjRJUGJ0ZFRTLWZvT05hRG8?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFAwcUg0dHI0eTdEV0MtZDR3TGFpREJNc2JtdnFuWk81QjZXVTk5SlA2MU9sWEJVZkVtUDBSSHlkQ1cyZlpuTHpzdkdZTEhQWlpSOHBWVkltWEZuQnR5cjUyZElCN1ZPWlVBMHBKT0ptTkdsaHlOUWtGa9IBeEFVX3lxTFBMVTdpc2x3ZkF2UVowSGdDaVZUTXZUWEVRRE1heU9TODY0SC0tTHlObGotdVpBZFN2RzNWUTRsdGpwbkZjaFlidmFSNWtqSDVld3hYbWgzTkEwaHNwOVN0WXA3eGVObmtoSXNKWW9Gc0RIcW4tV1RJNw?oc=5",
+    "https://www.chosun.com/economy/startup_story/2025/10/21/JRDENJFXKRHBPBU4JWOEMUT3EU/",
+    "https://www.chosun.com/international/international_general/2026/11/29/HFSDEODBMY3WKZRRMEYTINTFGA/",
+    "https://www.chosun.com/economy/startup_story/2026/04/21/CMOGWUC5DBEQ5M3KZBEJTFLHBY/",
+    "https://www.chosun.com/economy/startup_story/2026/10/02/Z4SNWLUS65GORIW6GM7VMDSZ6E/",
+    "https://www.chosun.com/sports/football/2026/11/29/MYZTSM3DMU3WKMRQMRQTQZLFHA/",
+    "https://www.chosun.com/jp/sports-jp/2026/11/29/INMQUNMCEFDTLKE3YREAOCXFSY/",
+    "https://www.newsis.com/view/NISX20261127_0003886826",
+    "https://www.newsis.com/view/NISX20261127_0003886629",
+    "https://www.newsis.com/view/NISX20261129_0003887328",
+    "https://www.mk.co.kr/news/business/12220214"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "日베트남정상회담핵심광물공급망안보협력가속",
     "헝가리경찰오르반전총리동생체포불법이주알선",
     "조작기소특검법에장외투쟁나선野與막말파티",
     "청와대조작기소특검법17일국무회의상정예정kbs뉴스",
@@ -9031,7 +9030,8 @@
     "대출규제중저가주택으로수요쏠리게하는부작용",
     "세부담금리인상에서울집값휘청상승장막내리나",
     "미국la인근해상규모50지진쓰나미위험없어ytn",
-    "닉슨하야이끈우드워드이란전쟁두고트럼프는역사상최악의대통령"
+    "닉슨하야이끈우드워드이란전쟁두고트럼프는역사상최악의대통령",
+    "美la인근해상에규모50지진공항천장마감재낙하"
   ],
   "opinion_date": "2026-11-28",
   "seen_opinion_links": [
