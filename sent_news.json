@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261127_0003886463",
-    "https://www.newsis.com/view/NISX20261127_0003886479",
-    "https://www.newsis.com/view/NISX20261127_0003886469",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233093",
-    "https://www.mk.co.kr/news/stock/12220218",
-    "https://www.mk.co.kr/news/stock/12219622",
     "https://www.mk.co.kr/news/realestate/12220203",
     "https://www.mk.co.kr/news/realestate/12219627",
     "https://www.mk.co.kr/news/realestate/12219590",
@@ -4999,7 +4993,13 @@
     "https://www.chosun.com/sports/world-football/2026/11/29/GFSTEZBUMUYWMZLCG4YDKZLDGU/",
     "https://www.chosun.com/sports/sports_general/2026/11/29/MU4DQN3EGNTDONBYGUYDCYLBMQ/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FdndlTm9vajRxXzk5QUpWVXY2Nld6T2NCZmlNWlI3aENHNV91RjFSaFprWEpWUjYwVlRNSEJnQi1iZHBRRmtMa05KQ0tTdnFVTUg4Tzl3?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868147&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868147&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9jdHJuNW1IaF9nZjVPZXdZcllsRjRsWWJMYVZQc1dmWVhLVktGMFhRY3U5VEQ2cDVLQzhGR0daWjlpQUZPRTdDYzEwNkpZQi14ZVdPODZiUXNsSkhCX2ZNeVVzVlpSYWg2ajhyeE5fMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rcUtWeFBrYUVoWlN3V3U1Uk5sRTV0cmNBeVlUMklZMVdHVU10aWtXVncwN183S3VzclBXUTkwaWJCbWg4X0tROFJOUVFNajZKdXR5X1hWMGdiN3pZNVE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261129003700098",
+    "https://www.yna.co.kr/view/AKR20261129003300083",
+    "https://www.newsis.com/view/NISX20261129_0003887327",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSaVdHR2hXUVkwUlFRRU45TkpfVzBQa0FUbWJwb09JRzBzVEd4NllsMjZfaWhoQktDbW9DbnZkM1Q4ZjFaSkFHRDIzOEhJaHhiWi1KcWZ1TEItTGRfU1E?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "증시반대매매완화했지만폭탄돌리기우려도",
     "튀르키예철강공장대형폭발화재로3명사망10명실종",
     "日베트남정상회담핵심광물공급망안보협력가속",
     "헝가리경찰오르반전총리동생체포불법이주알선",
@@ -9031,7 +9030,8 @@
     "ai주급락에도美개미사자가계금융자산중주식비중최고",
     "美la인근해상에규모50지진쓰나미위험은없어",
     "대출규제중저가주택으로수요쏠리게하는부작용",
-    "세부담금리인상에서울집값휘청상승장막내리나"
+    "세부담금리인상에서울집값휘청상승장막내리나",
+    "미국la인근해상규모50지진쓰나미위험없어ytn"
   ],
   "opinion_date": "2026-11-28",
   "seen_opinion_links": [
