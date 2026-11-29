@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261127_0003886302",
-    "https://www.hankyung.com/article/202611263471i",
-    "https://www.hankyung.com/article/202611262432i",
-    "https://www.hankyung.com/article/202611262410i",
-    "https://www.hankyung.com/article/202611262213i",
-    "https://www.mk.co.kr/news/business/12220016",
-    "https://www.mk.co.kr/news/business/12220052",
     "https://www.hankyung.com/article/2026112743767",
     "https://www.hankyung.com/article/202611274118i",
     "https://www.hankyung.com/article/202611274266i",
@@ -4999,7 +4992,14 @@
     "https://www.chosun.com/national/2026/11/30/ZRFLHB4TQ5EBTPTCEVZSRAZNYQ/",
     "https://www.chosun.com/jp/sports-jp/2026/11/30/7UNXMWSW3FHQXKUUWIESNGDJPM/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBidGE2NVlTRlBmQXZEM0d6M1QyX2Y1T0U4QnEzb081VHl1a3dHRjVxYnNqR3FlYXFfaTU2bmdzX0xYbUhlRGJYeGhJM2Z6eWpIRnVGa01B?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kTFhuOGdtRzA1ZXRpVmh5ZjNXZWZqS2VsWEZWbFlEVVA0LXc4X0RndmxwTndCdXZYUDRrQ1RWRzhYbkFabW04VHRGYUF4WC1yWlZmc0hibGJsS0k2WlE?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kTFhuOGdtRzA1ZXRpVmh5ZjNXZWZqS2VsWEZWbFlEVVA0LXc4X0RndmxwTndCdXZYUDRrQ1RWRzhYbkFabW04VHRGYUF4WC1yWlZmc0hibGJsS0k2WlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YSGlXY01raFpOZjRJdVVHZ09JQkRCRk9tc0E3dmUtX09KdkpKaUxOa3RRM2RDZmVJUk9BRzBMaG9mLTQ1SjM5MEFRTEpjRThVSnlEOVhOZVp1Slk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IQTRvcW9WX3FOQlF6cGhTbFAzeEZVTV9rbkNMWk1yWVlxT0xFbTdINVpOeE1aTWFUa3poUzFZcUFFR1h2VGxab1p0cDgweFZoUjF0Wk0zbW9uRHlLV0E?oc=5",
+    "https://www.yna.co.kr/view/AKR20261130001300071",
+    "https://www.chosun.com/sports/baseball/2026/11/30/GVSTONTCMRRDAMZVMZRTCYZVMY/",
+    "https://www.newsis.com/view/NISX20261127_0003886417",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868965&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868966&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "재정빨대논란추미애소방노조에서재정개선감사패",
-    "하나에어로다이내믹스공모가5700원확정11일까지청약",
     "투쟁은내삶의일부佛대선출마선언한유도영웅테디리네르",
     "한동훈조작기소특검은범죄단체파견돼조작하면감옥갈것중앙일보",
     "금감원부동산신탁사소송리스크관리강화지역주택조합업무개선추진",
@@ -9031,7 +9029,9 @@
     "기부금리베이트cj프레시웨이제재추진공정위업계전체로조사확대kbs뉴스",
     "중립국스위스무기수출규제완화국민투표통과종합",
     "네타냐후아이젠코트총리윤번제연정담판합의불발종합2보",
-    "중립국스위스무기수출규제완화국민투표통과ytn"
+    "중립국스위스무기수출규제완화국민투표통과ytn",
+    "네타냐후아이젠코트총리윤번제연정담판합의불발",
+    "중립국스위스무기수출규제완화국민투표통과"
   ],
   "opinion_date": "2026-11-29",
   "seen_opinion_links": [
