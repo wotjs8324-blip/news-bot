@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261128_0003887073",
-    "https://www.newsis.com/view/NISX20261128_0003887084",
-    "https://www.newsis.com/view/NISX20261128_0003887043",
-    "https://www.newsis.com/view/NISX20261128_0003887077",
-    "https://www.newsis.com/view/NISX20261128_0003887080",
-    "https://www.newsis.com/view/NISX20261128_0003887078",
-    "https://www.newsis.com/view/NISX20261128_0003887076",
     "https://www.newsis.com/view/NISX20261128_0003887079",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233411",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233410",
@@ -4999,7 +4992,14 @@
     "https://www.donga.com/news/Opinion/article/all/20261129/135111698/2",
     "https://www.donga.com/news/Opinion/article/all/20261129/135111707/2",
     "https://www.donga.com/news/Opinion/article/all/20261129/135111709/2",
-    "https://www.hankyung.com/article/2026112859797"
+    "https://www.hankyung.com/article/2026112859797",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hczNUMkJtZ05WWlFtdWJDeTRuQXFBSDZHN1RJVzhzVlQxM3lLWnJrbGZCcWZfcVJpTC03aERtWllRRkl0RWg5MXJRRWl1YWg0MU5xaFdpSVZkSkk?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Ocjl4OUk2M2hRM2FmVDNiQlg5QlVwM1AxNDh3R3NyUVI1SnQtbkhGVkpreVRqdVQ4SnpZVnlDUFJQdXE1dWs3WEdjWVl5OHptZW5yWjFBM1dJMHFnOFBhenJCQkRZdXFQSzh3NUo1cUI0WUdBSDNXTdIBeEFVX3lxTE5NZ2VYQS0xZm5kU3NzTnlROHFxa1ZjZXFhRGxVWFlLeHE2T1YwTFhIN2l0alFqQnZqVHl1bmdoLVBHbXVlTklJSG81aFZtTjFyT2NZdjQ2Q0Z4M012UXlXeVF4a3FPRzd3Yll1VUhKQm1mQjFhRFpXQg?oc=5",
+    "https://www.yna.co.kr/view/AKR20261129057500079",
+    "https://www.chosun.com/sports/world-football/2026/11/29/HBSGMOBXHAZDMYJSGIYGEMRUMM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/11/29/VSMPVSZCRVFXPCJQZ234DIX4NI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/11/29/ZA55X5M6QJDFDEE3EOMW23KNBI/",
+    "https://www.chosun.com/international/international_general/2026/11/29/HEZDMZBZMRRTAOJZGBRTAZJQGA/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "결국李대통령이옳았나내년서울집값하락전환전망나왔다ytn",
     "野조작기소특검이틀째靑시위與정치투쟁그만",
     "국고채금리대체로하락3년물장중연3639",
     "후보자지명후첫국무회의김종철참석필요",
@@ -9031,7 +9030,8 @@
     "이대통령이용철법무장관임명안재가mbc뉴스",
     "국힘경북서조작기소특검법규탄집회이재명끌어내리자mbc뉴스",
     "중립국스위스무기수출규제완화할듯국민투표찬성우세",
-    "이대통령조작기소특검임명기준종합적으로보고판단해야"
+    "이대통령조작기소특검임명기준종합적으로보고판단해야",
+    "중립국스위스무기수출규제완화전망국민투표찬성우세"
   ],
   "opinion_date": "2026-11-29",
   "seen_opinion_links": [
@@ -9083,5 +9083,9 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB0RjQ1S0U5Zk1tWGJudzdBMXU0UDFEYzBQcGEwU2RTM09DaG43aVNMSU5ESkYyaWJuZ05fMG1tUFlpRElYUGlsVlFSWVJYUnhtQkVHRGNlSQ?oc=5",
     "https://www.hankyung.com/article/2026112972251"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-11-29T14:30+00:00"
+    }
+  }
 }
