@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261128_0003887120",
-    "https://www.newsis.com/view/NISX20261128_0003887126",
-    "https://www.newsis.com/view/NISX20261128_0003887128",
-    "https://www.newsis.com/view/NISX20261128_0003887114",
     "https://www.newsis.com/view/NISX20261128_0003887125",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233416",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233415",
@@ -4999,7 +4995,11 @@
     "https://www.mk.co.kr/news/stock/12220033",
     "https://www.mk.co.kr/news/realestate/12220034",
     "https://www.mk.co.kr/news/it/12220685",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866507&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008866507&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.chosun.com/sports/baseball/2026/11/30/MMYTOYZXMZRTCOJQMI4TAMBSHA/",
+    "https://www.chosun.com/sports/world-football/2026/11/30/MYYTGNJZGNRWMOBXHEZGMYZWGI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/11/30/O4Q6X7VVTZE7XMYQH2WCBYPHQU/",
+    "https://www.chosun.com/jp/sports-jp/2026/11/30/OQ4I7IQNBBFLFAIOR3MJTAF7OQ/"
   ],
   "initialized_feeds": [
     "조선일보",
