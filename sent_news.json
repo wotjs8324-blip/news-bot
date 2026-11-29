@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134439HRt",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134428XmV",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134344Ezx",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134325LvW",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134258pKE",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134221aLN",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134152Lsc",
-    "https://www.yonhapnewstv.co.kr/news/MYH202611281341213dn",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128134019fQW",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261128133954rb9",
-    "https://www.yna.co.kr/view/AKR20261128027551065",
-    "https://www.yna.co.kr/view/AKR20261128027951003",
-    "https://www.yna.co.kr/view/AKR20261128031500007",
-    "https://www.chosun.com/national/2026/11/28/VS4BHRBMKJG5LHB2VQDAA7ZID4/",
     "https://www.chosun.com/entertainments/broadcast/2026/11/28/MVTGMMZXGJTGMNRQGQ4WMZJVMM/",
     "https://www.chosun.com/sports/football/2026/11/28/HA4DINBXG5RDKNTCGU4TKNBSGU/",
     "https://www.chosun.com/entertainments/broadcast/2026/11/28/GYZDMOJYMQ2TOMBQMJSTINRTGA/",
@@ -4999,7 +4985,21 @@
     "https://www.chosun.com/international/international_general/2026/11/30/GZVSAA4FNBDWNDM5SISXDM6VHY/",
     "https://www.chosun.com/culture-life/culture_general/2026/11/30/6D3IM2NOX5BIFIFD7B2HPTNJ7Q/",
     "https://www.chosun.com/culture-life/culture_general/2026/11/30/LBPU6RXKEZASJF4F6SOUBJPWGU/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ODRsbkZuWGZxRG1pRkFIb1V3T0NKQk5KOHhtVVFsc1pGYUpDSHFYVXAzWWVIX3ZyY1VQbllhRzctWjljMjVqdVBKdXpqWG1oQTFoMVBR?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03ODRsbkZuWGZxRG1pRkFIb1V3T0NKQk5KOHhtVVFsc1pGYUpDSHFYVXAzWWVIX3ZyY1VQbllhRzctWjljMjVqdVBKdXpqWG1oQTFoMVBR?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5WRGpyQmFjakpqR1VHS2diXzJVd3dCeEczV2xqMEdXR1lqWkd0ZVRBcGo5WXFZdlZUSG1xc1o3clctZ1pHV3lUYXd5X0dMalRTNlIxdEtsdjNudFl6MGxDcU1aVmVraUpFNFppQWxhNldCUTdYeFhRUDhB0gF6QVVfeXFMTlRTNVFtb3JPNHlQelhva1lDYW5IVlp5elVJcHJzbXRuQW0xLWhCbEFxMnFPOEZCa2d3RS1yYXpOdnFkY3NMY0p0d1U4ejhielM0bmdYMmwxWDFMal9WZDJOTG50cVdGeGVwZzFoWHBPX3JKdkN1dFJXMXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52MENVSmhRUGM3NGdUYTZxenAyOVlvZ2NVNEs3MnFJQnhma1E5bEk4cnBkRGZqTV9TaVhNVVVZWmM4X2E0d05JcTRpVVJNdHNWMUdfV25BdDAzQnhnZWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1UWUJmeGlBbGhWVTFYWkFDbVRGd0dMYWdUekZiQkFZTC1MSEpiNmhmV0Ffa2l3T2doX2oxOXByNFdRUVdZOU1jTWcyMElpQUdqd0xFMzRfWlNmM1c3bGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5HbEl0S3BicXhrUHZqbGtacUlHUFpwZjlDRFoxVnduWXVwNXp2VXpvd1JWTVZhM0dYd1ExWGdRclRjOURjWTZIX254dUhBclRLUW5veHFXRkpRZW9oQ0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uMUpZS2lfUWJiaTFuMGRRdmxGZmlva011RWFUT3YxemlTdTk5TGVqSmZkejA0YXRMYTl5QTVKa3R3N1BJeFFjZV9peGtjOXNVZUNidlEybWpGOG1VOFHSAWNBVV95cUxORXNyYVNPVENrdWQxSzZ6endseDhMdTZtRzNLc1NNSnYyTnV6Nm91ZkVpVkFReTdaY24tMndtN1JUTXZDa1B2My13MFZ4em5UUmRFNXBNejBsVEdRNXdWNUhIeTQ?oc=5",
+    "https://www.chosun.com/sports/world-football/2026/11/30/GY4DOMTFHBSTGYTGMVRWKNTDME/",
+    "https://www.chosun.com/entertainments/broadcast/2026/11/30/GE4TQZLCHBRWKY3FGFRWMMBXHA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/11/30/MUZWGYTCGYYWGNTFMU3WGYJTMI/",
+    "https://www.chosun.com/jp/sports-jp/2026/11/30/RFAPOJYJKVBHFNRDV4XG3JBNVQ/",
+    "https://www.mk.co.kr/news/economy/12220684",
+    "https://www.newsis.com/view/NISX20261127_0003886812",
+    "https://www.mk.co.kr/news/realestate/12220683",
+    "https://www.mk.co.kr/news/realestate/12220039",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxbGpfbFNsQXJtMHlSN1VSNmVXSThheWRjZFdxajVVd3BhamRLRFo0WFJHSDNvemJlSV83d3VNSjI2Zi1tX1RsRFBjZmd1LVdpMDh5eWV6VTZNUDQ?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "위기의프랑스유도영웅리네르대선출마선언책임다할것",
     "10월中수출352급증누적무역흑자1조달러돌파",
     "조현프랑스와외교장관회담우크라이나정세의견교환종합",
     "일본서또지진이번엔이바라키현앞바다서규모59채널a",
@@ -9031,7 +9030,8 @@
     "서울집값상승전망1년4개월만에꺾여",
     "稅부담에상위50개아파트46개월래최대폭하락",
     "공시가올해만큼33상승하면원베일리내년보유세4544만원",
-    "이란전9개월째리알달러환율300만돌파美제재외화차단영향"
+    "이란전9개월째리알달러환율300만돌파美제재외화차단영향",
+    "기부금리베이트cj프레시웨이제재추진공정위업계전체로조사확대kbs뉴스"
   ],
   "opinion_date": "2026-11-29",
   "seen_opinion_links": [
