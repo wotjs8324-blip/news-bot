@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261128_0003887079",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233411",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233410",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233409",
-    "https://www.mk.co.kr/news/realestate/12220003",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233265",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jV1BySUJBVjA4cUt0V190NW9SRlVhRTRFVkp2UEk0MTRraFltNHlkZWI5MWVJUU5XS09tZEp5UWNvWWJOelM2THVsZjBUZ0ZIY2RVVmRWUm8yajQtYlNLWF91M2pCUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKQThwbjhza3l2WnYxSjJPbnpFVXNKLUZBdkswTVd4ODk5UnlRTlNyMnZySjZGUkVYSWRFaUdocmxOTWFwT2R2enF0bDRWWFRfVml5ZnFiVl8zMnNUS016LXFwWDkxdw?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5naUZqU3VKamUxa0gzLTNYSFNCeUZHZzVCMUM1QzJtWHpMY09sNlBzSm9wSWQxNldBY3JtTmc4NlJWOENjaWkzdVZVbkhDSmpiYWN4dkVaTXBqVVFHaS04R0gyc2hKY3o5b3V4Zi10cw?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFB4X0poWk92YmR3MHFyTUNEblFqRDFVQ2RyeXpRYjl1MkVJcFVqMGxNLWhscGlsQ1lPd0FkUlhpRV9pcTBiOEJBTnQ4TzZWR2owcC1uZTR3dVZ3Mk1tQ21hbDhEMWpRZDhfLXpva2lsNA?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBxNmVURXA2OHRxeVpvX0RJMXc2bXdHcFFadDdoTzQxdUs4TXpCMTA0LV9uS0hiYldaQkJZSURzS1kxNW9wVnJZdEd0SEQzcm1LT0hLaUNlMmNfWUpaSEExUWV3TnI1clYyUzR2YU9hYw?oc=5",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFB0ZjJRcXlLT1FoWDEwMm9mbzhtVzh3akMtVmV1cmVsTzFtQTJmRVFkS0xPdjI4OEtNTlNCeU9uTld2TDdMVGpJSW1VTlVDcVM5bG0taW1xd25ydVZSZzROVXdxVjBlMEtPYzNRQ0RCVQ?oc=5",
@@ -4999,7 +4990,16 @@
     "https://www.chosun.com/sports/world-football/2026/11/29/HBSGMOBXHAZDMYJSGIYGEMRUMM/",
     "https://www.chosun.com/jp/culture-life-jp/2026/11/29/VSMPVSZCRVFXPCJQZ234DIX4NI/",
     "https://www.chosun.com/jp/culture-life-jp/2026/11/29/ZA55X5M6QJDFDEE3EOMW23KNBI/",
-    "https://www.chosun.com/international/international_general/2026/11/29/HEZDMZBZMRRTAOJZGBRTAZJQGA/"
+    "https://www.chosun.com/international/international_general/2026/11/29/HEZDMZBZMRRTAOJZGBRTAZJQGA/",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWWHZPLTg4RVVxa2ZoWHUxWG0tUnk1cjYxb2pQc3dQSmhlQ25jdE9xMFBfMnFyT2xyenVZTGNMU3l2S0VjdFBWbExPSXBEbDN6RWNhN0tKczV4djg?oc=5",
+    "https://www.chosun.com/opinion/specialist_column/2026/11/29/4DZYTTGL7RDENPLGVO3XKY75BQ/",
+    "https://www.chosun.com/opinion/specialist_column/2026/11/29/QAB32PA3BRCPVHOSCKJVEMGA5Q/",
+    "https://www.chosun.com/opinion/contribution/2026/11/29/IYNHWU6U6FEJRDF437UTS456OU/",
+    "https://www.chosun.com/entertainments/broadcast/2026/11/29/GUYGGNTDHA3WGMBRG4ZWEZLFGI/",
+    "https://www.chosun.com/entertainments/broadcast/2026/11/29/MIYTSYZVMUYTENLDHFQTIMJXGI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/11/29/4VWEOSIZAZCMPCIVUCTB6GHRJU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868953&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261129_0003887865"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9086,6 +9086,18 @@
   "feed_health": {
     "동아일보": {
       "failing_since": "2026-11-29T14:30+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-11-29T14:45+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-11-29T14:45+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-11-29T14:45+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-11-29T14:45+00:00"
     }
   }
 }
