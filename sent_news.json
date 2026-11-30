@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Economy/article/all/20261130/135113511/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869580&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869576&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869575&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869574&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869573&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869571&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869559&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4994,12 @@
     "https://www.donga.com/news/Inter/article/all/20261201/135119220/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870894&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261201_0003889675",
-    "https://www.newsis.com/view/NISX20261201_0003889672"
+    "https://www.newsis.com/view/NISX20261201_0003889672",
+    "https://www.yna.co.kr/view/AKR20261201002600099",
+    "https://www.yna.co.kr/view/AKR20261201002800083",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03WU9CSlpPRGkzd2l6LTk3Vk43blcyeWtITzlfdkotdk5DZ0djSThTeU95bXQzNUcxYlZzZ3dnblI0Q0lsUUhqb2t3b0ZIdTltUzZMdWR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QzdBT1ZJakYwdTdoc0dROGNQLUJ3NkFtZkJEZkg0cnI5ZE1OOXpIMTJ1aDJoNUs0SElERmNWa1M4c21BQUdva3c1M2FBRzNIdVVLRjFR?oc=5",
+    "https://www.yna.co.kr/view/AKR20261201002700082"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "순천향대한국타이어현직자초청특강모빌리티분야실무역량강화",
     "가계대출한달새64조원늘었다주담대신용대출증가",
     "국회서표류중인의무공개매수제여야합의안두고갑론을박",
     "세제개편논의에범여권들썩실거주우대해야",
@@ -9031,7 +9030,8 @@
     "예산안시한d1미래기금여야합의난항",
     "조작기소특검에이임성임명이해충돌논란은지속",
     "에르도안최대정적옥중벨기에대학학위대선출마길열리나",
-    "美의회장악민주당내일상원대표선출슈머체제기로"
+    "美의회장악민주당내일상원대표선출슈머체제기로",
+    "폴란드낙태규제완화무산우파대통령거부권행사"
   ],
   "opinion_date": "2026-11-30",
   "seen_opinion_links": [
