@@ -1,24 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/money/2026/11/28/2TFSKMPKSFG47AXG6J57TSURUU/",
-    "https://www.chosun.com/international/europe/2026/11/28/6WVGG6FRWRFSPI5W6CK7TWWNW4/",
-    "https://www.chosun.com/politics/blue_house/2026/11/28/MQ3Z6L7NLJDTZM6MJYGUAA5FO4/",
-    "https://www.chosun.com/politics/politics_general/2026/11/28/PSITZZEBFRH4PMO72CRWANBN5A/",
-    "https://www.chosun.com/politics/politics_general/2026/11/28/QOKXLTSFHVGQRAXXTMANMUFOSM/",
-    "https://www.chosun.com/sports/world-baseball/2026/11/28/6IL5BSUAXNHINK37EWDZI2AKO4/",
-    "https://www.chosun.com/international/international_general/2026/11/30/GE2WGNJYHA2WEOBYG5RDCZLGGU/",
-    "https://www.chosun.com/economy/economy_general/2026/11/30/GMYDGNBWHAYWCOJYMMYWGMRVMU/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMVFHVzhxMjhpM2FlT0Q1MUtLT2xlUkVDd3Uya3JLYk5DUnlFWkRRenBuOVdoY0ZSWmJCTTZWNjBRaXpqZmNEcVN1MlRJN3NubnNkYjdR?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iR1VCNzdMMkhOeDhCTUtzbXYzVmpqLUJ5Qnd0YmNJUDctRU1iMDdBY2FtRnFxQ2NlOXFMem9NQmg5SW9iVF9qT1BfNGZILUNueGpvMUVn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03WU9CSlpPRGkzd2l6LTk3Vk43blcyeWtITzlfdkotdk5DZ0djSThTeU95bXQzNUcxYlZzZ3dnblI0Q0lsUUhqb2t3b0ZIdTltUzZMdWR3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UTThWcWpiVTllRXhFemRTN1B3bWxRU1FVeTNILWd6M2VtRmVTOHNoLTd1OXpYNXctWWV3UUhGLVZwa3FNMkJJay0yUHktUlJWVV9CdlVR?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE43QzdBT1ZJakYwdTdoc0dROGNQLUJ3NkFtZkJEZkg0cnI5ZE1OOXpIMTJ1aDJoNUs0SElERmNWa1M4c21BQUdva3c1M2FBRzNIdVVLRjFR?oc=5",
-    "https://www.donga.com/news/Society/article/all/20261130/135113592/1",
-    "https://www.donga.com/news/Inter/article/all/20261130/135113584/1",
-    "https://www.donga.com/news/Culture/article/all/20261130/135113574/1",
-    "https://www.donga.com/news/Politics/article/all/20261130/135113567/1",
-    "https://www.donga.com/news/Entertainment/article/all/20261130/135113563/1",
-    "https://www.donga.com/news/Economy/article/all/20261130/135113554/1",
     "https://www.donga.com/news/Economy/article/all/20261130/135113511/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869580&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869576&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4980,26 @@
     "https://www.newsis.com/view/NISX20261130_0003888409",
     "https://www.newsis.com/view/NISX20261201_0003889674",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233814",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233813"
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233813",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261201030458fMc",
+    "https://www.chosun.com/medical/2026/12/01/UKXWJOCB7BHH3CUUDRR42C6HOM/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/01/FVNJ5QI3EFFHVKP632XJSGY7RE/",
+    "https://www.chosun.com/national/2026/12/01/PSEP7IEUJ5AVVLHD72TZJLYFHA/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/01/DLELLC53CZC3VN743LGH3FW624/",
+    "https://www.chosun.com/culture-life/book/2026/12/01/DYQWHZ2TMFHCXJEYDBHMJI2O4I/",
+    "https://www.chosun.com/national/education/2026/12/01/PXIZ6IOCGRGL3EM65K4Q6PWJ4A/",
+    "https://www.chosun.com/culture-life/music_concert/2026/12/01/4VBC2PJH4FHKFOH3HICEJ73P24/",
+    "https://www.chosun.com/international/china/2026/12/01/HGRSWHJJ6JARLPYJF2HXUGHGXU/",
+    "https://www.chosun.com/politics/politics_general/2026/12/01/6DH7DJK4MRCJNHYUAWVKHLCBRE/",
+    "https://www.chosun.com/international/japan/2026/12/01/X5MOCFONUBHTPHBHBOAD5MUAHQ/",
+    "https://www.chosun.com/economy/stock-finance/2026/12/01/XRMR4VGTD5DCZLOROJ2BVGFEGU/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MSWdzTDlFdllOYXFOZklsaUlYcnJWQ2NJU0pCUGw1OC1PZWhFaW5DVzdjZHhtbE04TEFwVi1qRUhWZ21abXVfZDdpVnZuMVJyeHVMZlNR?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoSngzV2ZZY2pvcG52UTJ6NlZ1NW1MMS15enFfNElCY0VEU0x0WWF2amFvZk41cXRPVkFLbk14dUxNVUxsdmI0RTZLZ1dxZjRMTGxvRFVn?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MVW1mR21HOFpYWTVkc1czcUNrV3pkYzJ5RGxOc0RpMzBERkxobzNNYnhxc3NMMGZnZ2JySFdiUVhsRWF4X0VEcWVzdTlGM0dxSHJ6aDFR?oc=5",
+    "https://www.donga.com/news/Inter/article/all/20261201/135119220/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870894&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261201_0003889675",
+    "https://www.newsis.com/view/NISX20261201_0003889672"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피2상승삼전닉스도오름폭키워ytn",
     "순천향대한국타이어현직자초청특강모빌리티분야실무역량강화",
     "가계대출한달새64조원늘었다주담대신용대출증가",
     "국회서표류중인의무공개매수제여야합의안두고갑론을박",
@@ -9031,7 +9030,8 @@
     "與내전격화지지율최저탄핵연대선속도조절론",
     "예산안시한d1미래기금여야합의난항",
     "조작기소특검에이임성임명이해충돌논란은지속",
-    "에르도안최대정적옥중벨기에대학학위대선출마길열리나"
+    "에르도안최대정적옥중벨기에대학학위대선출마길열리나",
+    "美의회장악민주당내일상원대표선출슈머체제기로"
   ],
   "opinion_date": "2026-11-30",
   "seen_opinion_links": [
