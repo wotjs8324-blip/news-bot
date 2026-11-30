@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869284&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869541&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12221446",
-    "https://www.mk.co.kr/news/society/12221453",
-    "https://www.mk.co.kr/news/society/12221449",
-    "https://www.mk.co.kr/news/sports/12221447",
-    "https://www.newsis.com/view/NISX20261130_0003888371",
-    "https://www.newsis.com/view/NISX20261130_0003888503",
-    "https://www.newsis.com/view/NISX20261130_0003888459",
-    "https://www.newsis.com/view/NISX20261130_0003888497",
-    "https://www.newsis.com/view/NISX20261130_0003888495",
     "https://www.newsis.com/view/NISX20261130_0003888500",
     "https://www.newsis.com/view/NISX20261130_0003888492",
     "https://www.newsis.com/view/NISX20261130_0003888488",
@@ -4999,7 +4988,18 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870899&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870898&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869575&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qbS1oWXpxQllYdlYtdHAxM19mclFzMk81eGl4aUE4T0ZZVXQ5YlkyRjdkTjd1SkFxWEM5WnpkTHFQZElsbTJGM2xZZVpIaklTaXRRbzZnMVJyQ1A4SDZ1bk90YVA0UWVBRHNaQWM1ekhPSTg10gF0QVVfeXFMUE1PVGNpZzYyM2Vvb0RHdUU3dUN2bXo5ay01bU51b3pfOVdiWlVGbFExNTBxel9LamRKZ3BRbmxjY0JYSXpNSTk5T2NRRXBwN3FmOE5JamNqSHM3TkJ1N2tPWGt2Y1FkU3U1U3dSVHBFbVpyMms?oc=5"
+    "https://news.google.com/rss/articles/CBMidEFVX3lxTE9qbS1oWXpxQllYdlYtdHAxM19mclFzMk81eGl4aUE4T0ZZVXQ5YlkyRjdkTjd1SkFxWEM5WnpkTHFQZElsbTJGM2xZZVpIaklTaXRRbzZnMVJyQ1A4SDZ1bk90YVA0UWVBRHNaQWM1ekhPSTg10gF0QVVfeXFMUE1PVGNpZzYyM2Vvb0RHdUU3dUN2bXo5ay01bU51b3pfOVdiWlVGbFExNTBxel9LamRKZ3BRbmxjY0JYSXpNSTk5T2NRRXBwN3FmOE5JamNqSHM3TkJ1N2tPWGt2Y1FkU3U1U3dSVHBFbVpyMms?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nR1FqZ0tfWmFVTjZRYThoYmUxUnBIM3BEZDFPb0VmT3pXakVrNm1UTU1DOXVrQTQzOFZXUzNQelBUYTNqbDNuc2t5LVdSeXNCQUdlTEx5cEhJLWdodFB3b2pQLVNMQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCbnpOdkctbkNDNV9TOVE5M2duaC1nNWZzUXVVRzIzb0lnMmdiY0ctZVoxWVJXYmN1VFJGRGN4X3REV002UV9Sb3ZtMEJoZjZKT2RBS3BFYzNzcFpHU013NTZMSEpDVEZ2RURqNC1LclI2VEJHdmNjNNIBeEFVX3lxTE45MGFrbGctNUxGdFRRTGUxUnVWS3RtZzZhcHYyNEVzZ0VVMmM3UkY4UmVBbG4yVGExWHN0M3U1WDUtdE1PSm9hU2hzU2R3M3lkNDZhUlVDZkt4REZUOFlCWDloTkhMY2NMeVFmeHJON3RWQTBmcXN0NA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90cklLa18zMzBSVmhQbm1oVkhjOTlsZnkwY040Q1hUeXZ2VDFpRUhVVXAzaFFYM1RDSHp0RDdCTV90b1hWb3JlZk9CdXBFOTNqZTkxRHB3R3Y5MW5PSkE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261201003000071",
+    "https://www.yna.co.kr/view/AKR20261201002900087",
+    "https://www.yna.co.kr/view/AKR20261201002851083",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5YTUdoOFJhY21oWUtGOWJlck4tTy1FMFNIZmptd3dQcDJnb3lQc0FYWWtiN19PWVY3bWcwcXA3ZE80QzVQZXFCVWpHTWtkRGhMRTVMbFFn?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9qNU5aU0lfZk9xYWhlY0NyRHhLZDV5NFRucWIweW1wWnFGRlY1cTZmTkVHM1U4MHRZUnhuMGQzbi1ITWVGR00tQ0g4TENDTkt5c1NsTzlB?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869393&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008869392&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261201_0003889677"
   ],
   "initialized_feeds": [
     "조선일보",
