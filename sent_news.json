@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/startup_story/2026/08/25/T4C3KRQTQBGFTOH6GESCUUISIU/",
-    "https://www.chosun.com/economy/startup_story/2026/11/18/YXAOV77UXZAVHKTSTQQNNTSM74/",
-    "https://www.chosun.com/economy/startup_story/2026/09/16/XIVM4D4L7JENVBGS2W7W6IF7TU/",
-    "https://www.chosun.com/economy/startup_story/2026/06/10/66OLUDXFQBDKNIRU7XIKAN7GAY/",
-    "https://www.chosun.com/sports/baseball/2026/11/30/GM2TAZBXMNRGGM3EGI3TOMBTHE/",
-    "https://www.chosun.com/economy/stock-finance/2026/11/30/HFRWCOLDGAZDQNBRHEZDAZJYGI/",
     "https://www.chosun.com/economy/money/2026/11/28/2TFSKMPKSFG47AXG6J57TSURUU/",
     "https://www.chosun.com/international/europe/2026/11/28/6WVGG6FRWRFSPI5W6CK7TWWNW4/",
     "https://www.chosun.com/politics/blue_house/2026/11/28/MQ3Z6L7NLJDTZM6MJYGUAA5FO4/",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yTjFwZmRPZ18wSE9zdTNwOVVHSnl1Qktqei01ZDhpbzBFcVZJZU5DRDZhcGQyWkx2b28xY0pRa0l3VWhWYnREUzRhU3N6Nlh4V2ljNDVkODU5UjhqaE5USEJxZFlEMW9JWExNQVMtTDdZX0tQQ1VXcNIBeEFVX3lxTE1OcC1QY05oWlJtX0Q0Y2pCY0lrSjBoU2J6ZFNORnYtQzR0ZUptZ0RsckVFVUhKcmx2bnJmc29Gck5NSUJsRlBQdFdJX1I0YjhFOW5MNUR2MDhSTjJGdk1wSzl0SjFpVHlaeHNOazFfZVRya0tPeUVmbw?oc=5",
     "https://www.yna.co.kr/view/AKR20261201002300071",
     "https://www.chosun.com/jp/sports-jp/2026/12/01/D3UX3KEUGZGOJPO53VQFOLZSA4/",
-    "https://www.newsis.com/view/NISX20261201_0003889671"
+    "https://www.newsis.com/view/NISX20261201_0003889671",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Kc1U4aG9oa1RWZG04ZnJzOTVnZkx5SWxlMjlDMkRJMmxRMURfa0dvdDdiR0NEeHVSRGpKMkJIMTh2bjJOLVhuZ1lZcWxBelcyRDYxcWZScTNCUXZYdjY4TDFNeEhoUQ?oc=5",
+    "https://www.newsis.com/view/NISX20261130_0003889009",
+    "https://www.newsis.com/view/NISX20261130_0003888409",
+    "https://www.newsis.com/view/NISX20261201_0003889674",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233814",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233813"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9084,9 +9084,5 @@
     "https://www.hankyung.com/article/2026112972251",
     "https://www.hankyung.com/article/2026113098751"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-11-30T17:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
