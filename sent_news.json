@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/politics/north_korea/2021/03/23/4ISPU5E73BH3RPIQMPDH4VILBQ/",
-    "https://www.chosun.com/politics/politics_general/2026/11/28/PJS74HUSZZEG3FE7RG2M3DUWKM/",
-    "https://www.chosun.com/economy/money/2026/11/28/35KRYMJUWZD7HNESBUB2S6ZTNY/",
-    "https://www.chosun.com/politics/politics_general/2026/11/28/FPZWV3EGTNDDRI35TLMXXPRLCU/",
-    "https://www.chosun.com/economy/industry-company/2026/11/30/GI3DCNDCMU4TMMZZGI4GKMLFGE/",
     "https://www.chosun.com/economy/startup_story/2026/08/25/T4C3KRQTQBGFTOH6GESCUUISIU/",
     "https://www.chosun.com/economy/startup_story/2026/11/18/YXAOV77UXZAVHKTSTQQNNTSM74/",
     "https://www.chosun.com/economy/startup_story/2026/09/16/XIVM4D4L7JENVBGS2W7W6IF7TU/",
@@ -4999,7 +4994,12 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PYWJDeEZIRkdGV0EwN0dBUDJScmtjZExpQVZkYmN3ckZQbXkxRUo4Tl94cmltQ0VEcV9RNWl1ZGk4TVh1anRMQmtKUmdhVU5QMHhTd1ktUGJxdHk0Z3c?oc=5",
     "https://www.yonhapnewstv.co.kr/news/AKR20261201022533YpN",
     "https://www.yna.co.kr/view/AKR20261201001251004",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9USEpZX2k5cVVYR3E4dVVCQjY3eWFTbUdqcmNjQU11aEZzVnpQZFVCLWg1OThqa1BBLWc0NV9wODFxVE1pOVFwVnNKZ2RKcnlEQ0dpTTJR?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9USEpZX2k5cVVYR3E4dVVCQjY3eWFTbUdqcmNjQU11aEZzVnpQZFVCLWg1OThqa1BBLWc0NV9wODFxVE1pOVFwVnNKZ2RKcnlEQ0dpTTJR?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9IbFdPN2tVMVRZZVlfb05CVFVrVm5vZEJSNEd6WmlZWkJ1Qlp4Yk9ORnRVZDFWZzhQNC1JbklUVEwyQTJWaEN5TDZZMlZoZGtqSHdnQzU1a2ZrRHM?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9yTjFwZmRPZ18wSE9zdTNwOVVHSnl1Qktqei01ZDhpbzBFcVZJZU5DRDZhcGQyWkx2b28xY0pRa0l3VWhWYnREUzRhU3N6Nlh4V2ljNDVkODU5UjhqaE5USEJxZFlEMW9JWExNQVMtTDdZX0tQQ1VXcNIBeEFVX3lxTE1OcC1QY05oWlJtX0Q0Y2pCY0lrSjBoU2J6ZFNORnYtQzR0ZUptZ0RsckVFVUhKcmx2bnJmc29Gck5NSUJsRlBQdFdJX1I0YjhFOW5MNUR2MDhSTjJGdk1wSzl0SjFpVHlaeHNOazFfZVRya0tPeUVmbw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261201002300071",
+    "https://www.chosun.com/jp/sports-jp/2026/12/01/D3UX3KEUGZGOJPO53VQFOLZSA4/",
+    "https://www.newsis.com/view/NISX20261201_0003889671"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9084,5 +9084,9 @@
     "https://www.hankyung.com/article/2026112972251",
     "https://www.hankyung.com/article/2026113098751"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-11-30T17:45+00:00"
+    }
+  }
 }
