@@ -1,22 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/special/boutique/boutique-living/2026/12/01/45ZLIAFB3FGK7ALPL35LJQCDTA/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/01/MZSDCMRUMU3GMNJQMI2DCNDEG4/",
-    "https://www.chosun.com/economy/economy_general/2026/12/01/GNTDSZRUGU3WKMDFMIZGINBZGA/",
-    "https://www.chosun.com/sports/sports_general/2026/12/01/MI2WCZRTG42WMNZWMIZWCOLCHE/",
-    "https://www.chosun.com/economy/economy_general/2026/12/01/GEYDGNLFME2TKNZRMZSTGZTEHA/",
-    "https://www.chosun.com/economy/real_estate/2026/12/01/MBK2AZ2IHJEWJLKVWSYIWVIEEQ/",
-    "https://www.chosun.com/economy/real_estate/2026/12/01/MJRDEOBXGBSDMYZZGZRGEOJYG4/",
-    "https://www.chosun.com/economy/real_estate/2026/12/01/HE2DSYJTGUYTKYRUHE2TQNBQMM/",
-    "https://www.chosun.com/economy/real_estate/2026/12/01/GU3TSZLDGY4TCMJWGM2DCNZQHA/",
-    "https://www.chosun.com/economy/real_estate/2026/12/01/MRRGEMLEMZRDOYRXGY2TOYJSGE/",
-    "https://www.chosun.com/entertainments/music/2026/12/01/MY4TKZDFGYZTGMTEGNSTKZTEHE/",
-    "https://www.chosun.com/economy/tech_it/2026/12/01/MYZDIMDBGY3TIYTGHFSWIM3EMQ/",
-    "https://www.chosun.com/economy/stock-finance/2026/12/01/NJ7WPP22TFHKZBFVAZF5TDDGKA/",
-    "https://www.chosun.com/economy/market_trend/2026/12/01/MUZDMOJTMEYDOYLFGMZWKMDDGA/",
-    "https://www.chosun.com/economy/realty/realestate_industry/2026/12/01/MI3GIMRVGJRWEOJVGNSTINJSMU/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05RUdCc0Z2MlBvaGJBTE1CUmhwM3dwanNiYl9YQUxyUGgyclJ1UmFUcHJYZEFtclQ1alkzdWZmVWRiMWtrbGtUVjlaSXMzbWhqVWZ5U0NR?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zdzZQcGtyY2VqeWxvVDk1M1dLUzQxYk5IekpFWldHVko2dG9xYTBNYldrcGZlaV9nZ3R6a0JWV1k2VWt2SjFvU0RjOEt0MWZzVEFleU1n?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0tLUR1aWlvZXhBdVF3X2Y5Q1F0cURyT2ducTNHSlhHeUVQUkIzNTVXN0ZrUzdzNXNsSnAydlI5WXllTGd4aVJzVFBXZGd0SzJzeHRZaEF3?oc=5",
     "https://www.donga.com/news/Society/article/all/20261201/135121063/1",
     "https://www.donga.com/news/Economy/article/all/20261201/135121058/1",
@@ -4999,7 +4982,24 @@
     "https://www.mk.co.kr/news/realestate/12222531",
     "https://www.mk.co.kr/news/realestate/12222527",
     "https://www.mk.co.kr/news/realestate/12222336",
-    "https://www.newsis.com/view/NISX20261201_0003891337"
+    "https://www.newsis.com/view/NISX20261201_0003891337",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261202051150JAV",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261201163204xnV",
+    "https://www.yonhapnewstv.co.kr/news/AKR202612011424145gn",
+    "https://www.yna.co.kr/view/AKR20261202006900017",
+    "https://www.yna.co.kr/view/AKR20261202007700071",
+    "https://www.yna.co.kr/view/AKR20261201170200001",
+    "https://www.yna.co.kr/view/AKR20261201175400001",
+    "https://www.yna.co.kr/view/AKR20261201188500001",
+    "https://www.yna.co.kr/view/AKR20261201188400001",
+    "https://www.chosun.com/economy/startup_story/2026/06/10/66OLUDXFQBDKNIRU7XIKAN7GAY/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/02/ME2DOYRSMY4DKZBVMYZGEMJTGQ/",
+    "https://www.newsis.com/view/NISX20261201_0003891343",
+    "https://www.newsis.com/view/NISX20261201_0003891233",
+    "https://www.newsis.com/view/NISX20261201_0003890039",
+    "https://www.newsis.com/view/NISX20261201_0003891084",
+    "https://www.yna.co.kr/view/AKR20261201159700001",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RaGdKODV0ZVk4d3VPMzdJLWVtOUs4VnRwek5lQkhLVWFxbEMxYTYxR01JN3F4WGQ3b0pQNENWSFUwRTRSWkxSUU1MWWVVejdYWnBLampobWszeXcxQjd3RTd5QnY0WXVITXQ4?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "11월서울경기주택사업자경기전망큰폭하락",
     "美연준내년금리결정fomc는7번만10월엔전략논의집중",
     "한강벨트아파트매매가상승폭확대강남3구용산구하락",
     "서울아파트매물쌓이는데거래는실종집값하락신호일까",
@@ -9031,7 +9030,8 @@
     "미중정상회담앞두고김정은환대시진핑주도권확보노림수",
     "20년뒤원금의두배반확정내연금계좌에국채담아볼까",
     "李고금리파장최소화생활비부담완화주문",
-    "예산안처리시한d0합의못이룬여야막판타결가능할까"
+    "예산안처리시한d0합의못이룬여야막판타결가능할까",
+    "국힘오늘서울공소청앞에서조작기소특검규탄대회"
   ],
   "opinion_date": "2026-12-01",
   "seen_opinion_links": [
