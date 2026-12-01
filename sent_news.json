@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/People/article/all/20261201/135120667/1",
-    "https://www.donga.com/news/Politics/article/all/20261201/135120695/1",
-    "https://www.donga.com/news/Society/article/all/20261201/135120699/1",
-    "https://www.donga.com/news/Economy/article/all/20261201/135120696/1",
-    "https://www.donga.com/news/Society/article/all/20261201/135120668/1",
     "https://www.donga.com/news/Politics/article/all/20261201/135120604/2",
     "https://www.donga.com/news/Politics/article/all/20261201/135120630/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008871622&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4994,12 @@
     "https://www.chosun.com/medical/2026/12/02/BHBLAY6GPBE4XF3TFPSWFNA2HM/",
     "https://www.chosun.com/economy/real_estate/2026/12/02/PCIODWMGYVDZZO4UZW5X5DBJFI/",
     "https://www.chosun.com/national/court_law/2026/12/02/LOGHVUP3MBAI5J7UVFEW47YNQA/",
-    "https://www.newsis.com/view/NISX20261202_0003891551"
+    "https://www.newsis.com/view/NISX20261202_0003891551",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE81bUkwcEh2cER2UTZ2WXFIdDZoVlVicHpWcHl4NGNrNUdJR0pxYzhDUWFiNkstdGplSjJaeEpjR2dzRnV1emJBX0RwblZoSV9fMGJLRzhSdU5uN3V4alVtMGhPVWFqeU1FY1NCd3dzWHJEWVVpV2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xOVU4Yl95blhCZzIyN3gzU0NaREFhUEhOXy1KaW54ODdQdmlXWk96dlhkOXdjXzhkQTVzZGtvRV93Z0RzVWphc2ZPSnlBLXJZQjFrSV9sZWtrMlN4VWc?oc=5",
+    "https://www.chosun.com/jp/economy-jp/2026/12/02/EMKJIDYIVBCILNQMBLQGDAKMME/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPRDV2M3BnWWw4YUhMZ2pERkJ3S2V3YUhYOV82UWJJemkyOFRxdlYxRHFUUGRzcGxzVXV4Q0loZGd3VlRJdHR5R0VCc0czaE83d3pMR0hn?oc=5",
+    "https://www.newsis.com/view/NISX20261201_0003890956"
   ],
   "initialized_feeds": [
     "조선일보",
