@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261201047400017",
-    "https://www.yna.co.kr/view/AKR20261201077400005",
-    "https://www.yna.co.kr/view/AKR20261201052900017",
-    "https://www.yna.co.kr/view/AKR20261201077800051",
-    "https://www.yna.co.kr/view/AKR20261201063500030",
-    "https://www.yna.co.kr/view/AKR20261201076700001",
     "https://www.yna.co.kr/view/AKR20261201071400017",
     "https://www.yna.co.kr/view/AKR20261201076400005",
     "https://www.yna.co.kr/view/AKR20261201074600002",
@@ -4999,7 +4993,13 @@
     "https://www.chosun.com/jp/sports-jp/2026/12/02/23D46WM365HULAGHWFWGP47ITY/",
     "https://www.chosun.com/jp/economy-jp/2026/12/02/FZX3IIZG6FBVJL36OGTTTSDZBU/",
     "https://www.newsis.com/view/NISX20261202_0003891548",
-    "https://www.yna.co.kr/view/AKR20261202003800079"
+    "https://www.yna.co.kr/view/AKR20261202003800079",
+    "https://www.yna.co.kr/view/AKR20261202004200071",
+    "https://www.yna.co.kr/view/AKR20261202004000087",
+    "https://www.chosun.com/sports/world-baseball/2026/12/02/MM3DANRQGRSGMZJRMEZTMODFHE/",
+    "https://www.chosun.com/international/international_general/2026/12/02/MY4TGNDGGRRDENZVMVSWMMZYME/",
+    "https://www.chosun.com/sports/baseball/2026/12/02/GA4GGZTCGNRTSN3BMY2TONTCMM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/02/FFSAPCOQURDDFOSVDRZRIN4GTQ/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9085,9 +9085,5 @@
     "https://www.hankyung.com/article/2026113098751",
     "https://www.hankyung.com/article/2026113098861"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-01T17:15+00:00"
-    }
-  }
+  "feed_health": {}
 }
