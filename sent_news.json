@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261201_0003890162",
-    "https://www.newsis.com/view/NISX20261201_0003890092",
-    "https://www.newsis.com/view/NISX20261201_0003890178",
-    "https://www.newsis.com/view/NISX20261201_0003889814",
-    "https://www.newsis.com/view/NISX20261201_0003889807",
-    "https://www.newsis.com/view/NISX20261201_0003889937",
-    "https://www.newsis.com/view/NISX20261201_0003889895",
-    "https://www.newsis.com/view/NISX20261201_0003889781",
     "https://www.newsis.com/view/NISX20261201_0003889824",
     "https://www.newsis.com/view/NISX20261201_0003890021",
     "https://www.newsis.com/view/NISX20261201_0003889901",
@@ -4999,7 +4991,15 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873035&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261201_0003890336",
     "https://www.newsis.com/view/NISX20261201_0003889834",
-    "https://www.newsis.com/view/NISX20261202_0003891550"
+    "https://www.newsis.com/view/NISX20261202_0003891550",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5URy1TT1ROTWdzWEcxS2w2Ql9vdXBmUjMyeU1vM0FwMi1hYmRYMzF5Ny1lU1dSQTRuMUZpVk0wVTRGRnY1YmN0TER1a0NubFhtd1RfdGhBLURZMDQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SV3h1UEdDQzRLbzAtR2Q2MnhHdnBOMmt1RWZLZFJVazNPdWxYVUc4dndfeW91TEtfVWJoWi1jMkdlMkdRUXIzbFloTXJlNVZJZWJ1Q3VSNkR0ZzJfUmxYX19abzN5dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qSkVTckdtMDBxRlhfZ0lwTXdLa3pfSkk1ek9Yb1loVmZHbWM5RlFwS292TTYxMkdjOFlmRUpXSUhqdHJPQ1J3U2lJY2kyUlNrSDJXaTh5MUpjTXV3N3FnNTVLbHRhdw?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873041&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873042&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873037&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261201_0003891510",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008873036&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕브루클린건물붕괴사망자8명으로늘어어린이2명포함",
     "조작기소특검법암초에본회의무산주택공급3법또미뤄져",
     "베선트메가스피드제재러트닉中과무역전쟁될것백악관충돌",
     "엔비디아뉴욕증시서13급락출발",
@@ -9031,7 +9030,8 @@
     "이란협상단장우리가석유수출못하면아무도못해",
     "은마신현대20하락3년10개월만에최대낙폭맞은강남아파트",
     "반년동안결론은0건조작기소특검출범에검찰미래위운명은",
-    "이란협상단장우리가석유수출못하면다른누구도못해"
+    "이란협상단장우리가석유수출못하면다른누구도못해",
+    "미제조업경기11개월째확장고용4년3개월만에최고"
   ],
   "opinion_date": "2026-12-01",
   "seen_opinion_links": [
