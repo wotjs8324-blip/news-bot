@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Society/article/all/20261202/135128079/1",
-    "https://www.donga.com/news/Economy/article/all/20261202/135128061/1",
     "https://www.donga.com/news/Inter/article/all/20261202/135128053/1",
     "https://www.donga.com/news/Culture/article/all/20261202/135127991/2",
     "https://www.donga.com/news/Society/article/all/20261202/135128039/1",
@@ -4999,7 +4997,9 @@
     "https://www.hankyung.com/article/2026120258861",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4tSWxWNFgxQThXUjFUZlpwOFNrbk4yc1pZTkx2U0o5MzRVR1dUdVMtbm9jdlNaMGE2XzcyS19ITy1YdllHS3d3aVdMM0duS2l2UWVSX1piME1EbTFNRWc?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wbFFrNUpGNXY4UzFGaFMyUDZNYzhON09HTHJsWTAyQ2pYd250MUJabEgzTW1jdFpQYXhObzVDVTQ2Nk9fLWduaHgxWF9VN09tVHgyZjdXSU9Mekt5UldkMV9GZmJzR1o0ZVNOR1doQlhBT3lWcUQtZNIBeEFVX3lxTE9qdGRqNUJ4RlNueUpYWHVvbS1MSy15NnJKMFduM205aER3YTRqWUNpb3VycWFtUndOV2hncEVYb3BMYU93NWhvVTRkcTVvcXg3VjFBMGd3VldpTFFmdmhOQmY1bERteHJsaVpNbGIwNFBTN0o4VGJOLQ?oc=5",
-    "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wWkgyS042T1ptSENBcHVOTW1RQnZOaGNDd3dWMi1VeUdCMENfZWE4VWI2MnJCYnhaWUJDY2ZMN0NGNWlaeWkzd0dBbjNZZS1uYm4zaXBzak53ZGV1UUxfVFgxNDluSmRjTFN4V1A2S2oxU19idmQwNtIBeEFVX3lxTE1kaUg0dmJ4UjVCT1JQdTRtdDlpWmR6SVd5bGJGaWxSRXd1VkktdEJVSHdLejVHWlFRVm9sR1FXR0FOOTQ3M1FMc0hVVnJGUTRRX1o0d0NsV1pGaXd5OS0tYndWRzBEZUVnR3pIZlZnY1VmWlFTdU9Wcg?oc=5"
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE8wWkgyS042T1ptSENBcHVOTW1RQnZOaGNDd3dWMi1VeUdCMENfZWE4VWI2MnJCYnhaWUJDY2ZMN0NGNWlaeWkzd0dBbjNZZS1uYm4zaXBzak53ZGV1UUxfVFgxNDluSmRjTFN4V1A2S2oxU19idmQwNtIBeEFVX3lxTE1kaUg0dmJ4UjVCT1JQdTRtdDlpWmR6SVd5bGJGaWxSRXd1VkktdEJVSHdLejVHWlFRVm9sR1FXR0FOOTQ3M1FMc0hVVnJGUTRRX1o0d0NsV1pGaXd5OS0tYndWRzBEZUVnR3pIZlZnY1VmWlFTdU9Wcg?oc=5",
+    "https://www.yna.co.kr/view/AKR20261202176451079",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LY3VkY3BQX2RmVG5FVnRKdjZ1ZlhJbGY3cFZmOFFYVGZGMmI1WWNONm1KNGlWRVlkblBGaGJoeWhKbmZqVW5HbmNMdWlzckRyOWdxUnhMbzFESk9fVTFBdFNucTQxN1dqVEQw?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "한국은행금투자늘렸는데시세하락에평가액수백억원줄어",
     "10월전월세물가144년만에최대상승폭",
     "이억원금융위원장스위스독일영국방문글로벌금융협력강화",
     "수도권전세공급보다수요많아경기도수급불균형2021년이후가장높아",
@@ -9031,7 +9030,8 @@
     "이대통령여야예산안합의에오랜만에훈훈",
     "경제자유지수또하락한국경제잡는노동조세족쇄",
     "825조예산안국회통과미래대응기금일부손질ytn",
-    "김정은오늘밤귀국북중정상회담마침표는열흘뒤미국에서mbc뉴스"
+    "김정은오늘밤귀국북중정상회담마침표는열흘뒤미국에서mbc뉴스",
+    "민주당정년연장특위노사합의불발2037년65세정년법안내일발의kbs뉴스"
   ],
   "opinion_date": "2026-12-02",
   "seen_opinion_links": [
