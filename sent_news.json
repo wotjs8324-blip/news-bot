@@ -1,6 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/02/GY4GIN3DGQZTAYJYMI2TOM3GMY/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/02/MYYTIY3CMM3DSZRYMI3WKZBUG4/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/02/MI3WKN3FMQ4TIOLEGM3DENTDME/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/02/G4YWEN3BGFRTEYLCGU4GMMJUMM/",
@@ -4999,7 +4998,8 @@
     "https://www.newsis.com/view/NISX20261203_0003893366",
     "https://www.newsis.com/view/NISX20261203_0003893363",
     "https://www.newsis.com/view/NISX20261203_0003893365",
-    "https://www.chosun.com/international/international_general/2026/12/03/GFQUQ2G6JZFZ3NQJ7YUBDJ7VNQ/"
+    "https://www.chosun.com/international/international_general/2026/12/03/GFQUQ2G6JZFZ3NQJ7YUBDJ7VNQ/",
+    "https://www.yna.co.kr/view/AKR20261203003600091"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9086,5 +9086,9 @@
     "https://www.hankyung.com/article/2026113098861",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVloyX1JZcXU4cE1DcW1aTmZWbVRKazVESHhtUEVRTzEtNHVhQkRXSUtDamRWOGJyU3g5LUJYUm01Yml2YzJaUjZxTjlCVmZ1QUtQYjVNdw?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-02T18:13+00:00"
+    }
+  }
 }
