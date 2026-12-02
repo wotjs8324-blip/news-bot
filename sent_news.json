@@ -9086,9 +9086,5 @@
     "https://www.hankyung.com/article/2026113098861",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVloyX1JZcXU4cE1DcW1aTmZWbVRKazVESHhtUEVRTzEtNHVhQkRXSUtDamRWOGJyU3g5LUJYUm01Yml2YzJaUjZxTjlCVmZ1QUtQYjVNdw?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-02T18:13+00:00"
-    }
-  }
+  "feed_health": {}
 }
