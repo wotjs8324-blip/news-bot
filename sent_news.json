@@ -1,6 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/2026120364917",
     "https://www.hankyung.com/article/202612036263H",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdU54bjdMNE5PTUMtV282TmJubHhuTTRLcEVhR2J5RWFXRTlQSzFHcjlHc3NZUUk4Rmo5ck00aEw3Q3cyQzA3bl9hUVpWYmlJamdSMVREd1BwZk1ycVHSAWNBVV95cUxNVkI5aEpfV2hrRVhDSnJQSkRPZkxhejZhQjBSWmlzYVB1dnJjenZ3dTN4bU5FMFlycDgxQjE2c051cDROWExRbm10NkVNdXZVcVFoZ2k3bzd6MHloLWFjb0F1Qlk?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad2ZYZXBTNEd6VDhuSThuT1Roc0lJZ0lkQTNkdDhuTm5JR3Rud2xKVG9LUjczZE44Q3FLdUtfZEJ3dzk2VWxSVzRGdDBBWTNISTBQVXM5djZkb1NKWmfSAWNBVV95cUxObU43VDVFb2tNRVd4VWJpaDR5UjBCUm1EYTJ5RkRwNWhGa1BsQUVJQ2huY3lSczZFTXdjZG9fN3BJWFFOSnJ3UGRaaWV6Z2ZLbE5JRl80aU5USkU1MlQ1SnhDcjQ?oc=5",
@@ -4999,7 +4998,8 @@
     "https://www.yna.co.kr/view/AKR20261204003700091",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/04/K7JMM7DQUVENLF3NLLMUYV7UIE/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBOMFJNeXdNUmpJSDJTRnRBNldBNi1oS3ZVMG9oMWxHYnJfclZJazVPR3ZrdmxQRmtUMVZLbklsemc0cEgtU2pjZld1S0xhdm1FUUdMN01R?oc=5",
-    "https://www.yna.co.kr/view/AKR20261204003300071"
+    "https://www.yna.co.kr/view/AKR20261204003300071",
+    "https://www.mk.co.kr/news/stock/12224855"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9087,21 +9087,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVloyX1JZcXU4cE1DcW1aTmZWbVRKazVESHhtUEVRTzEtNHVhQkRXSUtDamRWOGJyU3g5LUJYUm01Yml2YzJaUjZxTjlCVmZ1QUtQYjVNdw?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WTFkUTlLalJteExvTEVSY19MZ005TzQybk90cDdjMmNXMWJBQzhJMUQ4dkxldzZwZU40Qi1PeG03VWZyQ1YteVBTV0tfNGlVcWRqcnRvcw?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-03T18:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-03T18:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-03T18:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-03T18:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-03T18:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
