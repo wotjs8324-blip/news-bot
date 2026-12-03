@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261203081100017",
-    "https://www.yna.co.kr/view/AKR20261203084100002",
-    "https://www.yna.co.kr/view/AKR20261203082300003",
-    "https://www.yna.co.kr/view/AKR20261203079300005",
-    "https://www.yna.co.kr/view/AKR20261203076800009",
-    "https://www.yna.co.kr/view/AKR20261203054400017",
-    "https://www.yna.co.kr/view/AKR20261203057800030",
     "https://www.yna.co.kr/view/AKR20261203082500062",
     "https://www.yna.co.kr/view/AKR20261203060800017",
     "https://www.yna.co.kr/view/AKR20261203081900055",
@@ -4999,7 +4992,14 @@
     "https://www.newsis.com/view/NISX20261203_0003894996",
     "https://www.hankyung.com/article/202612036263H",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWdU54bjdMNE5PTUMtV282TmJubHhuTTRLcEVhR2J5RWFXRTlQSzFHcjlHc3NZUUk4Rmo5ck00aEw3Q3cyQzA3bl9hUVpWYmlJamdSMVREd1BwZk1ycVHSAWNBVV95cUxNVkI5aEpfV2hrRVhDSnJQSkRPZkxhejZhQjBSWmlzYVB1dnJjenZ3dTN4bU5FMFlycDgxQjE2c051cDROWExRbm10NkVNdXZVcVFoZ2k3bzd6MHloLWFjb0F1Qlk?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad2ZYZXBTNEd6VDhuSThuT1Roc0lJZ0lkQTNkdDhuTm5JR3Rud2xKVG9LUjczZE44Q3FLdUtfZEJ3dzk2VWxSVzRGdDBBWTNISTBQVXM5djZkb1NKWmfSAWNBVV95cUxObU43VDVFb2tNRVd4VWJpaDR5UjBCUm1EYTJ5RkRwNWhGa1BsQUVJQ2huY3lSczZFTXdjZG9fN3BJWFFOSnJ3UGRaaWV6Z2ZLbE5JRl80aU5USkU1MlQ1SnhDcjQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ad2ZYZXBTNEd6VDhuSThuT1Roc0lJZ0lkQTNkdDhuTm5JR3Rud2xKVG9LUjczZE44Q3FLdUtfZEJ3dzk2VWxSVzRGdDBBWTNISTBQVXM5djZkb1NKWmfSAWNBVV95cUxObU43VDVFb2tNRVd4VWJpaDR5UjBCUm1EYTJ5RkRwNWhGa1BsQUVJQ2huY3lSczZFTXdjZG9fN3BJWFFOSnJ3UGRaaWV6Z2ZLbE5JRl80aU5USkU1MlQ1SnhDcjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iU0o5bjNpYWItVXVEdFQ2cElKdkY3Mk5DU1RDVnppcDhEb0JOZE9Obm9lb3l0NkxIa3IxMWEtLUlSanNMRHo5bnRGQ3JiakxnbFplZTU2RF90OTROTjBad2xUTHJ3cjlEblJj?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008877039&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261203_0003895070",
+    "https://www.newsis.com/view/NISX20261203_0003895003",
+    "https://www.newsis.com/view/NISX20261204_0003895240",
+    "https://www.mk.co.kr/news/stock/12225343",
+    "https://www.yna.co.kr/view/AKR20261204004600072"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "주담대변동금리또뛴다10월코픽스2년8개월만에최고종합",
     "ai불안에코스피급락5100선턱걸이",
     "삼전닉스반등한다더니코스피외국인기관매도에36급락마감",
     "코스피359급락5100선으로후퇴코스닥도48종합",
@@ -9031,7 +9030,8 @@
     "서울아파트95주만에하락전환국토부장관시장이제속도찾아가mbc뉴스",
     "경남소비자물가31상승전국두번째높아kbs뉴스",
     "美국무부비민감무기기술韓수출규제완화내달시행기대",
-    "美국무부비민감무기기술韓수출규제완화이르면내년초시행"
+    "美국무부비민감무기기술韓수출규제완화이르면내년초시행",
+    "美신규실업수당청구18만1천건57년여만에최저"
   ],
   "opinion_date": "2026-12-03",
   "seen_opinion_links": [
