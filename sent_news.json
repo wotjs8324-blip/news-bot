@@ -1,24 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261203_0003894046",
-    "https://www.newsis.com/view/NISX20261203_0003894045",
-    "https://www.newsis.com/view/NISX20261203_0003894026",
-    "https://www.newsis.com/view/NISX20261203_0003894001",
-    "https://www.newsis.com/view/NISX20261203_0003894048",
-    "https://www.newsis.com/view/NISX20261203_0003894051",
-    "https://www.newsis.com/view/NISX20261203_0003893795",
-    "https://www.newsis.com/view/NISX20261203_0003894025",
-    "https://www.newsis.com/view/NISX20261203_0003894042",
-    "https://www.newsis.com/view/NISX20261203_0003893808",
-    "https://www.newsis.com/view/NISX20261203_0003893942",
-    "https://www.newsis.com/view/NISX20261203_0003894047",
-    "https://www.newsis.com/view/NISX20261203_0003894043",
-    "https://www.newsis.com/view/NISX20261203_0003894028",
-    "https://www.newsis.com/view/NISX20261203_0003893978",
-    "https://www.newsis.com/view/NISX20261203_0003893659",
-    "https://www.newsis.com/view/NISX20261203_0003893899",
-    "https://www.newsis.com/view/NISX20261203_0003893999",
-    "https://www.newsis.com/view/NISX20261203_0003893896",
     "https://www.newsis.com/view/NISX20261203_0003893749",
     "https://www.newsis.com/view/NISX20261203_0003893486",
     "https://www.newsis.com/view/NISX20261203_0003893505",
@@ -4999,7 +4980,26 @@
     "https://www.mk.co.kr/news/realestate/12225346",
     "https://www.mk.co.kr/news/business/12225252",
     "https://www.newsis.com/view/NISX20261203_0003895081",
-    "https://www.newsis.com/view/NISX20261204_0003895242"
+    "https://www.newsis.com/view/NISX20261204_0003895242",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04a0dkeDM1OFZQZzU5c2xBcUM0dmtTWUU5clhtQTZZYVNzellzWGhMcGdNYUZJanhRb0RleFFZcjNGdk1hVVA5U0NuTWdHUG9vWHRNeVNaX2p1aVNhcmZQd0VCNzBHUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5FUXlqR0Q4bHBDSEdOSWhyWUMzZ0VPZUVCV1B2eVhYWkJHQnJLTlZHSDhXM2ZuOENfMGpKYVZzdS10ay1tNWZOa0VPUHdiS1cxRENFUjh3Y0czbGpwZklSaFhSTmVMZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tdWE0VEFjeUZnUTlzOWZMOTNlbTJTMFJQV0NyYUU2THVrakVCalYyMmIyTWZ5V3ltUUhKa096QUZCMHlHdTQ2RWwtdE1odmxreHVVdnM4R05mc2c?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261204051359UD2",
+    "https://www.yonhapnewstv.co.kr/news/MYH202612040510248st",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261204050931mYU",
+    "https://www.yna.co.kr/view/AKR20261203008200017",
+    "https://www.yna.co.kr/view/AKR20261203156800001",
+    "https://www.yna.co.kr/view/AKR20261203189300001",
+    "https://www.yna.co.kr/view/AKR20261203190900001",
+    "https://www.chosun.com/economy/startup_story/2026/02/23/3ZYNUUB6DZE43IA6MPCE6SQE5Y/",
+    "https://www.chosun.com/economy/economy_general/2026/12/04/OTBQI23Q45AW3HA65UI37TB4TE/",
+    "https://www.chosun.com/sports/baseball/2026/12/04/MMYGMZLFMI4TEZBRHA4DCYRWHA/",
+    "https://www.chosun.com/jp/international-jp/2026/12/04/5G2DPOAAYNEDDGWHPPHLOTYTDE/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OMThWcFBWM0xjOWt1TDA0em44UUxGU2M0ZVZNSmpFcDQ1RDc5dWlvNExON2RYTGRFRzhFYmRtekNwOVl1VnIyWVl0aS1ZYlB0TGJrNGdn?oc=5",
+    "https://www.newsis.com/view/NISX20261203_0003895072",
+    "https://www.newsis.com/view/NISX20261203_0003895005",
+    "https://www.newsis.com/view/NISX20261203_0003894976",
+    "https://www.newsis.com/view/NISX20261203_0003894932"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9087,15 +9087,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9IVloyX1JZcXU4cE1DcW1aTmZWbVRKazVESHhtUEVRTzEtNHVhQkRXSUtDamRWOGJyU3g5LUJYUm01Yml2YzJaUjZxTjlCVmZ1QUtQYjVNdw?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WTFkUTlLalJteExvTEVSY19MZ005TzQybk90cDdjMmNXMWJBQzhJMUQ4dkxldzZwZU40Qi1PeG03VWZyQ1YteVBTV0tfNGlVcWRqcnRvcw?oc=5"
   ],
-  "feed_health": {
-    "KBS": {
-      "failing_since": "2026-12-03T20:00+00:00"
-    },
-    "YTN": {
-      "failing_since": "2026-12-03T20:00+00:00"
-    },
-    "채널A": {
-      "failing_since": "2026-12-03T20:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
