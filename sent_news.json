@@ -9088,9 +9088,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WTFkUTlLalJteExvTEVSY19MZ005TzQybk90cDdjMmNXMWJBQzhJMUQ4dkxldzZwZU40Qi1PeG03VWZyQ1YteVBTV0tfNGlVcWRqcnRvcw?oc=5",
     "https://www.hankyung.com/article/2026120406281"
   ],
-  "feed_health": {
-    "매일경제 경제": {
-      "failing_since": "2026-12-04T18:35+00:00"
-    }
-  }
+  "feed_health": {}
 }
