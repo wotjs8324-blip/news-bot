@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261204045100002",
-    "https://www.yna.co.kr/view/AKR20261204044600055",
-    "https://www.yna.co.kr/view/AKR20261204043600005",
-    "https://www.yna.co.kr/view/AKR20261204042300007",
-    "https://www.yna.co.kr/view/AKR20261204042900062",
-    "https://www.yna.co.kr/view/AKR20261204034000017",
-    "https://www.yna.co.kr/view/AKR20261203182500003",
-    "https://www.yna.co.kr/view/AKR20261204041400003",
-    "https://www.yna.co.kr/view/AKR20261204042000057",
     "https://www.yna.co.kr/view/AKR20261204042100052",
     "https://www.yna.co.kr/view/AKR20261204042500064",
     "https://www.yna.co.kr/view/AKR20261204042200504",
@@ -4999,7 +4990,16 @@
     "https://www.mk.co.kr/news/realestate/12225966",
     "https://www.mk.co.kr/news/realestate/12225965",
     "https://www.mk.co.kr/news/realestate/12225964",
-    "https://www.mk.co.kr/news/realestate/12225967"
+    "https://www.mk.co.kr/news/realestate/12225967",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1WRnFvRlBfbVh1Y2NBSnhNeS04MnFsdW1rdnpZR2hMRmhveHdOcEhOajE2elQyMFNjdVl0VVlETEJDbFJLanYyeWEzYVk3aVlJSlluRjBaU3dYVUd0Mml6QVF6ZGJvMXp3d3lHZ0YzbDlkNWNsNHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02c3FwTUQ2NkQwamszWkRLZFpGUVg2MUc2OS1Ddk9aNVZqY0t4VGNfM1dESThwd2I2QWxJTzVfcWFqX2xOZXJrZE05dDBla1B6YnVSaDByZ0pnNkZVMnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB4QjM5QmxEREFMdTZJRFlSQ0pDRjV5OW9kaEpaRmN6N0s1alZDcnBieklTSjBDdlZjSEFuV3lkZDd0ZEdqZWZfOGdjMGNRRmdDeGg4TENFOXkxbUctMEHSAWNBVV95cUxNTGZidUxkM0locm1odTlkd0szaUxKQ3hyYXZaT0VtV0UyR1R6UmFqdkFlWFgwYkRhUnlxU3FHNlJITGh2dTdacFhORzd3aGMwLW9HSFZFQTRjbHQyVmF1R3BjR1k?oc=5",
+    "https://www.chosun.com/jp/sports-jp/2026/12/05/3JXRQJLCRRGQ5DR6DGNQWR25L4/",
+    "https://www.hankyung.com/article/2026120408861",
+    "https://www.hankyung.com/article/202612050916i",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234694",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xamUzeURRN0RfZXNBc1huSDBGc1JjdGMwY0ZaeDRqMzVtTGFwQk9oNnU3SzFZeWN6NWxER093NXVnSzUxMWVoOHFHR1JKZU9GRDdULUYxbjl1VEZIR2c?oc=5",
+    "https://www.hankyung.com/article/2026120408851"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "펑하더니5분만에건물활활태국휴양지푸껫상가대형화재로28명사상채널a",
-    "공수처조작기소특검에검사파견규정상가능",
-    "금융권해킹에대부업권도보안점검취약점방치시엄정제재",
     "imf올해韓성장률3339상향물가상승률은2상회전망",
     "오세훈재초환전면재검토해야주택공급확대큰걸림돌",
     "아파트등공동주택리모델링동의율7570로완화",
@@ -9031,7 +9028,10 @@
     "고용감소에도12월금리올린다두차례추가인상가능성은약화",
     "오픈ai충격韓증시덮쳤다코스피코스닥매도사이드카",
     "韓日내달日후쿠이온천서정상회담조율중",
-    "美ustr韓디지털규제명분무역법301조조사나설수도"
+    "美ustr韓디지털규제명분무역법301조조사나설수도",
+    "선거용품입찰비리3명구속영장모두기각특검수사난항",
+    "트럼프북중정상회담질문에짧게우린만날것ytn",
+    "美11월고용예상밖급랭금리인상압력누그러지나"
   ],
   "opinion_date": "2026-12-04",
   "seen_opinion_links": [
