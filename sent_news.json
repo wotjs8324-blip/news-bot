@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Economy/article/all/20261204/135144507/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878117&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878202&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12226251",
-    "https://www.newsis.com/view/NISX20261204_0003896472",
-    "https://www.newsis.com/view/NISX20261204_0003896451",
     "https://www.newsis.com/view/NISX20261204_0003896467",
     "https://www.newsis.com/view/NISX20261204_0003896409",
     "https://www.newsis.com/view/NISX20261204_0003896369",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03MVZTNWxBQUR1ZTN6cV9HR05lellxZXB6Z04xZXctbF80SUNiYl9NaXFIbEJWeUxweTBXTjBuN3pTOFpDOG1mUWdsUi1YX2JGMndWdDk3dENMdUUxWVdBY0F1Wk5VQQ?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvZ0t3b2hwdnpVUWQwemdIY29RVjExWVQ5X0gyX2YwcTU1VkNVNWtuZjR4YjRHd1MyMFlnWXZYdzVhNF9XOEZvaE5GNkR3YjUzM0g3YW5TWkRrd1hJMVpHazJwWHJ5WGxqanhUaGQ1M3JQUzZ5RFE?oc=5",
     "https://www.yna.co.kr/view/AKR20261206002200091",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoU1k0UG9fMzN0M244U2dLRHNXcjNlMXAzZXl3emtzWkdiSURqdmxZSGhmSXhOWTJXRjcya204eGRKLWVzNDRoWVZwTmQ2bEJlWFdKdmVR?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBoU1k0UG9fMzN0M244U2dLRHNXcjNlMXAzZXl3emtzWkdiSURqdmxZSGhmSXhOWTJXRjcya204eGRKLWVzNDRoWVZwTmQ2bEJlWFdKdmVR?oc=5",
+    "https://news.google.com/rss/articles/CBMic0FVX3lxTE1KSGVZT3JGVG5EYXVwekFFR2k0Rk1ZalhzWlpTM0hzWk9RcTR1ekVyRXBFTkp5YVl5OWlXUzBfSm56c3AyX25GZVRjQldYZEZzVDFxMFdSZXdFUUhseHRpMm0yTGh0TWR2clphSGY0WU1RV1U?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0UnpiQUJHd3dQSksyQzM5dzUtTEdHNjFEOW51OXJCY3ZwR2ROWk5FMVpkazdsb1pDdHd3Um42SnZQV3hSWGR4WUtGRzNxNlhsYThOZkhuWmphYjNGUG51X3FpQTBVbjJSR0lRSmNCTW9XTjI2eVE?oc=5",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ncnV3cDZDU0JQUDRLQUFiXy1QY1BjblJsQmpEM0JsYzlqV2lHWDZ5eTFFVS0zUDNxNlRSLWphdlo2Tm9CTy14V1pkemZaclRLRmczWG92VFp2cUlHZ3NGbUtqTTNaU1dod1drdnd4WkVOVWxOTnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aV2t5cnVsWWZ0T0xEYjB1OUJ4ak1SNU84b0RWdkUweUdjMl9tb2hrWS1hbXBhVWlwc3JPY0l5OGdfdVk0UC1tYTdPM3hiWUdsYzFVRlY2ZUluM1o2Znc?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879314&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261206_0003897231"
   ],
   "initialized_feeds": [
     "조선일보",
