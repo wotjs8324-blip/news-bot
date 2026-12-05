@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GE2DINJWHEZWIYZVGMYGKMLGME/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GFSDMMDBGUZWIMRQGZQWKYZVGE/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GRTGIZJSGZQTCNBUGM2TEMJSMU/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MFRWMZLBMQ4DSZBZG5TDGNRUHA/",
     "https://www.chosun.com/kid/kid_nie/kid_textbook/2026/12/04/ZBGDLVHAIREM7MNOPAKJSA6E5M/",
@@ -4999,7 +4997,9 @@
     "https://www.newsis.com/view/NISX20261205_0003897144",
     "https://www.newsis.com/view/NISX20261205_0003897140",
     "https://www.newsis.com/view/NISX20261205_0003897093",
-    "https://www.newsis.com/view/NISX20261205_0003897092"
+    "https://www.newsis.com/view/NISX20261205_0003897092",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hQU1yS1RTOThDR2NOSHVQNTZhQ2JweWJFTTkwOG5sRUMxNVRSUGlPXzlLVnJMeDQ4S3J0bXFzNTllclBaYTNaZEptQWx6VHRUcFVlSEFaTU55V0c2WEE?oc=5",
+    "https://www.hankyung.com/article/202612049700H"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9088,21 +9088,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WTFkUTlLalJteExvTEVSY19MZ005TzQybk90cDdjMmNXMWJBQzhJMUQ4dkxldzZwZU40Qi1PeG03VWZyQ1YteVBTV0tfNGlVcWRqcnRvcw?oc=5",
     "https://www.hankyung.com/article/2026120406281"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-05T09:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-05T09:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-05T09:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-05T09:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-05T09:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
