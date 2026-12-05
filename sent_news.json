@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/science/2026/10/16/EVKVBRXAABF4HNEGTCAN7LUYRU/",
-    "https://www.chosun.com/economy/science/2026/05/22/6327W4PQ6JEJPHWK5YEJKAXDEE/",
-    "https://www.chosun.com/economy/market_trend/2026/12/04/HBSGKNRRGE2GCMDEHBTGMYRZMY/",
-    "https://www.chosun.com/economy/tech_it/2026/12/04/HE3WCYRZME2WGNJXGVQTCNBZGQ/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yUGZ4MV9PSGowSU1ydjV5SUdYZHRrUzhTMEZNSk9RZUY2cDZtbXlCM1ZzdzIxUERvNFZudG91V1Y0U1Y4YWFmVTZiY19CZGVzWF9jQm9R?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lQTIwOTV3NDZKeGtqbEtMd1FnWnpVdWpQUXdhc3hqck5uczhmMWtJRXBTcEh0SERXVllKdmdRTmFjd3lsbG16bWJ5ZUI0UFhfYlFvd3Fn?oc=5",
-    "https://www.donga.com/news/Society/article/all/20261204/135144188/1",
-    "https://www.donga.com/news/It/article/all/20261204/135144486/1",
     "https://www.donga.com/news/Inter/article/all/20261204/135144372/2",
     "https://www.donga.com/news/Sports/article/all/20261204/135143841/1",
     "https://www.donga.com/news/Economy/article/all/20261204/135144459/1",
@@ -4999,7 +4991,15 @@
     "https://www.mk.co.kr/news/business/12226218",
     "https://www.mk.co.kr/news/business/12226214",
     "https://www.hankyung.com/article/202612040088H",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878150&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878150&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5SdU1sOWY1R2h2a1VaRFZfWEgtNWpzbEg5MVc4bDg5bC1ld3JnR0lubWctRFo3dTY5UzhZRnJIZEVvQjhwTlFNaFl5Z3ViWks1X3I2RlotaVJqNkVYRmtMcWNnNXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vejlyallBeEJLQUphcGZUTGg2MFBDYS1rZnZBaGFfZTlXaDBtSWtfekRRaDhXR0dnRGpJRTFycm1yYU9KQnpNTlRmQkR2bk1jeW5Md0F1U3V5d0VhNEE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261206000200527",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/MJTDIN3DMU4TIYLCMRSGKYRWHA/",
+    "https://www.chosun.com/sports/baseball/2026/12/06/GFRTOZJXMQ4GEYJUGAZDEYRTMQ/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/05/M3W7DZPEYBDDPGAYLXNZZY3NUI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/05/T7LZP7EAZBAGBL2MO5JZMJJ7V4/",
+    "https://www.newsis.com/view/NISX20261206_0003897220"
   ],
   "initialized_feeds": [
     "조선일보",
