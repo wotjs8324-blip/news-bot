@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261204129500704",
-    "https://www.chosun.com/national/court_law/2026/12/04/5T7CCKLUQVHKHIZHNZMJDA6R2U/",
-    "https://www.chosun.com/economy/science/2026/06/26/NDXXQI66B5BBTCXZGNP2DKIPIQ/",
-    "https://www.chosun.com/economy/industry-company/2026/12/04/PPGFYV35ABATLOVYD6FVJL7GJI/",
-    "https://www.chosun.com/economy/tech_it/2026/12/04/6ELLZ43NKRF6PM7HCUW5AWUWDM/",
-    "https://www.chosun.com/economy/science/2026/05/29/X2BRPECJOZFXHGKWNZLX7K5MJ4/",
     "https://www.chosun.com/economy/industry-company/2026/12/04/HE3WCZBRGIZDKZLCGQ4TANLGGM/",
     "https://www.chosun.com/economy/2026/12/04/MAJGUQHPSZDM5P3WXRNCSAMVIA/",
     "https://www.chosun.com/economy/science/2026/07/31/CG6MXSFKHBGULLZIBAVD5OYZB4/",
@@ -4999,7 +4993,13 @@
     "https://www.chosun.com/economy/weeklybiz/2026/12/06/OICXHT4O6BCBJNFCVTEEJSFZZY/",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879294&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879292&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261206031401nLP"
+    "https://www.yonhapnewstv.co.kr/news/AKR20261206031401nLP",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jLWxtSkxROGdNTGQ2OGF3c09KQ3E0bzhpT2hsUkZyTVp3TU45THJ3dEFrMHprOERFc2pLUmJWRFhfYUkzRFJQSzFKRUs2WjJQRG1kWnpfbTMzcVJDUzVnN3lqVmlITEpmZnh1b185dnI0LXVIT0dNX9IBeEFVX3lxTE9nM3N3WlF5Q3JZZHU3VV9jb1VkZFlHbGlWMWdNQnNOOXNuZlRfaUtJYTNQcEk3OVVQeV83X2hCMU5wejBRTFRZTkFfaUNGWFFCUnB4NXU2RW9fOFplVkpPcG5rRW9SUk1qbFNQMldxSHlwRjRtdWFEYg?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261206031600WaT",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879298&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879297&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879295&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261206_0003897228"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9089,9 +9089,5 @@
     "https://www.hankyung.com/article/2026120406281",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zX25kUVRzYm1uM2RRSEdYcTB1c2dxMnNzbzd2aGk4U0pGbFNzZWkxa1BkRTFrandhSE9TUXZtWGZsUklXUDBLcjdUTjNNVUNpb3E0QVRqeUw5M1Q5NG5FY2NERGwwaVZGbGc?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-05T18:15+00:00"
-    }
-  }
+  "feed_health": {}
 }
