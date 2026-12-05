@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XWVJQeUwyZW9INWNJSXFPdC1WUFJiWlJHMW5JM2x5ajlkMTBCeXVrNHdCa2NsLVlfaGhUczR6d21QNzF5enhIWGNPZnJmNjZQTG0wRUQ3YmdrVnlBLTk4Y2dRU3ZkZw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VUGlEbWF5cEhaN0F1VWUySzJlenFueTA0MnpDZ3pzQ0o5cmkydGhWVGRzam92YUZ3WG9XVDJSRldka0hJNUdyWGxuektNM2J4Vm9KUDk0ajlObjRHM0w3ZzVwZER1dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5sMWlDa0VSYVY5ZUhtY29rRkJ5TU5wLXU5amtTSUcwUVZza3NScU9NMUM0WE5OZEtqZDFkSnpjaWVrbnJNaUM1RERDR3FoYWVCY2VkWWNCQVFDODlJQzZOQTVYZFFVUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE12MnJHc3A5WjFqSzFSWlVCN1Jfb1RjRHhSYmI3bWJ0TmEyVEtpZ3dpWGJKODhRck01bVYzODVZYng1QTdQT3VwQTEwSFFsaS01MXFKaEJDUlpnTHdjMUFscnM2QUJVUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBHTDdGbmEwcGlkNG1hdG1oV2lpOFhxWnZrWTRTWVVHakZiS3FDRkNWWURtUXM4TVVXT3oyajFiRVVid0pCY1czd3pvRURqQ3dPa2Z3Z1Q4VkxsS0E?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE4yZlphSEotWFltQ2ZtVDktMjNDbXN5cVM5VllkYTJ5UlZCVGl1SGhCZDdNcFRsWHJtOWlyazRtQWZ2REQtcElsWmhsX3hpVUEwWE9XZHBTUEM1WExEVjA1bi12LXlFa0ZkYlAxZXN2dXdHX2RZ0gF0QVVfeXFMT2FTbVlEN2hXRmE2YTFEb3VHOUt6cWx6dmd5dXdYWVUtMEM3ZWwtQ1hBTXVFb0gydzdaZXBiYm9XYWI2Wjh5eDJud2l2YS1kbjJqTXp0NXNWRmtFYThHWm5qYjNnNkRmR05GR2drNjdzNlZOM0M?oc=5",
     "https://news.google.com/rss/articles/CBMidEFVX3lxTE5jRVAteGU4bjJpVWZWYndFci1Nc1YtMDA1OUwwY2VCMFZVdHVUekdITFVsNnF2UkQxdTFUcGxkdEN0cG4yNzVPdWJqS0t1RzZScU8tZGVCYWxYRkc0S1l4cjE3TC1KN0dfTnR1MHdYcEF3eXNm0gF0QVVfeXFMUDJ2VzkyWFZQQjFzTEx2OU9LMFhkYUJiUzlFRzhfdHR5a2V4OVlqZFM4cDQzaFh5WjFEcmwxeXpfTGJxZEVWTkZxV2FXYmdLbmRyYmpCb2swenFpVjBUdkJoWFJ2YUhCdGJHUk5nM0VGUmptcTA?oc=5",
     "https://news.google.com/rss/articles/CBMieEFVX3lxTE5LbHlNQl96Wm5HaW5GejJGTjVmUjhuUWNvNDVmalVhVWxDV3JFUjAwdEpESmthNHFIeFpZU3JmaGtmZUJrUEVuLXRVV0ZoQW85NkZWVF93MUJxM1dXWUJEMzlWLWNxUnNRaFRZcFV6eDFUZkFCVlNLN9IBeEFVX3lxTE1XVlJ5ZFBtTHVQclRreVpYbGx2WGowcTE4SHRGNE1wTWJ1OWd0NG9veG9lYmoyNVhFVnhLWThKMFlMVU9fNlNnNzZ0a053ekV1bFFsckJ4ZWV2MUViV2d2SnpsZ0xGRWhPTFl6RHM1eUVsSUJHM09GVg?oc=5",
@@ -4999,7 +4994,12 @@
     "https://www.hankyung.com/article/2026120382341",
     "https://www.hankyung.com/article/2026120383281",
     "https://www.hankyung.com/article/2026120383301",
-    "https://www.yna.co.kr/view/AKR20261206001000072"
+    "https://www.yna.co.kr/view/AKR20261206001000072",
+    "https://www.chosun.com/sports/world-baseball/2026/12/06/MVRDOMDDGQYTSZBUMVSDONTFGY/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/06/VEJFW6FE75E3VJDPOKBM2OE6RY/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Ha2lodFRMZTBwSUJISnA2cG52SE5hZ0dlbG05SE01QXJldTlHTF9ydkdvZEtGcjdaMnM4bEY1azlZeDlfR0FTTnpJekNUMG9WVFBHbWZn?oc=5",
+    "https://www.newsis.com/view/NISX20261205_0003897098",
+    "https://www.hankyung.com/article/202612025721i"
   ],
   "initialized_feeds": [
     "조선일보",
