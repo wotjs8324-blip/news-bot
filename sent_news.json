@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/2026120382701",
-    "https://www.donga.com/news/Inter/article/all/20261204/135144267/1",
-    "https://www.mk.co.kr/news/stock/12226247",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261204155954Wgh",
-    "https://www.newsis.com/view/NISX20261204_0003896464",
-    "https://www.yna.co.kr/view/AKR20261204127400002",
-    "https://www.newsis.com/view/NISX20261204_0003896225",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RNC1fNndvSGRHU2FOaWFOSGpCaGcxWVE4Wl93R1pTQkRTcGJzdzR1dGNOc0QyZEtLWUhnaTY4cGZ4TENRY3lNYlFKYmlkMXlTNlFPYmNVZk82Q0JQQUd0ZmNZQUh6dDZOQk44YU9ydw?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ra1o4MEQ1VnItWFpqVEdoTjE5Zy11NjgxVXJXZlRDX1htQmhackdydzdncUVWNnJWWGRNdnRpX0pQR3hfSG9makJ2OFNzeUdQb0NOMlNuZ2VPRVlyTmtkQzIzYnAwYndhd3pBV0txVQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uNnd3UXNqQzBiU3VyS1EtemgwQ0MzeXpSUXRFeHV1NGRDVlJGcWlpUUI5WlU5LTlUbUtOUDVIUGhRc1NoQjZuZk1sSDFRdkR2TWctd1l0cVhka003cWttZDQwQmcyQnQwcDFmeU8zQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1POGxrSFRVVWg3Z1hvT0REcmZUOFFGSkFkb0VCWnVBLUFmcGN5Y3lOaUZOSTRlbnhGOTYtd0xaakdVdk5Gd250X0VsVmdYNDRPaVFZX29RZVNaLUJNV3fSAWNBVV95cUxPaVY0ZUdjVGhYOEVQR0FpSG9uQ2RGNUwxbE4zSHJoa2RucXVFZ2wxVktXUTNFNTZwZE90SWgyYTd0QzVVZGhMcktVU1RRSVY0R1BwcWZzMGNpQlg4T05XOGxaYk0?oc=5",
     "https://www.yonhapnewstv.co.kr/news/AKR20261204162830eWB",
     "https://www.yonhapnewstv.co.kr/news/AKR20261204162427pum",
@@ -4999,7 +4989,17 @@
     "https://www.chosun.com/international/2026/12/06/P63TX2I5Y5FALLUAGW7VMENFVY/",
     "https://www.chosun.com/politics/2026/12/06/DML6J6TNOZAFZCT7WWXVA5H25Q/",
     "https://www.chosun.com/jp/sports-jp/2026/12/06/I4DGBDXR2NCHVBPS3MZCLPSEMI/",
-    "https://www.newsis.com/view/NISX20261205_0003897163"
+    "https://www.newsis.com/view/NISX20261205_0003897163",
+    "https://www.yna.co.kr/view/AKR20261206002500034",
+    "https://www.chosun.com/economy/startup_story/2025/10/21/JRDENJFXKRHBPBU4JWOEMUT3EU/",
+    "https://www.chosun.com/economy/startup_story/2026/08/15/JRUHYPIZGJDEDEYC7CCIZB4RNM/",
+    "https://www.chosun.com/economy/startup_story/2026/09/16/XIVM4D4L7JENVBGS2W7W6IF7TU/",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234298",
+    "https://www.hankyung.com/article/202612040063i",
+    "https://www.hankyung.com/article/2026120383271",
+    "https://www.mk.co.kr/news/realestate/12226250",
+    "https://www.newsis.com/view/NISX20261204_0003896743",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IbFNLT2FWZXNKTGFJVURlVGVNUG5TdUlwcTJScFNHQ3N1N05sdkdoaG9PcmJzV2xjT0p5RGUtemVZa2tvWWszTDlOampQWWtRSDkwSzJn?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피ai불안에5천피붕괴9개월만최저",
-    "한국호주산업탈탄소협력강화청정에너지공급망구축",
     "2026한일정상회담mbc뉴스",
     "홍콩증시美반도체주급락여파로반락마감h주097",
     "조작기소특검법국무회의의결대통령재가남아",
@@ -9031,7 +9029,9 @@
     "불붙은짐칸두고빠져나간운전자中터널화재26명사망mbc뉴스",
     "8만3000건쌓인아파트매물보유세확정되면싹사라진다",
     "美연준추가긴축전망내년3월까지3차례인상관측도",
-    "미연준추가긴축전망내년3월까지3차례인상관측도"
+    "미연준추가긴축전망내년3월까지3차례인상관측도",
+    "한강벨트까지번진하락세노도강집값도떨어질까",
+    "세제개편안확정에강남발하락세더번지나전월세불안이복병중앙일보"
   ],
   "opinion_date": "2026-12-05",
   "seen_opinion_links": [
@@ -9089,5 +9089,9 @@
     "https://www.hankyung.com/article/2026120406281",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zX25kUVRzYm1uM2RRSEdYcTB1c2dxMnNzbzd2aGk4U0pGbFNzZWkxa1BkRTFrandhSE9TUXZtWGZsUklXUDBLcjdUTjNNVUNpb3E0QVRqeUw5M1Q5NG5FY2NERGwwaVZGbGc?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-05T20:30+00:00"
+    }
+  }
 }
