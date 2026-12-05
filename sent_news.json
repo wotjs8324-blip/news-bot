@@ -1,29 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261204106500009",
-    "https://www.yna.co.kr/view/AKR20261204109200055",
-    "https://www.yna.co.kr/view/AKR20261204111000004",
-    "https://www.yna.co.kr/view/AKR20261204110200061",
-    "https://www.yna.co.kr/view/AKR20261204103451051",
-    "https://www.yna.co.kr/view/AKR20261204098600017",
-    "https://www.yna.co.kr/view/AKR20261204040651003",
-    "https://www.yna.co.kr/view/AKR20261204107700530",
-    "https://www.yna.co.kr/view/AKR20261204109400053",
-    "https://www.yna.co.kr/view/AKR20261204108300053",
-    "https://www.chosun.com/sports/football/2026/12/04/G5TGCYJUGJRTMYZUHEYDOMZZGQ/",
-    "https://www.chosun.com/politics/politics_general/2026/12/04/5GM72GDRSVEUZJVULHK3UN7LIU/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GEYTKN3DGIYDSOJWGVTGEMJZGY/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GM3GMZDFGEYDIYTCGMZTQNLEMI/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/MQYDAYRTGRRDAZLEMI4DIMRXME/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/G44DGNRVGQ2DAYRTMRQWENBTMY/",
-    "https://www.chosun.com/economy/tech_it/2026/12/04/GMZWIMJXGBQWIN3GHEYDMOBYMQ/",
-    "https://www.chosun.com/kid/kid_economy/2026/12/04/UXVQYCVW2NAGJJLRBNBBDUOYAY/",
-    "https://www.chosun.com/economy/tech_it/2026/12/04/MI3WIMJQGBSDEMTCMZRTGZTGGA/",
-    "https://www.chosun.com/national/education/2026/12/04/C6MA7YDGDND5LHTRTSWTBO6EPM/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/G5QWMMJQGRQTSZLGHBQWGZJSG4/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GM3WCMTGGUYGCYTGMRSGCMBWGM/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GAZTSY3CMVSGMMBZMRSGKNBYMI/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GA2GCZTCGEZTONLEMUZGGMTFMM/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GE2DINJWHEZWIYZVGMYGKMLGME/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GFSDMMDBGUZWIMRQGZQWKYZVGE/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/04/GRTGIZJSGZQTCNBUGM2TEMJSMU/",
@@ -4999,7 +4975,31 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234770",
     "https://www.hankyung.com/article/202612049657H",
     "https://www.hankyung.com/article/202612049751i",
-    "https://www.donga.com/news/Society/article/all/20261205/135148151/1"
+    "https://www.donga.com/news/Society/article/all/20261205/135148151/1",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE9raW5hd1I3X2dxZlhCZzBKekFYYTVZMnhCbmFZS0FrWHVyRkFMQXVmbHpmaExveWU5RWJEUWpYSVkyXzdNTVhlMXVpZXRZWTJ3S0dPdHhOLTk1amVpa1NFNndaYTZldkIxdUd4bFdXSWxCS3loZk5B0gF3QVVfeXFMUE9ZbDB0Z0xFMDItNERteEVuXzNIY25EQnh5Q05weHFjeUh5bnV3dV9yYW01V3dvMkt1cUdHaUxQaVl1RnpISF9KV3hhS1RsYzVJVnpLeEV5T3Btd29hVG5Qa1hScWtOVUhtOFBpZG4tbktWOHg4c28?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE9sOVJtOTc4N21XSXlybTVHMjlINEVxM2x3aWVBMFhRUm45THc5aFhmMnJDa0E5MmVuRlhPYlBSOG1rcDlfb2JSdkJtZGpyWGRLODZBQXFxRWI1dEh1LUhvMlIzZkotQWRMVTVMRXJ2LVY3SDVseWlKVdIBeEFVX3lxTE4tdjdHRm9ncTdYYTFJd1ZULVMtdUZOWllPMlNCeUU0a3NBMFFCVElJeWFoT1c4WXgzbmotbEFwaWNHU2NlS2NkT2Y5MFpZQ25BM1RkY3Nuc1FvMGlUUkNwTGpub2pSajFiS2lZSUY1bzZjakxYZkdkeA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE91RG5xdTVqbTU5RXBDeWhHSXhzOUtEdFVoSkhtY2JIZWIwVnZiRXY4WTNHTmgzV1I2OWlzUHI1cmRORjZpMGFjSTNWSkZmVy1XQ1c4T1UwOUw4THdTVWliVHRYUjNEaURINlVabGotTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XRWVTUGJKT2xwWThCSGd5a3MweGl2VzJkc1QzNHYxWmliUjFaN3NseHBTMmVIZkZKRGFsWmd4TGZITEZnYkxzUDVqNTNWQWRVTTJjYXkzN3JRRmFvTWxjVDZ5MlllMG1HNy1fM2dudw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE56NFo1U3U4X09kdnhBQVV3VkZWQjNQdEdoLUdyTmFraklKdHNkQkxBTEdLV1dVVlVCVGoxeVdlYUtqSDhHamtjcjRLcEk0aEFiWVBoMHJfVW9rZGtRYmc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261205183253mHX",
+    "https://www.yna.co.kr/view/AKR20261205047800007",
+    "https://www.yna.co.kr/view/AKR20261205048100007",
+    "https://www.yna.co.kr/view/AKR20261205047600007",
+    "https://www.chosun.com/sports/football/2026/12/05/MNRDGNZTGJTGMNDCHFSDAMZYHA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/05/GMZTIYRWG5RTAOBQMQZDMZRXMU/",
+    "https://www.chosun.com/sports/football/2026/12/05/GQ4DKY3FMNSDQOJXGJSTGNBSMU/",
+    "https://www.chosun.com/sports/football/2026/12/05/GQZWIMDDMQYDGZRYHA4WGNBQGQ/",
+    "https://www.chosun.com/jp/international-jp/2026/12/05/T75V2LWR7RG37NQKITSRMT7OPA/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/05/FRIFOHINVVCRVHS3MQTNQCZ3GI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/05/XDJKOU2ZNNDAVAYFF3PW5W4A4I/",
+    "https://www.chosun.com/jp/international-jp/2026/12/05/BO5YAB4PSBFE7CJXPZC2QUAX4A/",
+    "https://www.chosun.com/jp/international-jp/2026/12/05/ADB7V6R6ONGOJPA6JSI3CQ7HVI/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879176&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261205_0003897144",
+    "https://www.newsis.com/view/NISX20261205_0003897140",
+    "https://www.newsis.com/view/NISX20261205_0003897093",
+    "https://www.newsis.com/view/NISX20261205_0003897092"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9088,5 +9088,21 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE43WTFkUTlLalJteExvTEVSY19MZ005TzQybk90cDdjMmNXMWJBQzhJMUQ4dkxldzZwZU40Qi1PeG03VWZyQ1YteVBTV0tfNGlVcWRqcnRvcw?oc=5",
     "https://www.hankyung.com/article/2026120406281"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-05T09:45+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-05T09:45+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-05T09:45+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-05T09:45+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-05T09:45+00:00"
+    }
+  }
 }
