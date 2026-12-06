@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261204135900061",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9QZzc5WlFqYTA4VklZS3llVVVjVjBYdUdtNjM4WTcyazREU3d4bkswSWs4Vk1HVEtOQ3dyTVA2SWxyMmxCWnBJbWMzRXJrWHBjb2JZTnZNR0pXeU9kMXQ4dlN6QllXdlhFeFp5amFYdw?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UTWh5aFh0ckhUbVlhX1VJaFJ6a3c2M1R6bHNPTVVOU1FzdmtVQkRhZndCTjg4S0xnSGprLWZFMUdTZzVyUHUtUnVVUFl3aDlHdjZ0dnloN1djT2hoVXFRanc3VTdBLWw1Q01ZeHhQbw?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5PeWFuUERJOTdhaW5EdE5rQXVPb00tSllsUnNVc2hNSWFqSVFPU3lSQjhUX3RRU1h3eDctMVJvU3c2RHRuYjFaZS1RQ0RRVEJEREg0bWxTT2FKN1RlZG5TaXNoVWRQOHZqUi0zYmcxYw?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205094434Ysl",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261205094358NRR",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205094250tpS",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205094158tuK",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205094056eqa",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205094010E9j",
     "https://www.yonhapnewstv.co.kr/news/MYH20261205093951agm",
     "https://www.yonhapnewstv.co.kr/news/MYH20261205093901aST",
     "https://www.yonhapnewstv.co.kr/news/MYH20261205093804urB",
@@ -4999,7 +4989,17 @@
     "https://www.newsis.com/view/NISX20261206_0003897740",
     "https://www.hankyung.com/article/202612037131i",
     "https://www.hankyung.com/article/202612051052i",
-    "https://www.hankyung.com/article/2026120510407"
+    "https://www.hankyung.com/article/2026120510407",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9KUFdWeUJRc0luVmZMX2tWREhtLXA3WWFZUkhKSEFiQ2F5UlZrdkJKOC1SRWduT2lzbTNZRVh4U1psbGcxd1VNcDNLZl9MemZjMjd2QlNNTF9PTVU?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uZkNpdGw5d2hPdDZNaldvZ003dlNZemFFcm9tSTFxOHg5OEpSSjY4dG9aUnlWQngwQk9XeTZQY0d2M3RCSnpROG1ZZDR4YndKdjlCdG8yak9CSktvSnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE45VExEbF9PcFVDOUtWVjRzQjRiSE5iTHlYUF9PSVRtZC1hemZhZ1FaU0drbmJzYWgwUXJraWZ4YmNhTGl2UHQtYlJkek42OU53bGYzZ2NMb0twTXJ4WGc?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/MI2WEZJYMM3DOMZRMFRTKN3GG4/",
+    "https://www.chosun.com/sports/baseball/2026/12/06/GU4DKZJVMUYTGZBWGBSDEZDBHE/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/GJRWCM3FHA2TOZRRMY3DAMZRMY/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/06/JABHBCOVRZCTZFU6ATU4IE4F6Q/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/06/KRJBKEZKSNC23J57OTWNOCT6BQ/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51MlpOX1ZJVTJDMXM1akZsaTV4bzdDOUlBUUpQZkVqTGVjU01ZR091UERjckRJM0RrcHJuaGtpTmJhdF9VNUl6aDVac05oR2QxTjVsQ1V3?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLdmgtNHhEb3p5WmtaWGNjOHNIcVhMUWpfYktDaWM5VWVfS0V1SmFkUVJvNjl3R2hhNEdPQU90Z29lY212d3BZZTNDa1BycTduTUhHdWdR?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9090,5 +9090,9 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zX25kUVRzYm1uM2RRSEdYcTB1c2dxMnNzbzd2aGk4U0pGbFNzZWkxa1BkRTFrandhSE9TUXZtWGZsUklXUDBLcjdUTjNNVUNpb3E0QVRqeUw5M1Q5NG5FY2NERGwwaVZGbGc?oc=5",
     "https://www.hankyung.com/article/2026120623311"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-06T13:30+00:00"
+    }
+  }
 }
