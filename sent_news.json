@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261205026600064",
-    "https://www.yna.co.kr/view/AKR20261205028100089",
-    "https://www.yna.co.kr/view/AKR20261205027700001",
-    "https://www.chosun.com/culture-life/broadcast-media/2024/01/19/U4XQM7F3FJHRNF2SWRUMAT6F6Q/",
-    "https://www.chosun.com/national/court_law/2026/12/05/KVRR52OFAVHGLD5WNHDNYESEJM/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/MQ4DSNRSG43TANJUGMYGEOJZMQ/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/05/MU2TSMDEG43WMM3GGQ3GGYZYGI/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/MIZWMYLGHBTDIYRTGEZDINBRGY/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/05/MU2DKMJXGJTGGYRYGI2DMNDDMM/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/HE2TGYLDGAYTOMRUG4YTEOLEMI/",
-    "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/MQ4TEZJSGE3DKZRRGA4WIYZQGM/",
-    "https://www.chosun.com/culture-life/broadcast-media/2024/01/18/B5JSR36DQJFJZLLKVX3JWI5UYY/",
     "https://www.chosun.com/politics/assembly/2026/12/05/LWFBQLJH65AUFDXIEICW4EBEFI/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/GI2TENZRGNRWGZJSGIYTCZTFMI/",
     "https://www.chosun.com/entertainments/entertain_photo/2026/12/05/ME2TKZRYGFRDSOBXGY3GCNJUME/",
@@ -4999,7 +4987,19 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1hTWkyLXZJSVNqdXpabVcwZ3BwVG5vMWhrdC13SkRfRnZzWHFoV0dwWkNaQ3ZhNTUyRnRBYUwxaWZuQWpzdTduVVkzNTE5NUpPUV9iSURn?oc=5",
     "https://www.newsis.com/view/NISX20261206_0003897769",
     "https://www.chosun.com/national/court_law/2026/12/07/GTROMSOVTNCVDKQOMMHFYNMHTE/",
-    "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/"
+    "https://www.chosun.com/international/japan/2026/12/07/7LPZSUF225G4BEI2RYWX5IICNI/",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EMHVFelVROHhBWWdXUUUtUEswMmd5aFpacGQ2d2ZnVnIydTZWNHd6OE43V3VjRVY1WG5hQmNNblRSVGtHa0JWRnpuRGdaekdVTVdKOGpBTEtuMllMclE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261207010745z82",
+    "https://www.yna.co.kr/view/AKR20261207001000071",
+    "https://www.yna.co.kr/view/AKR20261207001200079",
+    "https://www.yna.co.kr/view/AKR20261207000500071",
+    "https://www.chosun.com/sports/baseball/2026/12/07/GJQWCNJUGY2DANBRMZRGKYJRMM/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/07/GVRDGOBZMFSWGYRSMJRWMNZVME/",
+    "https://www.chosun.com/international/international_general/2026/12/07/MVTDEOLFMJRTIYLBMEZTANRSGA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/07/ME4WKNJYMIYTMMBXMMYGKZRSGQ/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/07/H7BXVYF66RGMDOY3ELCTGR4TEI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/07/TFMFEOZ2KFDKHLFRC7EGZZTCGQ/",
+    "https://www.newsis.com/view/NISX20261204_0003895354"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9090,5 +9090,21 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zX25kUVRzYm1uM2RRSEdYcTB1c2dxMnNzbzd2aGk4U0pGbFNzZWkxa1BkRTFrandhSE9TUXZtWGZsUklXUDBLcjdUTjNNVUNpb3E0QVRqeUw5M1Q5NG5FY2NERGwwaVZGbGc?oc=5",
     "https://www.hankyung.com/article/2026120623311"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-06T16:15+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-06T16:15+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-06T16:15+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-06T16:15+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-06T16:15+00:00"
+    }
+  }
 }
