@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878934&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878931&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878925&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12226818",
-    "https://www.newsis.com/view/NISX20261205_0003896979",
-    "https://www.newsis.com/view/NISX20261205_0003896976",
-    "https://www.newsis.com/view/NISX20261205_0003896973",
-    "https://www.newsis.com/view/NISX20261205_0003896932",
-    "https://www.newsis.com/view/NISX20261204_0003896216",
-    "https://www.newsis.com/view/NISX20261205_0003896966",
-    "https://www.newsis.com/view/NISX20261204_0003895767",
-    "https://www.yna.co.kr/view/AKR20261205027500001",
-    "https://www.hankyung.com/article/202612040847i",
     "https://news.google.com/rss/articles/CBMid0FVX3lxTE90Qm9DUHJRdTlPTWY1aG0yNHVLX1lCMDM3Z0hwclRxU1FiQXNOczFSakdUdEtDUDcxV1NNR3ZwNnBQWUU4OVFHT0JwcmhRdGlOM1djN01yRmhqQ3gtejQtR0dOekpSbG5YTTc5ZHZuSThWcTlBeGtn0gF3QVVfeXFMT0VnWGxOMEdmZGtJbi1VN0hvS21MOTF2bGt6WThkS3pWc3VFQm8wdURQdmJwQkxGdDdDMkFLT3U4NFFreVRCeU9XUHE3eFdXN3FEXy16Y0h0ZFRleC1YM3o0aEN1b1g0M0FjclU2aVo1c3VyZlVnckE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KckZEN1pnVGFwR1I3MGktNk9SM3pJUEhEMlhxN3BGRzZtVFU3SHR0TE54a1o0ZGhkRlJ0cFZablJZM2VaVDE0QVBtb0RQTXc2N3hXd3c3V3J6Uzh6TlE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZnRMQklzNnBsT0ZlcEg4Q1lFaW5yMDlXUGJFS0xxUlRjRHZRdlFLc3d1aklaenJFZ3BwcE1RSnVYckRCTXhqa0h0SnY2ZGFIS2pvUGstSkIxa1NWRXc?oc=5",
@@ -4999,7 +4986,20 @@
     "https://www.chosun.com/jp/international-jp/2026/12/07/VOR3VZMLEZEQFDTXHL6PPFGL7I/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/07/F2R2OEC2INHENOOOBMKWWQRXJE/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/07/XL2TS3XM2ZGHRJJPSJAVMQYKDQ/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/07/IYOZORL5K5FUNHPKY7VRFMENQA/"
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/07/IYOZORL5K5FUNHPKY7VRFMENQA/",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YblFxQ0toMHdGRlVlalp2T21BdTh0REo1Si15Y2RPYmNEWHMwSEpXMXp6MFpaMXBSWVVSRWd2MzQ2YnJsNnlLY0tHSEJxdm5tM0pqbEM1eEUzUGhSd2fSAWNBVV95cUxNbktyRmh5UnpFci12cGRLdlZRY2hBWTJEY3hUN1FvZUVSSWRLNjlDcFNORUpvb3IyMVZiV3JaMHJ0dWVxai1WbkZ0WG9ZVXFFWGhGT184ZlQ0MVU0VzJieXdPUFk?oc=5",
+    "https://www.chosun.com/jp/international-jp/2026/12/07/OGFEW6UETNEF3BG7YY5K7I2YEA/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/07/LRUP6SW5ZBB6HCCTOMOLCTTURY/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/07/FTO4WXGF4BHINAGMIIIXF7KNMI/",
+    "https://www.chosun.com/jp/economy-jp/2026/12/07/LVOZ6PK5CNEPPERUTFKX56CZVM/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/07/5MECFPOXXZAXHGJV5KZQI5PHDI/",
+    "https://www.chosun.com/jp/international-jp/2026/12/07/TDCO6MWDIVBLROT2GE723U4XQQ/",
+    "https://www.chosun.com/jp/opinion-jp/2026/12/07/JSSWJWPKCVE27CECMZMX7S6P3Y/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/07/LERHICXCHNC2BEUXIRQR6USCBQ/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ha0dva0h0R3lXNDl1X1phU0QzQm1DZUVxcE8xRkVBQ1ZyQ2U1bURaQ3RIVVk0ZUdmSjdSVWxweDBnM1I5OF85WW1uaGtEYkM2U0c1X093?oc=5",
+    "https://www.newsis.com/view/NISX20261207_0003897773",
+    "https://www.newsis.com/view/NISX20261206_0003897636",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261207014422qdz"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "엔비디아매출155조원예상치상회젠슨황사임후첫실적발표",
     "젠슨황없는엔비디아14분기연속사상최대실적전년보다두배증가",
     "엔비디아주가기대이상실적에시간외거래서반등",
     "엔비디아4분기매출전망예상상회시간외4급등",
@@ -9031,7 +9030,8 @@
     "고온건조강풍대형산불부르는날씨더자주급격하게온다",
     "은행들예금금리인상러시최고年4대정기예금증가",
     "정원오칸쿤출장관련공소청김재섭불기소발언들대부분이사실",
-    "100엔당820원환율19년만에최저돈쓰는맛나요"
+    "100엔당820원환율19년만에최저돈쓰는맛나요",
+    "트럼프미국금리높은건연준잘못대폭인하해야"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
