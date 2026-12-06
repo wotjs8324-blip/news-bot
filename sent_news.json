@@ -1,44 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/stock/12225987",
-    "https://www.mk.co.kr/news/stock/12225979",
-    "https://www.mk.co.kr/news/stock/12225977",
-    "https://www.mk.co.kr/news/stock/12225976",
-    "https://www.mk.co.kr/news/realestate/12225981",
-    "https://www.hankyung.com/article/202612050928i",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfYVRDOE5hXzAzeFNubGhoY2xOZzA4SkduN3BLbGkzZnBuQnVTcENpcXQyc2Q2anJBZmsySmFhT3NiZWl6dTBtS3gzY2wxZXowb1ZfQzdEOG8teUpFUW14QTVabGdTdw?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yTG42REVsQ2J0WlZRVXpkeERoQXBwbS1JX3VVSEVNLUNndzZxeGhwV1ZMVnk1U05UN2EzNEp5djU4b29ONWpGTEh1MnU5b1VMT2NCaUJ5RFR2QXVIOFlldC1laXplbW9Ta29j?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE9EMWt3T0VJMEpkX0Zqd3NlS2h5elZ5M2FyRHc3UlBnM29PVjBPRmpJWW9oSUtaNjFtZS02dkJZX0M4eFM3LTlKR1lCNWxXdFFtZnd3M3cyVzhaSHBYUHNzM0NtWW16ZGZIZ21R?oc=5",
-    "https://news.google.com/rss/articles/CBMidEFVX3lxTE84LWRoSmxvR2U5MXUybDU2RXVsbGw5RUVFYzFDaEN5cWNvaURMd2M5dlZJZjBDc3NJVXlpQmd2YnZKd3o1OGl6OE0wYkkzeVhrZ1h0THZzMmhvdHF3TkFmQV9lRXlDZk5oQkNMN1pUYkhqVE1w0gF0QVVfeXFMTUFrTnBqdVlmR1ZTbWptZzM5R1BET2pLQW0taHF5NnJ3Ni1tTFBUSThGZWQwMUxVc1U3eV9RTnA4Skh0Y2s0blkyOEJEbU8xdkdvQlpZbEV2SktQcFBMTEJ2WmJhdnZkR0JCXzdFZ250Ukx0Z2g?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBnTmhPbERyd1l2eS10RWNta2FpNHRtM3RJMWlOQXBzeGRWV19BOF8ybUVRMDU0Q0JsdjdoS1VfMlRMQThOQ2tVRFU5Q3lfeE9oM3ZjdVZhQURUUUFYUXE1bmk1TW9LRXhaZjJqM0hLQ0wtRzljd0Z1VzBB0gF6QVVfeXFMUDcyN0VOcEhZM2NzM29yTVNnSWJSWDdQTGNfcWI1UzVVdGZIZVN3MlYtczdZZ043dFU5eUdrMHEyUXkyN0c0SFlXS1ZEd0d6YXRkWWpsVzhTWm9lRmpGT1MtcGlFTU5ETldnV2NvWU9kbGY2bksyRGhqdmc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0wZVRER081TXl2RVltZ0tOTFVJbEJhYXNjSTlyWTN4ZnBPd0hkZUhyUWJPWDdaQUp2UU43S3hrcnNjempQeVBiV0NTbDhXUHozSTRJclZyenhjY1dHQWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CMlgwR3drZmlKcHdRQm1PbmZ4ZUFMVVV4eDNsUFFQR2VORll3SXRXWE12S0lSTjczdnZaRGFJVXc2OUxCekQ3UWlaeVUtOW9rbXpiWkpNdkhRUjZtY0E?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ERFVZUy00YUl0ZWVfTVFHMGJudThJZ29VUEFfc0ozLWZqZ082b25xTmdlaWdkWjkySlBoMVN3UHFRT1B5QlNFTjJVQlF2ajNWanRZOWVEZDJ0dk03elE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUYXN4eU9yZU9zSkw1d29veHUzT1VxaFE2NVhnbVZHVWZVSHlUYmhKelM4bk1rR2R5OTJ2VmhhVUVVU2FsakwxSlJPaHBHWGhLMUhRSUVmVUZVREdnYWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9DQlAwQ1VnY1dBcnJlNUs1dWtjeE9JU1JNNngyTk5kQ3dobDkyMDBOdjZMYnYyMkd5b0RUd0FUdlB5UDlIMEN1c2xyd0ZGUDk3RWYzb3Iwb3JEQUtxdjgtU01lVdIBY0FVX3lxTE9DQlAwQ1VnY1dBcnJlNUs1dWtjeE9JU1JNNngyTk5kQ3dobDkyMDBOdjZMYnYyMkd5b0RUd0FUdlB5UDlIMEN1c2xyd0ZGUDk3RWYzb3Iwb3JEQUtxdjgtU01lVQ?oc=5",
-    "https://www.yna.co.kr/view/AKR20261205006500071",
-    "https://www.yna.co.kr/view/AKR20261205006100034",
-    "https://www.chosun.com/economy/startup_story/2026/12/05/K5E27WPVINHVPB7UQ3UK6DXZRA/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/05/4USF2S5JVNH2NPQRJQVSO6PSEM/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/05/U6SF7OP7AJHNVBC2BOMOAKMVQI/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/05/KLZQGDPF3VCCNGED23MQN5T4X4/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CU0tmbHh0eHo4UVVNdnRPV2hwNHhkVGlFX1F2Y054SE1yOEZmeDcxNVhQNllzdC1PbFBUbE9BY2pGNDZBOG1MVDBHUXNZMTlnbDVxdFJn?oc=5",
-    "https://www.newsis.com/view/NISX20261205_0003896861",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10UEI4NDM5c1ZwaUJFVlN6b2Z5dkZoUC12eVJ6aEJwaHBhLVN2RnVJbGQta0tha2ZvSnJTZWh5dGI5c1JmWlJ5ZXExeUZfOGdtTVpWM1c3dXlSbGlkZGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51eEtXMEVnMWxKM1QzRzZLaW9iLXpnM0d1Y3Y4TGhtXzVIZzF4a19fSVhYNDBZU21fYnoyNldVeHBLLXYzR1lFZWFDcGlMMmRvQ014bnVPV2dwYW8?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB4ZWVfdEM2SmhPamZQSU1HcTBhZUYxSFpqc0JYUzY5VFpnNkJzSmJ2bUltOG1EVWdqSFZ3X2VMTFkzVkJzd0FLdEVXVDl2R0QyVjZlbkxXYm1mSnhoRTktNEt0ckw1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CYnBIcmppeUo1NzZUbks1MFZTSTlTMEljMEoxdk4xV0JHdGNVWWZpTDZab19MZmdpelNoSGtMbnNIRmVGTGp6YlQ4dnBIcmV6ZG9CeWwtUzdTMWlWakE?oc=5",
-    "https://www.yna.co.kr/view/AKR20261205007900053",
-    "https://www.yna.co.kr/view/AKR20261205007200071",
-    "https://www.yna.co.kr/view/AKR20261205007400055",
-    "https://www.yna.co.kr/view/AKR20261205006700075",
-    "https://www.chosun.com/sports/world-football/2026/12/05/MFRTQZTDGY2DOM3DGE4DSNTFGM/",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878679&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878680&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261204_0003896648",
-    "https://www.newsis.com/view/NISX20261204_0003896835",
-    "https://www.newsis.com/view/NISX20261204_0003896720",
-    "https://www.newsis.com/view/NISX20261202_0003892482",
     "https://www.newsis.com/view/NISX20261204_0003896656",
     "https://www.newsis.com/view/NISX20261204_0003895449",
     "https://www.newsis.com/view/NISX20261204_0003896480",
@@ -4999,7 +4960,46 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234854",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234852",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234849",
-    "https://www.mk.co.kr/news/realestate/12227243"
+    "https://www.mk.co.kr/news/realestate/12227243",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFA2b1RiSWk5b0F4ZWxhaHJ5bkdndFdhX0hRRk9GbzdnX19IMXItR2l2M29ORWRpajR4VlBCdUhWX3p0d2NvdXdXQUlYZXZHTnotcUw4ZXdkTzNpN0Rva01GSVd1LXJJNWNOalJ1QjhjNA?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261206180422gbh",
+    "https://www.yna.co.kr/view/AKR20261206043400063",
+    "https://www.yna.co.kr/view/AKR20261206014351009",
+    "https://www.yna.co.kr/view/AKR20261206026551053",
+    "https://www.yna.co.kr/view/AKR20261206043500064",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/HA3WIYRVG43TKYJUGA4WKN3EGQ/",
+    "https://www.chosun.com/opinion/economic_focus/2026/12/06/IRAUB2DSWJDODIJQX4SOBADRL4/",
+    "https://www.chosun.com/sports/sports_photo/2026/12/06/GFRDAZJXGI4DSNZTHBRDIODCME/",
+    "https://www.chosun.com/opinion/economic_focus/2026/12/06/3JW5PMTCBBDL3DHOL3XJREIF5U/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/HA3WMOLDMYYGCNTCGE3TMNLGMQ/",
+    "https://www.chosun.com/sports/world-baseball/2026/12/06/HFSGMYZQGMYWEMJZHBSGGNBVHA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/06/HFQWKYZSMUYWMODEGVSTGMRRG4/",
+    "https://www.chosun.com/national/people/2026/12/05/D67MBKSYUNHQ5FZPXDEC3Z6ASQ/",
+    "https://www.chosun.com/jp/economy-jp/2026/12/06/QL2WD6NHCJFZNOHFD7DPORX3IY/",
+    "https://www.chosun.com/jp/economy-jp/2026/12/06/V45RCVOGSBBKJDQ44HILNM6DHE/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/06/GBCYL6FI4NG7RE7KS6FRD3HFDI/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91QnVVREs4QnJxejhqcEJnblEtRF83b2RmQUllckVGR2RZN2lka19Ba1c1LUpoSUhGOW5HMGxVSGhxQ2tocUVLdHJNX0VWYU9KT1ByQjJB?oc=5",
+    "https://www.donga.com/news/Politics/article/all/20261206/135150463/1",
+    "https://www.donga.com/news/Inter/article/all/20261206/135151275/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879954&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879951&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879947&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879944&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261206_0003897690",
+    "https://www.newsis.com/view/NISX20261206_0003897684",
+    "https://www.newsis.com/view/NISX20261204_0003896170",
+    "https://www.hankyung.com/article/2026120623391",
+    "https://www.hankyung.com/article/2026120623301",
+    "https://www.hankyung.com/article/2026120624021",
+    "https://www.hankyung.com/article/2026120623291",
+    "https://www.hankyung.com/article/2026120623321",
+    "https://www.hankyung.com/article/2026120623931",
+    "https://www.hankyung.com/article/2026120623941",
+    "https://www.hankyung.com/article/2026120623991",
+    "https://www.mk.co.kr/news/stock/12226212",
+    "https://www.mk.co.kr/news/stock/12226336",
+    "https://www.mk.co.kr/news/stock/12226462",
+    "https://www.hankyung.com/article/2026120623511"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕증시하락세계속sp50017월이후최저",
     "뉴욕증시3대지수동반하락마감공포지수116급등sp5007월이후최저",
     "계엄해제표결방해추경호오늘1심선고",
     "엔비디아실적앞두고다우849포인트하락sp5007월이후최저",
@@ -9031,7 +9030,8 @@
     "매경올해의금융인상박상진산업은행회장",
     "10억이상금융자산가50만명첫돌파",
     "남미경제권메르코수르와韓5년만에무역협상재개",
-    "pc1년새25칩값급등에내구재물가17년만에최대상승"
+    "pc1년새25칩값급등에내구재물가17년만에최대상승",
+    "용인기흥집값상승률1위안양동안구뒤이어"
   ],
   "opinion_date": "2026-12-05",
   "seen_opinion_links": [
@@ -9089,21 +9089,5 @@
     "https://www.hankyung.com/article/2026120406281",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zX25kUVRzYm1uM2RRSEdYcTB1c2dxMnNzbzd2aGk4U0pGbFNzZWkxa1BkRTFrandhSE9TUXZtWGZsUklXUDBLcjdUTjNNVUNpb3E0QVRqeUw5M1Q5NG5FY2NERGwwaVZGbGc?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-06T09:00+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-06T09:00+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-06T09:00+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-06T09:00+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-06T09:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
