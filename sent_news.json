@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879075&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12226113",
-    "https://www.mk.co.kr/news/economy/12226109",
-    "https://www.mk.co.kr/news/society/12226878",
-    "https://www.newsis.com/view/NISX20261205_0003897074",
-    "https://www.newsis.com/view/NISX20261205_0003897063",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234750",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234749",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234748",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234744",
-    "https://www.hankyung.com/article/202612037819i",
-    "https://www.hankyung.com/article/202612037748i",
-    "https://www.hankyung.com/article/202612025209i",
-    "https://www.mk.co.kr/news/stock/12226879",
-    "https://www.mk.co.kr/news/stock/12226116",
-    "https://www.mk.co.kr/news/stock/12226112",
     "https://www.hankyung.com/article/2026120513087",
     "https://www.hankyung.com/article/2026120512967",
     "https://www.hankyung.com/article/2026120512947",
@@ -4999,7 +4983,23 @@
     "https://www.newsis.com/view/NISX20261207_0003897880",
     "https://www.hankyung.com/article/202612072951H",
     "https://www.hankyung.com/article/2026120729047",
-    "https://www.yna.co.kr/view/AKR20261207018000009"
+    "https://www.yna.co.kr/view/AKR20261207018000009",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1veEJsUFdPWDlTSlZUcjQzWk1PSXNjVlA1d1VGUHVKX013YVNwTkxrbzc0WjRUSGZ3ZE5KU2FqbVBIekRfOU81elUtMm0wMmJRektHUWtoRWxLQXJmOXp6MGpyTdIBY0FVX3lxTE1veEJsUFdPWDlTSlZUcjQzWk1PSXNjVlA1d1VGUHVKX013YVNwTkxrbzc0WjRUSGZ3ZE5KU2FqbVBIekRfOU81elUtMm0wMmJRektHUWtoRWxLQXJmOXp6MGpyTQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB1VmZlX2VDNE1mZUp3cVo3LUJ5X2lKa1ZVUHI1UGg0SVhaNE5qY1NiSnBlYkdKUXdNVWRKUkF6Z1JsSU11U3Y2TGk5VGJtZ09leDI1enBnaHI1VElFakNpeVJYMNIBY0FVX3lxTFB1VmZlX2VDNE1mZUp3cVo3LUJ5X2lKa1ZVUHI1UGg0SVhaNE5qY1NiSnBlYkdKUXdNVWRKUkF6Z1JsSU11U3Y2TGk5VGJtZ09leDI1enBnaHI1VElFakNpeVJYMA?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE91dmpSb0J6Q3YwU3pkRXdieGhjWXdTc3ZXak1wbmpBdEp2c3p0UG5MUlBoZzM2aUp2SkNiSlZTMU9odUhTX3VhQTVoVkNqNzlaUXNiMS1aVWFMYncwR0RyMUlySdIBY0FVX3lxTE91dmpSb0J6Q3YwU3pkRXdieGhjWXdTc3ZXak1wbmpBdEp2c3p0UG5MUlBoZzM2aUp2SkNiSlZTMU9odUhTX3VhQTVoVkNqNzlaUXNiMS1aVWFMYncwR0RyMUlySQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261207014600051",
+    "https://www.newsis.com/view/NISX20261207_0003897904",
+    "https://www.newsis.com/view/NISX20261207_0003897882",
+    "https://www.newsis.com/view/NISX20261207_0003897903",
+    "https://www.newsis.com/view/NISX20261207_0003897886",
+    "https://www.newsis.com/view/NISX20261207_0003897899",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234925",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234924",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234921",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234920",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234899",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBTa3U3Y3F6eURXRERQYS1NNXphOUhBNWRtaDhvTnp3UG5pTzNXRHR1NkdxVUJJbXllQkNTNDlvNDJpOUpjV0xSWHVvM2pkcWRTWjQ2a0dBdVpLcnJGZy1rTFlCSdIBY0FVX3lxTFBTa3U3Y3F6eURXRERQYS1NNXphOUhBNWRtaDhvTnp3UG5pTzNXRHR1NkdxVUJJbXllQkNTNDlvNDJpOUpjV0xSWHVvM2pkcWRTWjQ2a0dBdVpLcnJGZy1rTFlCSQ?oc=5",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5234905"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "엔비디아내년매출75증가기존전망치웃돌아",
-    "엔비디아실적경계감에일제히하락sp5007월이후최저",
     "엔비디아호실적에프리마켓서삼전4sk하닉5상승",
     "美증시하락엔비디아호실적5천피회복시도하나",
     "수능ai부정행위당정협의김종철경찰청장후보자청문회계엄표결방해추경호선고여중생살해배후의혹여성구속심사",
@@ -9031,7 +9029,9 @@
     "대세하락기와는다르다부동산전문가진단이유보니",
     "트럼프美금리높은건연준때문대폭인하해야",
     "한국시간10일기준금리결정주가지수선물일제히하락",
-    "5돌파vs4하회내년美금리예측2023년이후최대격차"
+    "5돌파vs4하회내년美금리예측2023년이후최대격차",
+    "국민의힘부끄러운것은전문대졸업장이아니라그졸업장을지운손한준호지명철회해야채널a",
+    "대형참다랑어쿼터75금융자산10억이상50만명돌파나스닥23시간거래"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
