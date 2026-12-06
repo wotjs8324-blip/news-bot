@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE90Qm9DUHJRdTlPTWY1aG0yNHVLX1lCMDM3Z0hwclRxU1FiQXNOczFSakdUdEtDUDcxV1NNR3ZwNnBQWUU4OVFHT0JwcmhRdGlOM1djN01yRmhqQ3gtejQtR0dOekpSbG5YTTc5ZHZuSThWcTlBeGtn0gF3QVVfeXFMT0VnWGxOMEdmZGtJbi1VN0hvS21MOTF2bGt6WThkS3pWc3VFQm8wdURQdmJwQkxGdDdDMkFLT3U4NFFreVRCeU9XUHE3eFdXN3FEXy16Y0h0ZFRleC1YM3o0aEN1b1g0M0FjclU2aVo1c3VyZlVnckE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KckZEN1pnVGFwR1I3MGktNk9SM3pJUEhEMlhxN3BGRzZtVFU3SHR0TE54a1o0ZGhkRlJ0cFZablJZM2VaVDE0QVBtb0RQTXc2N3hXd3c3V3J6Uzh6TlE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBWZnRMQklzNnBsT0ZlcEg4Q1lFaW5yMDlXUGJFS0xxUlRjRHZRdlFLc3d1aklaenJFZ3BwcE1RSnVYckRCTXhqa0h0SnY2ZGFIS2pvUGstSkIxa1NWRXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5EVGh6YU1nNlRRak5wMjY5dzN5U0VrUTgtSHJiVzNyMGktTnRVMkVHcXUwSlRvT01TR2Z2LURvdE50ODJKakF3dUJPbHhKV3l3M3o4MEhndnM3NGJKYnc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yOFlXSGJuVmZzczYzZWdRc2x6c0NvdXdjSUk0SVVfR2JwSkhyRE9sUy0xdlJVemF2YlhZSDY4aS1neVphcmVzYWZsZ2NqMHpieHZaQzZ5bEVBbThUckE?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261205111714QuY",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261205111644Xzd",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261205111637X7o",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205111515snM",
-    "https://www.yna.co.kr/view/AKR20261205029200051",
     "https://www.yna.co.kr/view/AKR20261205028700009",
     "https://www.yna.co.kr/view/AKR20261205028900530",
     "https://www.chosun.com/sports/baseball/2026/12/05/MI2GMOBXG4ZGCYTBGRSDIYJWGQ/",
@@ -4999,7 +4989,17 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ha0dva0h0R3lXNDl1X1phU0QzQm1DZUVxcE8xRkVBQ1ZyQ2U1bURaQ3RIVVk0ZUdmSjdSVWxweDBnM1I5OF85WW1uaGtEYkM2U0c1X093?oc=5",
     "https://www.newsis.com/view/NISX20261207_0003897773",
     "https://www.newsis.com/view/NISX20261206_0003897636",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261207014422qdz"
+    "https://www.yonhapnewstv.co.kr/news/AKR20261207014422qdz",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ZSmpnM0V4WkZkTkNrMEcwRFVoa1htalBFeHA2MlM0NWNZeklpU09qRDZiMmo1Q0NROU41ZUJZV1l0U1VHVGZ1RjZSUmR4S0o5cVR3VGRzQkVodjF6UkFoUjQ0YkhhQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5makd1WklKTDJIRU1LQW1DV25ZMEtpSmxVNGNGUmladU5tT2ViVmp0RW1iU1pzcjA5MDR6UGhsdVBBREJCVXRjd2tTVUJCdXlfSS1oNzlpTmhZQUU?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1SE9VajdUMXJnQ3laam1TNjZVSWV5MklwWmFDVkNwZ014RHhDSmw2RXdlYWZXbUVuRS1QNGNhY1hqTGF0cms0N0wwMDVSdm15VlJCNFVVNWVLMnVtQ2ZBbm5tdERLWkhaM2FreU13Yw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNUlpNd2RLRGZkSjQ4RkxMQ3hpZzRNVkxyZTd0MmhiNGRzdW1sUXdOM3h0eXdXZk1yWC04b2MxX2VucEhQZzVxYzdDNjRjR0lKejh6Q252WHVWX1dPQkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYnNVVWU3R0RES1g5R1RUcXhKaVJsNElLb2ZFdDYzdURLY3pnNkdFaHdvLTJJVGppLWxLNzdRU0oxTmFqSGZRNkdiaHBWYmhCUklEMFVlNVJXZU5DT3c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQMDQxc3FhclpNaHNxc2o5TlVDSDI0QXlNNVZuQUhFWHFZWndJZnJhZzBOR3ViM29SYlgtTHRzUUZUU1BYb3B4Zkhaa3VrSl9KRUFqQzVXYXNhTDM2emc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261206051051079",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/07/GO6LQDCWIBA6NOUV3GHUD2TFCI/",
+    "https://www.yna.co.kr/view/AKR20261207001500071",
+    "https://www.hankyung.com/article/202612040847i"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "젠슨황없는엔비디아14분기연속사상최대실적전년보다두배증가",
     "엔비디아주가기대이상실적에시간외거래서반등",
     "엔비디아4분기매출전망예상상회시간외4급등",
     "실적은좋은데美sec엔비디아투자자공시오도여부조사",
@@ -9031,7 +9030,8 @@
     "은행들예금금리인상러시최고年4대정기예금증가",
     "정원오칸쿤출장관련공소청김재섭불기소발언들대부분이사실",
     "100엔당820원환율19년만에최저돈쓰는맛나요",
-    "트럼프미국금리높은건연준잘못대폭인하해야"
+    "트럼프미국금리높은건연준잘못대폭인하해야",
+    "트럼프美금리너무높은건연준잘못대폭인하필요"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
