@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261204_0003895715",
-    "https://www.hankyung.com/article/202612037131i",
-    "https://www.hankyung.com/article/202612051052i",
-    "https://www.hankyung.com/article/2026120510407",
-    "https://www.mk.co.kr/news/realestate/12226021",
-    "https://www.mk.co.kr/news/realestate/12226019",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91YlNScGhlekxXN0NOcWR6X3lmZWdjcGhlUWxjZ0V0TXFVb0YxczVGaGhwRjBWa1VuUTdCZE5TdWVNZU9nYUtWRjhiMVpGWUdZNk42b3NhNmR1b3lQeW0zb1dvZlE1Zw?oc=5",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4NUNKSDhoQ1RyXzB6emdoTDNqcVZPUmZqVXFnWXZOYzdPSXNfQ2J2NDNNYVI2T1NQMTZrdVVoY1J3QV84Rjh5TW14bzFHWUhkcmdHZFhiRnpmOFJ2TXdyUW1RRThnbUhyWnVxeWdTSktPejlZQmRQTjJ30gF6QVVfeXFMT2xxLW9zbjE2SnRmSWhUYlhDTkxBRThybWdtM2k1WkZSQ2pjc1B0SDFmaVJSZmZ1S3VOM2h3elRlWWtFeFptcS1mOFlYWVMtOHl2YXVpOG5sNnBCeEk5QmlJaTlmdGk5RjlnUE81WkszSlFlaW5KelB5NlE?oc=5",
-    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IZmpmV2dVU3ZmX2lQb0JYalV0ZDJHdVBxSzlwN2JSektFYWVjUEFjM2QyVTF4eE9UMjNWSkJBSzVCRTl3TWR4SzY0VHhENDUtenNadjVSbG5PUHRWeUpfU3BaY1U?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612050928105Ha",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205092725Usq",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261205092509Ar6",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261205092451Mds",
     "https://www.yonhapnewstv.co.kr/news/MYH20261205092351961",
     "https://www.yonhapnewstv.co.kr/news/AKR20261205092327EuH",
     "https://www.yna.co.kr/view/AKR20261205022200055",
@@ -4999,7 +4986,20 @@
     "https://www.chosun.com/jp/culture-life-jp/2026/12/06/WB6FZFC6ARBF3FHHT424HMB6ZU/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/06/ZVSHGQNNZZAPHOJWNXOMHLSZN4/",
     "https://www.donga.com/news/Society/article/all/20261206/135152309/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880054&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880054&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SWXRDd0NCU0hpd3NVRW9zU3FQRjYxNkVTMUhqVWJ0TFR1bHZjZjFaa1NoMWt3NjNOZWdLNW54ZTBqdXltSjV5YlJZX3NnSHlnQ0lMZnpuVUhQTUNhLXc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR202612062158208FZ",
+    "https://www.yna.co.kr/view/AKR20261206021852005",
+    "https://www.yna.co.kr/view/AKR20261206016651055",
+    "https://www.yna.co.kr/view/AKR20261206051000079",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/06/R7SURDZBW5DRJG6C7YMKQ4XZCQ/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/06/XSQAFHEW7BAG5MPDQTT6F4NKL4/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880059&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880055&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261202_0003891743",
+    "https://www.newsis.com/view/NISX20261206_0003897737",
+    "https://www.newsis.com/view/NISX20261206_0003897738",
+    "https://www.yna.co.kr/view/AKR20261206035351001"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "엔비디아실적앞두고다우849포인트하락sp5007월이후최저",
     "엔비디아젠슨황사임후첫실적서어닝서프라이즈시장예상상회",
     "젠슨황없는엔비디아분기매출155조원전망치상회",
     "젠슨황없는엔비디아3분기매출155조원전망치뛰어넘어",
@@ -9031,7 +9030,8 @@
     "pc1년새25칩값급등에내구재물가17년만에최대상승",
     "용인기흥집값상승률1위안양동안구뒤이어",
     "코스피18폭락에도조용히웃었다공통점살펴보니",
-    "척슈머미국민주당상원원내대표2년후총선에불출마한다nyt"
+    "척슈머미국민주당상원원내대표2년후총선에불출마한다nyt",
+    "국힘한준호허언증인종비하李대통령지명철회해야종합"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
