@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/05/R4623DTC75BU3A3OQX5RELE55U/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaUTQzWTBZc3paMkxXNGlsSExpUm9CeWJWaVFfVFJmMTd3UlVyT2lPZVhRakRNTkNHTzE1amNEa1I3UE4yNlYzNmZzZUdVd3g3OUNfYXln?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1na3VhQjBZVWlIMTB5S0VIS2d2Ukd3R2NLalhwSjBnT2VZLVNRaG1HWTNSbDVmNFVEelFBSEtiZDluWU55ZTRod0tPRHgxdjhOZlhlaTdR?oc=5",
     "https://www.donga.com/news/Entertainment/article/all/20261205/135147714/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878951&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878950&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4996,10 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880102&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880100&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880099&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261207_0003897775"
+    "https://www.newsis.com/view/NISX20261207_0003897775",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qbHdWOV9oYlVaY0tpMGVwblZPY0l0VHJ0TXUyV3VscjIzakY0cmxmRWkxN1B4WjhJS2J6TmY5WTU5dkZMMk9pZWtrczd5eE9MNzRiTm5QZDBVd2NzUTBJQWtmMGRacHNiWFYtXzdIYw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261207002700098",
+    "https://www.yna.co.kr/view/AKR20261207002600009"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "실적은좋은데美sec엔비디아투자자공시오도여부조사",
     "엔비디아호실적에시간외거래3대반등",
     "엔비디아호실적에시간외3대반등",
     "미중러앞두고한일회담이대통령트럼프와대면",
@@ -9031,7 +9030,8 @@
     "트럼프미국금리높은건연준잘못대폭인하해야",
     "트럼프美금리너무높은건연준잘못대폭인하필요",
     "대문자로쏟아낸트럼프금리대폭내려라시장은인상100",
-    "트럼프미금리너무높은건연준잘못대폭인하필요ytn"
+    "트럼프미금리너무높은건연준잘못대폭인하필요ytn",
+    "아르헨빈곤율43대로농축산물수출역대최대에도민생악화"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
