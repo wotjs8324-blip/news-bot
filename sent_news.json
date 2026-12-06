@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Entertainment/article/all/20261205/135147714/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878951&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008878950&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261205_0003896990",
-    "https://www.newsis.com/view/NISX20261205_0003896918",
-    "https://www.newsis.com/view/NISX20261205_0003896981",
-    "https://www.newsis.com/view/NISX20261205_0003896989",
-    "https://www.newsis.com/view/NISX20261205_0003896984",
     "https://www.hankyung.com/article/2026120511707",
     "https://www.mk.co.kr/news/stock/12226831",
     "https://www.yonhapnewstv.co.kr/news/AKR20261205113234SZn",
@@ -4999,7 +4991,15 @@
     "https://www.newsis.com/view/NISX20261207_0003897775",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qbHdWOV9oYlVaY0tpMGVwblZPY0l0VHJ0TXUyV3VscjIzakY0cmxmRWkxN1B4WjhJS2J6TmY5WTU5dkZMMk9pZWtrczd5eE9MNzRiTm5QZDBVd2NzUTBJQWtmMGRacHNiWFYtXzdIYw?oc=5",
     "https://www.yna.co.kr/view/AKR20261207002700098",
-    "https://www.yna.co.kr/view/AKR20261207002600009"
+    "https://www.yna.co.kr/view/AKR20261207002600009",
+    "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3NWhXN3hDamVqOUV6WndRY3poVWJaMTFieEFYSG9UaG1kemJQc0xHVHZBbURMZ1FVSlQzbEJMWnlTRkliaWZqX2d4N0t1UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5SekZVb0JrYWlNWU82TnB1UVRpblNlODFXOXQ1LUVnZjhCckZBYXBfQkFPQUJPaEFtamQ2NTlJQzdXNHVrSDE5V2NSZkhzeWQ4aGFkbU1QV0NlYnhfMzBjdHVMONIBY0FVX3lxTE5SekZVb0JrYWlNWU82TnB1UVRpblNlODFXOXQ1LUVnZjhCckZBYXBfQkFPQUJPaEFtamQ2NTlJQzdXNHVrSDE5V2NSZkhzeWQ4aGFkbU1QV0NlYnhfMzBjdHVMOA?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FeGd6dnpCdmJfZnVzRHpSbVh2N0hac2lCREdIdGdacU80N2YyYTlJTUlrNzJ0Qm9oUmZkTXZFWmZDejhjN0l6N1NzSFNwbENPRm52QVJB?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaUTQzWTBZc3paMkxXNGlsSExpUm9CeWJWaVFfVFJmMTd3UlVyT2lPZVhRakRNTkNHTzE1amNEa1I3UE4yNlYzNmZzZUdVd3g3OUNfYXln?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880129&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261206_0003897703",
+    "https://www.donga.com/news/Inter/article/all/20261207/135152787/1",
+    "https://www.newsis.com/view/NISX20261207_0003897778"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "엔비디아호실적에시간외거래3대반등",
     "엔비디아호실적에시간외3대반등",
     "미중러앞두고한일회담이대통령트럼프와대면",
     "젠슨황없는엔비디아분기매출155조원임시ceo로드맵순조종합",
@@ -9031,7 +9030,8 @@
     "트럼프美금리너무높은건연준잘못대폭인하필요",
     "대문자로쏟아낸트럼프금리대폭내려라시장은인상100",
     "트럼프미금리너무높은건연준잘못대폭인하필요ytn",
-    "아르헨빈곤율43대로농축산물수출역대최대에도민생악화"
+    "아르헨빈곤율43대로농축산물수출역대최대에도민생악화",
+    "트럼프美금리너무높은건연준탓대폭인하해야"
   ],
   "opinion_date": "2026-12-06",
   "seen_opinion_links": [
