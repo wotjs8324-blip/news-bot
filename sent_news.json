@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/international/international_general/2026/12/07/UIRXZ2UGRZEDJPQ5TYBNJEI5HM/",
-    "https://www.chosun.com/medical/2026/11/19/H2KRPT7WCVCMROQQDHPP73TDZU/",
-    "https://www.chosun.com/economy/economy_general/2026/12/05/2IJCYT6S2RDNPEN55O5YYOYMUU/",
-    "https://www.chosun.com/sports/sports_general/2026/12/05/FQHCJ4QI4FBJNL2K65DHAUNKB4/",
-    "https://www.chosun.com/international/international_general/2026/12/05/Y3T4PVBF6FAHJNDX5OEE2GIBNE/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/07/HA2TMMTBGE2GINBVGI2GCNLBMY/",
-    "https://www.chosun.com/politics/assembly/2026/12/05/KRERACIANNHRBGQ2CCUHBEKDCQ/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/07/GZSTQYJSMI4TKNDCG5STOZRVMQ/",
     "https://www.chosun.com/national/transport-environment/2026/12/05/UBK3RUUQ2VGLXDVYEKZ2WXUBIA/",
     "https://www.chosun.com/international/international_general/2026/12/05/Q4NAAAN55NELLAHJSEIUD42HZU/",
@@ -4999,7 +4992,14 @@
     "https://www.yonhapnewstv.co.kr/news/AKR20261208031828fWk",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881918&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881917&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE91VndsNGsyNTNHSVJFN1lLakZpV3E2N3VRYzA1RjMwZ2ladm00dURHUVktV1VjV24yampzVXVTd1BlRjVrNGEyUzJyaFRvQ1J5NnZ4ZzFCWUgtZ2dya09ndHFDeXJsdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBZZHFuekQ2dVNjWHduamJZeWNLOVphZkdhMXUxUFpNakRDLUo0QzdxRWs5Y1pEQ1NacVhDdWFDVF9RZHNwMVZIbkZ3MHMtTUc1b3E0QklYTk1CUklQQ3c?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261208033743Enp",
+    "https://www.yna.co.kr/view/AKR20261208004400091",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/08/NNHGQTNFTJHZJCIX7XFTRWSPIU/",
+    "https://www.newsis.com/view/NISX20261208_0003899437",
+    "https://www.hankyung.com/article/202612085266i"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "루비오미국무트럼프북미정상회담에진지성사안될수도",
     "李대통령시진핑3번째만남中선전서32분간정상회담",
     "李대통령시진핑주석과韓中정상회담34분간만나",
     "아세안교역3천억불시대로오늘한일회담mbc뉴스",
@@ -9031,7 +9030,8 @@
     "증시하락에자산운용사3분기순익94줄어",
     "선관위특검성과없이수사기간연장영장11명중10명기각기소는0건",
     "美증시테슬라스페이스x합병협상무산영향하락세",
-    "4천조테슬라스페이스x합병무산머스크제국제동"
+    "4천조테슬라스페이스x합병무산머스크제국제동",
+    "합병무산에실망한테슬라투자자엔비디아사태까지겹치며산타랠리위협"
   ],
   "opinion_date": "2026-12-07",
   "seen_opinion_links": [
