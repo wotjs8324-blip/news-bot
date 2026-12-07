@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/music/2026/12/07/GAZTOMJZMU4DEZBUGAZWMM3EGY/",
-    "https://www.chosun.com/entertainments/music/2026/12/07/GI2DKMBTGQ4DMOBZGQYDIYRSME/",
-    "https://www.chosun.com/national/national_general/2026/12/05/AOG55JRPE5BT3ES6HIZ4IKUMX4/",
-    "https://www.chosun.com/national/court_law/2026/12/05/FPWHWAZRR5AJPCPUKQ2V3N2SBY/",
-    "https://www.chosun.com/medical/2026/12/03/5SO4ZSWK4FEANNSC252PB2FXWE/",
-    "https://www.chosun.com/entertainments/music/2026/12/07/GQ3GCZBSGNQWGMTDMUZDQY3GMM/",
-    "https://www.chosun.com/economy/tech_it/2026/12/07/GRSWKZRQGA2WKOJQGA4WGZLBGI/",
-    "https://www.chosun.com/international/international_general/2026/12/05/HG3HC7ZJGJDPPOMFN6HP2DSJLQ/",
     "https://www.chosun.com/international/international_general/2026/12/07/UIRXZ2UGRZEDJPQ5TYBNJEI5HM/",
     "https://www.chosun.com/medical/2026/11/19/H2KRPT7WCVCMROQQDHPP73TDZU/",
     "https://www.chosun.com/economy/economy_general/2026/12/05/2IJCYT6S2RDNPEN55O5YYOYMUU/",
@@ -4999,7 +4991,15 @@
     "https://www.chosun.com/national/2026/12/08/HNG7ABQLNNHW3PLB7BQVM6FQRI/",
     "https://www.chosun.com/economy/weeklybiz/2026/12/08/TG2ZRQOB3BB6TBF4RR3SCUZ5X4/",
     "https://www.chosun.com/premium/2026/12/08/S4K7OEK3LFED7CDTNVTEDBRC7U/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53TTMxeEhPdXQxRG84SzE3bWJOSnJ3OTFnZjFEYWVVVlZNRlFVQThEUVRYbkNrby1DNVZMZlJfNDNsRW4zZGFNWURIMWVsM0FZaG9aRHNn?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zUWxLMkszVXhIWGtNZjZQem9FMWVUT3FwN1RSV1BKeXpnLTF3UDQ4N1drWHFtemtxUlVJc2JGZDBMNDc4SmJXejd6WXN0czZvUWNzVFRQMUlIN0ZDeUlmdV9tWFFQN3lUbmpiODJNYw?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1SRGpTX1V5ZVRaSHJabUlUZmxmV1RNSF9QdmtQaXE4VWYtOWJ2ck1NTUROMHZ2SUc0dGxTV1FfbU1ob2l2aEE5bGttZHdOZW1yQzg3OFhvMEdzeGpRNlFjZHRNX0RxY2lmMEh1clZkNA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBsaXEzeXhFamN1MHEtM1EwS05xSUdKenlSaWc1V1lQVm9DaUpFUWR3QWVjTEhGV0RjQ2prdi1CTmRTYmI0eUpFZHcya1p4cFN0YVlfdS1mSDBOMzhiUVA3anVlcW9kZ2I3RUtYcUxSVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aZjVBcUNYNVd6QmhFSm13VzF4anpZOFUxWVNBVzE3NkkzVlZMNU1aYm5DS0haQ0lGRDBUb3pkWTZsemxYSU94cjl5MkhfNXRLT3lCSllnbmpUaXZ6ekE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261208031828fWk",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881918&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881917&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008881916&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "연준자문역ai낙관론자도비관론자도실망할것일자리감소생산성향상에한계",
     "루비오미국무트럼프북미정상회담에진지성사안될수도",
     "李대통령시진핑3번째만남中선전서32분간정상회담",
     "李대통령시진핑주석과韓中정상회담34분간만나",
@@ -9031,7 +9030,8 @@
     "종부세집값만으로결정되지않는다",
     "증시하락에자산운용사3분기순익94줄어",
     "선관위특검성과없이수사기간연장영장11명중10명기각기소는0건",
-    "美증시테슬라스페이스x합병협상무산영향하락세"
+    "美증시테슬라스페이스x합병협상무산영향하락세",
+    "4천조테슬라스페이스x합병무산머스크제국제동"
   ],
   "opinion_date": "2026-12-07",
   "seen_opinion_links": [
