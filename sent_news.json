@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261207132300017",
-    "https://www.yna.co.kr/view/AKR20261208033000004",
-    "https://www.yna.co.kr/view/AKR20261208030800003",
-    "https://www.yna.co.kr/view/AKR20261208038900017",
-    "https://www.yna.co.kr/view/AKR20261208040400061",
-    "https://www.yna.co.kr/view/AKR20261208056900002",
-    "https://www.yna.co.kr/view/AKR20261208055000055",
-    "https://www.yna.co.kr/view/AKR20261208057300001",
     "https://www.yna.co.kr/view/AKR20261208049600057",
     "https://www.yna.co.kr/view/AKR20261208050200083",
     "https://www.yna.co.kr/view/AKR20261208057000527",
@@ -4999,7 +4991,15 @@
     "https://www.yna.co.kr/view/AKR20261209004900527",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883825&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261209_0003901064",
-    "https://www.newsis.com/view/NISX20261208_0003900883"
+    "https://www.newsis.com/view/NISX20261208_0003900883",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9qMWhuSWxSdUlHWUloMGJEY3JfLUQtUDJGR0szTWljY05Mb1pkUmZraUxQT09lZzFaMmJBWjhmTGJyMU9uRkxNWExZQjlxYi1iaDZhcENXVTREQ2M1OXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5raGhGSjA4OFBYUDBRT1J0UWdJNnd6amwwZlIzdVQ4clBaVVZsUUZ0N1RwS1lmU0lWU3hhelNfTEVWZWdrZmh4VWxxRGNDYWRYYnJ5TzZIMjdENFM2bEE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261209004200071",
+    "https://www.yna.co.kr/view/AKR20261209004100091",
+    "https://www.yna.co.kr/view/AKR20261209005000099",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008883831&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261208_0003900789",
+    "https://www.newsis.com/view/NISX20261208_0003900850"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9092,5 +9092,18 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB2UUtabVRWOTFHa1hSNmhYNVlFZnBaZkRRTS1pNU1pbFRXRm45RTN4WWE1dUsyZWNpdWdzemJrQ2daR0l3S3EyRzI3WWVpNTJoOVA5RzhMdw?oc=5",
     "https://www.hankyung.com/article/2026120874701"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-08T19:30+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-08T19:30+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-08T19:30+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-08T19:30+00:00"
+    }
+  }
 }
