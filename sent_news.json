@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261209062800005",
-    "https://www.yna.co.kr/view/AKR20261209063300001",
-    "https://www.yna.co.kr/view/AKR20261209061900530",
-    "https://www.yna.co.kr/view/AKR20261209066200051",
-    "https://www.yna.co.kr/view/AKR20261209067300055",
-    "https://www.yna.co.kr/view/AKR20261209068100003",
-    "https://www.yna.co.kr/view/AKR20261209064800057",
-    "https://www.yna.co.kr/view/AKR20261209067600054",
     "https://www.yna.co.kr/view/AKR20261209066600504",
     "https://www.yna.co.kr/view/AKR20261209064400062",
     "https://www.yna.co.kr/view/AKR20261209067200062",
@@ -4999,7 +4991,15 @@
     "https://www.chosun.com/sports/baseball/2026/12/10/GEZTKNBQGM2TGNJRMJSGKYRZGI/",
     "https://www.chosun.com/jp/international-jp/2026/12/10/4XZUZSNHL5DAJMWD623ETEPA3Y/",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WOW9YSXhtX0VaY2J3NVVLaFN0UlRfQ2x3ckdKRXpGS3FTV2wzM2hSSk1DOWdIQU9YM05tTUR6QmFLeC1sZEphRjl2ZURjREQwai1tNmF3N19wV2hZRUE?oc=5",
-    "https://www.hankyung.com/article/2026120903791"
+    "https://www.hankyung.com/article/2026120903791",
+    "https://www.yna.co.kr/view/AKR20261210004500085",
+    "https://www.yna.co.kr/view/AKR20261210004100071",
+    "https://www.chosun.com/sports/world-football/2026/12/10/MU3TGNBQGY2DGYZVGA3GKOJVMM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/10/5CSGQ7D47BHJ7DBSPFQJ7UFIUI/",
+    "https://www.newsis.com/view/NISX20261209_0003901213",
+    "https://www.newsis.com/view/NISX20261210_0003902795",
+    "https://www.hankyung.com/article/2026120903761",
+    "https://www.yna.co.kr/view/AKR20261210004600072"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "파라과이대통령구속부른정경유착은행부실규모는2조원",
     "앤스로픽기대에뛰던뉴욕증시유가금리오르자다우sp500하락전환",
     "푸틴평화선언한날키이우종일폭발음1명사망4명부상",
     "수출1조달러돌파獨美中이어4번째",
@@ -9031,7 +9030,8 @@
     "파라과이전역서강풍동반폭우최소11명사망",
     "캐나다기준금리연275로올려고물가에2회연속인상",
     "캐나다기준금리25275로올려2회연속인상",
-    "美주택판매16년만에최저고금리에집값마저하락"
+    "美주택판매16년만에최저고금리에집값마저하락",
+    "트럼프연준에금리인하압박이메일은무력함의표시"
   ],
   "opinion_date": "2026-12-09",
   "seen_opinion_links": [
