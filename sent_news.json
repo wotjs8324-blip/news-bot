@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261209_0003901577",
-    "https://www.newsis.com/view/NISX20261209_0003901581",
-    "https://www.newsis.com/view/NISX20261209_0003901578",
-    "https://www.newsis.com/view/NISX20261209_0003901520",
-    "https://www.newsis.com/view/NISX20261209_0003901574",
-    "https://www.newsis.com/view/NISX20261209_0003901573",
-    "https://www.newsis.com/view/NISX20261209_0003901564",
-    "https://www.newsis.com/view/NISX20261209_0003901571",
-    "https://www.newsis.com/view/NISX20261209_0003901429",
-    "https://www.newsis.com/view/NISX20261209_0003901572",
-    "https://www.newsis.com/view/NISX20261209_0003901569",
     "https://www.newsis.com/view/NISX20261209_0003901565",
     "https://www.newsis.com/view/NISX20261209_0003901532",
     "https://www.newsis.com/view/NISX20261209_0003901501",
@@ -4999,7 +4988,18 @@
     "https://www.chosun.com/economy/int_economy/2026/12/10/BLMCKOFURNHXRO7BVSUK6WEH5E/",
     "https://www.newsis.com/view/NISX20261210_0003902801",
     "https://www.yna.co.kr/view/AKR20261210005000072",
-    "https://www.mk.co.kr/news/economy/12230461"
+    "https://www.mk.co.kr/news/economy/12230461",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1haGhqN0c3Nm4wdXhndkkwTjRkTHI2WFVfdFpVZDc4Wmxic1M5aU1JOWJPeVV3N1N2QzJXWVAyQ2MxMDVpZFVaWWtCNzJrcmhCblpLN2NRWWlobWRQRHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4wVnVCUHdCSmFUWTI4T1hwaGZNQjBtZTNjRzZZaVpzREVGUklSaHpsbEJJSHZqMGg1UElwaE1vRHR6VlJsQjZqZ1hjWlQ4eWJud1FsUGZtUUhLMzhOQ2c?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884431&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261209_0003902547",
+    "https://www.hankyung.com/article/202612100461i",
+    "https://www.mk.co.kr/news/stock/12229988",
+    "https://www.donga.com/news/Inter/article/all/20261210/135173664/1",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261210042214C6u",
+    "https://www.newsis.com/view/NISX20261210_0003902802",
+    "https://www.hankyung.com/article/202612100450i",
+    "https://www.hankyung.com/article/202612100448i"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,10 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "미중러첫정상회담핵확산방지그들만의평화선언",
-    "李순방중조작기소특검법의결당일재가野기습재가반발",
-    "국힘홍대서조작기소특검법폐지촉구도보행진법치파괴",
-    "14대대선출마박찬종전의원별세",
     "왕이미중러정상회담역사책에실릴사건",
     "10월생산자물가01하락농림수산품제외시02",
     "산업부기업자율준수역량강화모색수출안전판강화",
@@ -9031,7 +9027,11 @@
     "美연준만장일치로기준금리025포인트인상연400425",
     "美연준만장일치로금리025p인상400425",
     "美연준기준금리025p인상400425로",
-    "연준석달만에다시인상고용보다물가우선"
+    "연준석달만에다시인상고용보다물가우선",
+    "미국연준기준금리025p인상400425",
+    "美연준만장일치로금리025p인상내년두차례추가시사",
+    "美기준금리연4425로인상내년2번추가인상전망",
+    "내년fomc일정은금리결정은7회만"
   ],
   "opinion_date": "2026-12-09",
   "seen_opinion_links": [
