@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/sports/baseball/2026/12/10/HA3TMMBVMMYTQYZRGNRDSMLFG4/",
-    "https://www.chosun.com/economy/stock-finance/2026/12/10/MVRTKNTFG5TGMNRQG44DCYLBGQ/",
-    "https://www.chosun.com/economy/economy_general/2026/12/10/23BEA5IEHZCDRIGZF7TAFG3HDQ/",
-    "https://www.chosun.com/economy/startup_story/2026/07/20/3IPN66QPIRDLDMYCONGB4URF7E/",
-    "https://www.chosun.com/politics/diplomacy-defense/2026/12/10/FPICDULFOFCXTIEHE6RVBN6WMM/",
-    "https://www.chosun.com/economy/science/2026/12/10/HE4GCZJXGY3TKNBVME3DOMLDGY/",
-    "https://www.chosun.com/economy/startup_story/2026/09/10/G4VVFMJV6RC4RMLTXPDUOCKFCI/",
-    "https://www.chosun.com/economy/startup_story/2026/02/10/X3PBEOFW4VBRHKFCFIRTKQ5UXM/",
-    "https://www.chosun.com/economy/tech_it/2026/12/10/J472WW3ULNGRVBT5BK6ZH6CTYY/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/10/HA3DCZLEMIYGEMDGMYYTCMRUGM/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/10/MUYTKMRYMQ4TENRTMNRWEODEGQ/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/10/GA2GEOBVGI3TEOBYMQ4GGOBYGY/",
@@ -4999,7 +4990,16 @@
     "https://www.chosun.com/economy/weeklybiz/2026/12/11/X7BGXTBEWJBXXNZA4J2UZKOZXI/",
     "https://www.chosun.com/economy/weeklybiz/2026/12/11/CFNMOOHQZBAPDDUKNS3PNNNCT4/",
     "https://www.chosun.com/economy/weeklybiz/2026/12/11/YYVULYJHUZEPDGHPHKYGSWETJ4/",
-    "https://www.chosun.com/economy/weeklybiz/2026/12/11/6M5GZ23ZFVC53BZJZWQNADFJ5U/"
+    "https://www.chosun.com/economy/weeklybiz/2026/12/11/6M5GZ23ZFVC53BZJZWQNADFJ5U/",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15UXVaRHRyZUprbHN3N2cxQ01STzh1TWh2OXg4dXZIcU1XYm5HQUFmcG9Kb0xjdHBSMmxfN2NWcXJBS3d5ZXBIc0hsRG9hdXl2cFBrOVRpM3Bnbkk?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GMklMaVMyaHNPS0t5dTM4aDJfMnVzV3lZd2cxSTZPSjd0SmY5ZGZBR2dxM205aV9VeUNiMnRDVC15X0lOcHZiTnFQdGVHT0VZY0xoYV9kQWEtUU0?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE5TaFduYVFNUkJXcFJpeTRhX3BfbmdrVGtlT0E4dmRxZktEV2l2SEw5Nk9jUXQtb2pOSVRHRk5aUVBlcFY4Q1NiazdHUEpKQW1nb1JGOEJLblRtalMwekh3WW82aW4zQTMzQ1Q0?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5MZHNrM0Y2MzNWNXlrWXhSSXM4RFc0S21nNXhGWXRtM3NLd0dIaU1MS1BLS2JyZXV1NVJqUGR5c2JoeUh5RVkxaUhWU3hEQnVOd3pLZzNaSUljMjJxX0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0tNDBnSEhnSlhvcm9kNUlKM2ozWkw4REIwTmswNExpODdLeXd4UHJoLWpTcTZBZ29fM0xPOTNDTndoZkF2UEZOT0tURkxnX3p3WlUtYUlBOW9Ta2NBTHc?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/11/GM3TCYRWHAZWCMZUGE2GKMRQGI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/KBUVJKDHZVHEXAL6LO4S3PMGR4/",
+    "https://www.newsis.com/view/NISX20261211_0003904578",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235731"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9094,18 +9094,5 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TckMyRzVjak9aN3F3bVI4Z0Vkd3hMZ20zVTZsTlNHMWxMdEFFVC1YMXRMZnFIM2owMS11QWRBMGJhcEFaTXc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53am1qeFpwNFNoTV9qMDlEQ2FHaGw3bmFIREJGQlpueW5za1VZRjk5cm5rV0w4eG9IMzRSRExQZW5xTHBOSmcwRFUzcWZJSWlFem5POXI4Slk?oc=5"
   ],
-  "feed_health": {
-    "한국경제 경제": {
-      "failing_since": "2026-12-10T18:15+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-10T18:15+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-10T18:15+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-10T18:15+00:00"
-    }
-  }
+  "feed_health": {}
 }
