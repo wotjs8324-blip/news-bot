@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261210079900007",
-    "https://www.yna.co.kr/view/AKR20261210077000062",
-    "https://www.yna.co.kr/view/AKR20261210080300064",
     "https://www.yna.co.kr/view/AKR20261210078300005",
     "https://www.yna.co.kr/view/AKR20261210074200003",
     "https://www.yna.co.kr/view/AKR20261210056100005",
@@ -4999,7 +4996,10 @@
     "https://www.yna.co.kr/view/AKR20261211003900071",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887847&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887846&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/business/12231531"
+    "https://www.mk.co.kr/news/business/12231531",
+    "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yRWxpdHVwak15Sl91WjhTU1hIb1FZeG9tWWxVcXBwMW9ob0x5b3ppNXY4QmJTUDhRSFZSb2dHRVh2QTVqSUtOR1B3TTZ6YmtmVHBtMjMycnlsbG14akdRRFpfVlJmRzZ4X3daTVFxYkh0UGdxdDQw?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0aW4tWUFoMkdwY09iVTVuU0VDQUlWREhCYVRjWmFBRjkyemNENUdodEhoMU1tbWR2dU9VS2VRN243Z01vRk10VldGNi0wWjlodTREMGNCVVdUTXktZXMtOEwxNWprU3hzZWVNWmt3c3JxY0U0YXFYbtIBeEFVX3lxTE5pT2dmQ2JYWjBWOFc3NVVNSmo3ZlVabHlUODR6MlJFVUpnc0lOZ3RNdWo1TUZKVFBDWTlwejhmLTdaZjFHend6QVAySl91ZkVfRDV5NVllWE9yQ2ZpVkhlNjZKLXRDMktoNWJTOWVkV3ZlSHRQQ3gtRA?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/11/GFQTEOJXHEYGEZJQGJRTGZLCMQ/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9094,5 +9094,21 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TckMyRzVjak9aN3F3bVI4Z0Vkd3hMZ20zVTZsTlNHMWxMdEFFVC1YMXRMZnFIM2owMS11QWRBMGJhcEFaTXc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53am1qeFpwNFNoTV9qMDlEQ2FHaGw3bmFIREJGQlpueW5za1VZRjk5cm5rV0w4eG9IMzRSRExQZW5xTHBOSmcwRFUzcWZJSWlFem5POXI4Slk?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2026-12-10T18:01+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-10T18:01+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-10T18:01+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-10T18:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-10T18:01+00:00"
+    }
+  }
 }
