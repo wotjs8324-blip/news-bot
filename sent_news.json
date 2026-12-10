@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/AKR202612101044396az",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261210104437usI",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261210104302u5i",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261210104000csR",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261210103859M8J",
-    "https://www.yonhapnewstv.co.kr/news/AKR2026121010361341K",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261210103115qTG",
-    "https://www.yna.co.kr/view/AKR20261210077400017",
-    "https://www.yna.co.kr/view/AKR20261210082400055",
-    "https://www.yna.co.kr/view/AKR20261210083100064",
-    "https://www.yna.co.kr/view/AKR20261210079800004",
-    "https://www.yna.co.kr/view/AKR20261210083600056",
     "https://www.yna.co.kr/view/AKR20261210081100053",
     "https://www.yna.co.kr/view/AKR20261210081300052",
     "https://www.yna.co.kr/view/AKR20261210082800003",
@@ -4999,7 +4987,19 @@
     "https://www.hankyung.com/article/2026121011576",
     "https://www.hankyung.com/article/202612101071i",
     "https://www.mk.co.kr/news/stock/12230751",
-    "https://www.mk.co.kr/news/realestate/12230755"
+    "https://www.mk.co.kr/news/realestate/12230755",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBVX2l2cTJ0dWdBanBXdF9IT0UtVGF0dGljSFJVLUFHYThhVE5MRUJoTlY5Y0lDV2ZEbTRrQ0lPM0g0N21aNFRxVE9KUU1mSUo3UWVRVWdZX2duUDBSaFlhbDZkS2g4MDhHS1lYekdRTUJTTlNjRFotenJn0gF6QVVfeXFMT0NJNWJ2U2pMZW5zTFl1enJ5eDhxQkltaEg5VmNtUFFldzVJazFXS04zLTlmdDdtTWdTQUJ4QVZvZjkwSTVTSzE3ZXBtck40OUxiQk56OWFsUG00M2R1UUxHUlAtZi01RGpVS0ZPV2ptSl9FYjJ5aTkzRlE?oc=5",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBkUkpWdXpFRGlVNmg0NHZxcURucHdyU2lmVWtWcTNmZ3lCcDh1NWpuVUlyMkhqaEh5eWtRWUpvVXNtNHFRdFRNUEJGRzk1Z2xxOTMxQTJ1aFFZSldveXJnLUtYLXBrVWlkSDd1OE95VWpfMko2dE5QadIBeEFVX3lxTE91bDR3WGJpNHNfUFNNZHFyLUo1TkpBZnlTX2QyLXNLODg2N2kyclVFRUtJY2lkOUFPX3MwUjRzQVpPdWhTYkFrcDVKZjUxWkJROUZTblJJdm9yU19xM0NVQi1rUlh2aGFfM3JpYzNTQ0k2aU5WZXlycA?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4ejBFZ0xmaEEwNWRzbDA1LUt6YndCSzBxdG5MeXc1aVdzQnRHUF95Y0kwcHNZUGV4YzJjcHZ4QUt0VV9jc3hfcXRGd3MwODZjLUhIMjNZWHBfN3QtMGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5GWG5RRlJEdXJGdDUtYXZueWdWM3ZYYktTYkttcFMwV3c0UTZDblc5bHJNNTVXNmd5YVMxN2ZsalFfcXJzTXQtQmZ2dTFHVU1LcHVtenFhSXVQR0cxNlpBUGYtWdIBY0FVX3lxTE5GWG5RRlJEdXJGdDUtYXZueWdWM3ZYYktTYkttcFMwV3c0UTZDblc5bHJNNTVXNmd5YVMxN2ZsalFfcXJzTXQtQmZ2dTFHVU1LcHVtenFhSXVQR0cxNlpBUGYtWQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261211003200085",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/2SRHKBVVI5ECBLKIIM6IWLYVMI/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/11/QITXVYVT5FB2TLSRDDJFJIXY5Q/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/7ELEDJ56GBCYVKZ4QYEKU3YGYA/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/11/ROPR76AFA5GJVDZZ3YXCBXMADY/",
+    "https://www.newsis.com/view/NISX20261210_0003903119",
+    "https://www.hankyung.com/article/202612113141i",
+    "https://www.newsis.com/view/NISX20261211_0003904574"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "sk하이닉스1조달러인수손정의의빅베팅왜멈췄나",
     "얄타회담미중러정상회담사진나란히올린트럼프푸틴엔또내친구",
     "민주당조희대탄핵추진단한덕수판결탄핵사유삼지않을것",
     "미중러정상회담사진30장올린트럼프시진핑껴안고푸틴엔내친구",
@@ -9031,7 +9030,8 @@
     "유엔보고관이탄핵소추근거묻자駐제네바대표부국회에직접물어보라",
     "뉴욕증시美물가37상승에일제히하락추가긴축우려",
     "中자동차수출세계첫1000만대돌파",
-    "美물가37에도기술주반등나스닥상승전환"
+    "美물가37에도기술주반등나스닥상승전환",
+    "한준호마라톤청문회15시간만에종료막판까지타진요사퇴안말려공방종합3보"
   ],
   "opinion_date": "2026-12-10",
   "seen_opinion_links": [
