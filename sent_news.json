@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235590",
-    "https://www.hankyung.com/article/2026121013796",
-    "https://www.hankyung.com/article/202612101046i",
-    "https://www.hankyung.com/article/202612101351i",
-    "https://www.hankyung.com/article/202612101305i",
-    "https://www.hankyung.com/article/202612101244i",
-    "https://www.hankyung.com/article/202612101088i",
-    "https://www.hankyung.com/article/202612101092i",
-    "https://www.hankyung.com/article/202612101277i",
-    "https://www.hankyung.com/article/202612101253i",
-    "https://www.hankyung.com/article/202612100971g",
-    "https://www.hankyung.com/article/202612101269i",
-    "https://www.hankyung.com/article/202612101261i",
     "https://www.mk.co.kr/news/stock/12229934",
     "https://www.mk.co.kr/news/realestate/12229933",
     "https://www.mk.co.kr/news/business/12229942",
@@ -4999,7 +4986,20 @@
     "https://www.newsis.com/view/NISX20261211_0003904626",
     "https://www.donga.com/news/Inter/article/all/20261211/135181659/1",
     "https://www.newsis.com/view/NISX20261211_0003904609",
-    "https://www.yna.co.kr/view/AKR20261211009252072"
+    "https://www.yna.co.kr/view/AKR20261211009252072",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoaGgwZkJiMG5rWFEyaHNmb2lSa2tEdkh1ZGhKbWdGcER2dTl1TlN0aUxPWTV4SkFvWnR5YXI4LW9KWXJJNXlNSGRPVEVFLUhDTzlCMXlGZkUtYmQ4MFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZTEVlZEd6U254aWFyN0ZBWWFXWFY5a1Y1UnlTN3loSU9zZUJIV3hSQW12ME9CWk9QV1VVLW8yTDV5a0tYLXBPa1hGTEVOdS1iSVoyWkljNFRVeUcyY1E?oc=5",
+    "https://www.donga.com/news/Culture/article/all/20261210/135177443/2",
+    "https://www.donga.com/news/Politics/article/all/20261211/135181665/2",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888025&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261211_0003904596",
+    "https://www.newsis.com/view/NISX20261211_0003904631",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235763",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235759",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235736",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92TlJPa0hrRjJLQUJWWlJpRFlJakZJSG1WdmVjU19vbDZrZFJ6Q3JsRDVKaHFsUU40MW9jTnhrbE03SlE0V1JrM2k1azhGWFRBUjdzcWpYOS1JYXVseEE?oc=5",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235764",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUUDlHMHFlVnFtdkFXUWhpd1pTNHBYb1h3azBrOXcyUU84cFVoZlUxdlY4OUFGQ3J0bGlIWm1OSkk1V3Rhanp4a1ZzMjJLSDRIM0RtTEw3d1JaNW8?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "보유세는14억까지양도세는그대로세무사가내다본세제개편전망",
-    "노동장관노사정년연장합의불발땐정부안발표",
     "뉴욕상하이증시美물가지수발표에월가촉각",
     "국민의힘내일조작기소특검법권한쟁의심판청구ytn",
     "내년수도권집값35상승전셋값은8뛸것",
@@ -9031,7 +9029,9 @@
     "헌정사첫대법원장탄핵소추공은헌재로ytn",
     "뉴욕증시일제히급락엔비디아55",
     "오스트리아전쟁대비軍의무복무기간3개월연장안통과국방장관",
-    "뉴욕증시ai자금불안에긴축우려까지3안팎급락종합"
+    "뉴욕증시ai자금불안에긴축우려까지3안팎급락종합",
+    "위성락한미핵잠농축재처리협의신속재개합의ytn",
+    "헌재조희대탄핵심판절차개시대법천대엽권한대행체제"
   ],
   "opinion_date": "2026-12-10",
   "seen_opinion_links": [
