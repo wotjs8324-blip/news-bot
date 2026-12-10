@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261210080400055",
-    "https://www.yna.co.kr/view/AKR20261210081000054",
-    "https://www.yna.co.kr/view/AKR20261210082200003",
-    "https://www.yna.co.kr/view/AKR20261210082100051",
-    "https://www.yna.co.kr/view/AKR20261210081400004",
-    "https://www.yna.co.kr/view/AKR20261210081200065",
     "https://www.yna.co.kr/view/AKR20261210078500005",
     "https://www.yna.co.kr/view/AKR20261210080900051",
     "https://www.yna.co.kr/view/AKR20261210078400530",
@@ -4999,7 +4993,13 @@
     "https://www.yna.co.kr/view/AKR20261211003300530",
     "https://www.yna.co.kr/view/AKR20261211003400099",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/11/BAMOD4TV4RA7TOOIEWDBKACEMM/",
-    "https://www.newsis.com/view/NISX20261211_0003904577"
+    "https://www.newsis.com/view/NISX20261211_0003904577",
+    "https://www.yna.co.kr/view/AKR20261211004000081",
+    "https://www.yna.co.kr/view/AKR20261210205651098",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/WGFV2XKM2NAUNAOXPL4C2BA6NA/",
+    "https://www.newsis.com/view/NISX20261211_0003904571",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iR1luZFJhalBkaTBfQnF6NEYwSXBXaVpIQ04yemZ3czJFVzE3SUQ0QXJqa2piUzB5NklzdG1MYnBZTnMybFZxRnZqZDFQR1RfYzk0R1hRWHNGanM?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9MVWJxbFU1a1N3eVBsWTFqcWRaTkZFY2c3NWhrTkJUV3FFVUl5V0RpbUdhOWtxRkprY3ozd2tXVnA4djJBdk9fWEhRb05QY01DOUhMVzU4TmpZYjVES3c?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "얄타회담미중러정상회담사진나란히올린트럼프푸틴엔또내친구",
     "민주당조희대탄핵추진단한덕수판결탄핵사유삼지않을것",
     "미중러정상회담사진30장올린트럼프시진핑껴안고푸틴엔내친구",
     "與올해안탄핵안처리野대통령심판",
@@ -9031,7 +9030,8 @@
     "뉴욕증시美물가37상승에일제히하락추가긴축우려",
     "中자동차수출세계첫1000만대돌파",
     "美물가37에도기술주반등나스닥상승전환",
-    "한준호마라톤청문회15시간만에종료막판까지타진요사퇴안말려공방종합3보"
+    "한준호마라톤청문회15시간만에종료막판까지타진요사퇴안말려공방종합3보",
+    "외신조희대탄핵가결주목한국여당사법부갈등심화kbs뉴스"
   ],
   "opinion_date": "2026-12-10",
   "seen_opinion_links": [
