@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/202612113328i",
-    "https://www.hankyung.com/article/202612113310i",
-    "https://www.hankyung.com/article/2026121133097",
-    "https://www.hankyung.com/article/202612102958i",
-    "https://www.mk.co.kr/news/stock/12231653",
-    "https://www.mk.co.kr/news/business/12231650",
-    "https://www.mk.co.kr/news/realestate/12231649",
     "https://www.newsis.com/view/NISX20261211_0003904630",
     "https://www.donga.com/news/Inter/article/all/20261211/135181746/1",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1YUh5SFlGSENINVpHV3kyRS1MekZNVmk0OVVmZnZhRExDcVN1NjAyME5RTWJGMXp3Wm9XX28xazJPblVnOURTNTdGR3lmRXZUNENwbTFTTkVGbzg?oc=5",
@@ -4999,7 +4992,14 @@
     "https://www.yna.co.kr/view/AKR20261212002600072",
     "https://www.yna.co.kr/view/AKR20261212003900071",
     "https://www.yna.co.kr/view/AKR20261211177052109",
-    "https://www.chosun.com/jp/international-jp/2026/12/12/D5C4O72HTJBM7LYWZPLJEQIZJA/"
+    "https://www.chosun.com/jp/international-jp/2026/12/12/D5C4O72HTJBM7LYWZPLJEQIZJA/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBzYXNTYTdEM3YwUWFEenJONlhIVFcwUmtaRG1pdDhIOG5tVFdRQzBMMWR4T1Q2bl9xbTZIRTVKT25nVzU2Z2QxZnE5YWFZWmxQTThRVGoyYmttUm5WUG0yeU56UXhmdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BNVBxaktwYV9qa3ZHMlRVaE5IWjdBOHFQYXlycGZ2VjVaOERCNUtQSGQzMHFtcXJvYWoxVGtuX3M5OGVSVi1samk4LURGMmMxZ25DaE5kNEJYU3lPZWdvU0ViR1FBdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Lc1VJRDRPTnlYZjZBOHlNWXNYc0FuYzdOUkY0eFZ5dFFyaWtJVVFlRmo5YnJYdlkwVGJSZ1hZV2ZmWTRSbVNUem5VX3ZNM0FvQnY1ZGtfaVc3bWFVcXk2VFZuZ2FPdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9CVkRDaU5NZHZEOVhVYTVndGtVckJMX0tYT2RzYlJaTmtabURha2lKRy1HNzdLNWZ1eHJFQTBBOFU2WUJIa1J5ZVVBMUxWTnB2ajVSYzFCcnhzNF9la1pYWkdpVHgtak9Xc2tmSTRiMEhlZEduQXVpamVB0gF6QVVfeXFMUHViX3RvdFV4VzJXYzliZ3p2cGRqcFFTdFNzV21YeURFdTg5MHBWWmk0SzBTb3dxYzV0ZUZ5OUdWTm5PZHNDOXBfYnQwUFlPSTdreHc3ZG1kWk1KY1FiU1M1b0NLMm1jOThDaXdERTFnUzF2Zk4zcXFQUHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ockVpX2JxSEhUUEVMWGRpNjl5LUVkMkpicEdGRTFtT3AzYTNHa1VXV1hDOEJUTkJxb0dXZ0lrVDlKa1hpRy03MnFOTm93b1FEeDhaMzZzZ240TW1DeFJDT2M0VmJyUkhZbW5HSmR0VVNFRWtZZy1zYUlR0gF6QVVfeXFMTXBJbWl0a0VwanRJRlZzbWtwRzd1MGRJTTcxeGptQmo0TkUyalk4S0VpSU5uZzY0c1ZzMDBDaVRjVVVyZ19XdTBqanNCR1piMGpCc1FOZTdmNEY3M1RUQzVXVmNQRlkyTmx2YUQtbm4ySGh1VmQxeURaRnc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261212003951071",
+    "https://www.yna.co.kr/view/AKR20261211179900081"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9095,5 +9095,18 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53am1qeFpwNFNoTV9qMDlEQ2FHaGw3bmFIREJGQlpueW5za1VZRjk5cm5rV0w4eG9IMzRSRExQZW5xTHBOSmcwRFUzcWZJSWlFem5POXI4Slk?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVlhVR1U4bmlMV1hwa1hUZ2hVZG9PdUh1Qk5iMmRxVjFlT0xHSDVzZUNLMHhldUdhbzhPcGg0X1ZhMVBmTTJxOUd4bHVjeERFNWxVNUt3UTVqbFRtcXBZOFRLaTlZVUNlbEE?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-11T17:45+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-11T17:45+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-11T17:45+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-11T17:45+00:00"
+    }
+  }
 }
