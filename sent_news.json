@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261211020600064",
-    "https://www.yna.co.kr/view/AKR20261211023900051",
-    "https://www.yna.co.kr/view/AKR20261211019200051",
-    "https://www.yna.co.kr/view/AKR20261211020100504",
-    "https://www.chosun.com/entertainments/2026/12/11/GN3Q6YFRO5CDPFLMTPWIDXW27M/",
-    "https://www.chosun.com/international/international_general/2026/12/11/GRQTAZJUGM4GMMJZMQYDMY3EGE/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/11/GM2TEZBXGA2TIN3EHAZTSODCGA/",
-    "https://www.chosun.com/sports/baseball/2026/12/11/GI4WGNRSGBSGKMBXMU3WKZDGGI/",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/11/PAFMDIHWIJFDJLY5F6IPCBVEMY/",
     "https://www.chosun.com/jp/international-jp/2026/12/11/U67HOPVJYNB57F6KDKOVV4UNPI/",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/11/TUP4P5T4KZDNBDVY3AJVDMYSOU/",
@@ -4999,7 +4991,15 @@
     "https://www.chosun.com/culture-life/food-taste/2026/12/12/LQURVYIXQBFCZDQ4DBBCD4P7KE/",
     "https://www.chosun.com/international/2026/12/12/JIO6U6HWPFE67OT5MP27OF3DHU/",
     "https://www.newsis.com/view/NISX20261212_0003906197",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1YUh5SFlGSENINVpHV3kyRS1MekZNVmk0OVVmZnZhRExDcVN1NjAyME5RTWJGMXp3Wm9XX28xazJPblVnOURTNTdGR3lmRXZUNENwbTFTTkVGbzg?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1YUh5SFlGSENINVpHV3kyRS1MekZNVmk0OVVmZnZhRExDcVN1NjAyME5RTWJGMXp3Wm9XX28xazJPblVnOURTNTdGR3lmRXZUNENwbTFTTkVGbzg?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aVGEtV1hBYUZQNHFlWDh3S2tqY0N2Q00tTzYwYlMxQ3BBcEQzcW9HWGJvb2ZEdlZCTmNmMV9aT3UtWmgya1NxQUxXSDFTMzNPbFhwdzV3bGZWcDBROWFmUV9iNUk1QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdTlEbV9vUnJCRmVyZ1d2cXFMOEJYM0lFcDZ6YTFsRjFHV3RTRTNOaEY2OGhrM0pEX2JMLWdKNlpzLVMxdlpnQW1pUDlBYmxCanIweFlhSmw3aGxQbk5TUTNjSlk2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5RNGI0OEJ3X0R0ZGgtOHBJUFlFblJiMmVFcmtWWlhVY01vVFgzekx3YXZ6OGtwNTlBR3N5UVpDWUlvbW1iakRoV3diZVBJUUYxanpnT28xSlR1cUZyRF85RHMyWVF0Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oZkIzakVSUy1SRFUzSEVhWDhpUjZRU1dINzhWU2VtOFJjMy1oRmVTRkFRVlJNMXZGWkxqZFJwYjRITjlmajJ5QTJXUFRfTkxtbk9CTi1Xd0txRjBrcm9aNHBzYmlOQQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261212005300099",
+    "https://www.chosun.com/jp/international-jp/2026/12/12/SW65OYH64RGTJLLKKW34AXKW5M/",
+    "https://www.newsis.com/view/NISX20261212_0003906200",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ycGdYLU4zYVZEVWFUeEFYZzM4bWtqNzl1emp3OWxpeTJ4YU42RldyaTBfdHpFak1yYlVHajRNcTZ3WEluYWV2QjVoSU05OXU2UG12d2VENi1JRDdOaDd1ZklDSHpTQQ?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "젠슨황복귀에美증시급등코스피도반등하나",
     "美증시폭등에프리마켓삼전10sk닉스11",
     "美증시폭등에프리마켓서삼성전자10sk하이닉스11",
     "고위공직자3명중1명은다주택자국회의원상승세",
@@ -9031,7 +9030,8 @@
     "ai데이터센터자금난우려코스피5대하락",
     "李강남등집값하락세확산전월세긴장끈놓치말아야중앙일보",
     "美연준금리올렸지만내년엔인하전환김영익교수의반전전망",
-    "코스피5넘게급락5000대까지밀려kbs뉴스"
+    "코스피5넘게급락5000대까지밀려kbs뉴스",
+    "공공기관이전발표임박전북금융기관유치변수kbs뉴스"
   ],
   "opinion_date": "2026-12-11",
   "seen_opinion_links": [
