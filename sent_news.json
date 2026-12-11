@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235247",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235772",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235771",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235756",
-    "https://www.donga.com/news/Inter/article/all/20261211/135181793/1",
-    "https://www.newsis.com/view/NISX20261211_0003904691",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261211082440dp0",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwRC1ranl5VE83VUZ3RmpRbHAwNmprNzk4dkk1Q2dBMkJrd3l0VnJOcGMyeU5hRk1idzhEWTI5dklISDlSUy1ScXM5MUxVOTZFckFzN2tlSGZpR0ZjMkoyR1pLR1JWaEVzajBPVS1rNHo4b2F3dUE?oc=5",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235753",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5JaHVkNmpKdm53ZEN5SVRCQnNmaWdMZ0QwOEtIQm9IYy1kOUF2bVFTNXBKWDlCV2dSQlp0cGlQUXJKMlR2Q2RiRFJaYl9rd1pELXAzYjJmSjBCZXlWSVE?oc=5",
@@ -4999,7 +4992,14 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YME9uaDBTZ3JRVDJfQXpaSGY0cFY4NlFhU19ISURXYjhjQktDMFdhWFpIUHJDcTYyR0ZYOVpvRmRqRmYxQVplR3A0cG1MWEFOUnpfdVk4aU5KdXplbGc?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5S092X3lZa0wyQ05VU0hiRldRZk5KT2x6NDllczRTZk94ZnloVzY2SHFiZjEwNkFuQWxZMmRGSGdlSUs1WG56Y3dOQVdEZnc3dkxRQlZ3a3ZvUFJKWUE?oc=5",
     "https://www.yonhapnewstv.co.kr/news/AKR20261212042806nOB",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889568&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889568&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTOW5jRkZNQVp6RGZXdzBUSVVhVUFUd1RBTWRjSTVJOWFBZHd1NG1FSEZ5X00yc0duQVAtSmNEdmpmeldHWjc5ZUlka1V4UUluOS1tc09yWmNXUWs?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261212043059FmI",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBMemtBVmJkRUpQS3hrOXpVUmtBSWl3SkRWQkdicVhodVMyS2xkcVYtQzN5MlkwdXRBbmtRQmV2VWNaRzJwME92ZHFSOEFqQXdscUpQaVVn?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889570&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261212_0003906205",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235749",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkOEJUOFJLSFZNLW9Pc2J0UG91Mkh2bGpGVnkyTWljLVRaUklpdm5hX0prS1ktcmo0TmVIdnlvX2dJemZER05BdUVCVEliaWFVQVRldFZDcWN1RGg2aUE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "美증시폭등에프리마켓삼전10sk닉스11",
     "美증시폭등에프리마켓서삼성전자10sk하이닉스11",
     "고위공직자3명중1명은다주택자국회의원상승세",
     "젠슨황돌아오자엔비디아31폭등반토막코스피도살아날까",
@@ -9031,7 +9030,8 @@
     "李강남등집값하락세확산전월세긴장끈놓치말아야중앙일보",
     "美연준금리올렸지만내년엔인하전환김영익교수의반전전망",
     "코스피5넘게급락5000대까지밀려kbs뉴스",
-    "공공기관이전발표임박전북금융기관유치변수kbs뉴스"
+    "공공기관이전발표임박전북금융기관유치변수kbs뉴스",
+    "미국민주당트럼프틱톡합의금3억달러전용의혹조사ytn"
   ],
   "opinion_date": "2026-12-11",
   "seen_opinion_links": [
