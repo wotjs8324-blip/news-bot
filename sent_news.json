@@ -1,6 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261211005300071",
     "https://www.yna.co.kr/view/AKR20261211005400099",
     "https://www.yna.co.kr/view/AKR20261211004900071",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886245&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4998,8 @@
     "https://www.newsis.com/view/NISX20261211_0003906130",
     "https://www.newsis.com/view/NISX20261211_0003906117",
     "https://www.donga.com/news/Society/article/all/20261211/135184902/1",
-    "https://www.newsis.com/view/NISX20261211_0003906137"
+    "https://www.newsis.com/view/NISX20261211_0003906137",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wR3hkVXIxMHoteHp6WkJDYVM0WU9OSHFPUE1Da0hnYWRWOVZLSW9NcVlPcTkwYUpwdTVMUkVMSkJhclBteEV0VHJYRFExbTNWdUF6ZHFB?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9095,5 +9095,15 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53am1qeFpwNFNoTV9qMDlEQ2FHaGw3bmFIREJGQlpueW5za1VZRjk5cm5rV0w4eG9IMzRSRExQZW5xTHBOSmcwRFUzcWZJSWlFem5POXI4Slk?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVlhVR1U4bmlMV1hwa1hUZ2hVZG9PdUh1Qk5iMmRxVjFlT0xHSDVzZUNLMHhldUdhbzhPcGg0X1ZhMVBmTTJxOUd4bHVjeERFNWxVNUt3UTVqbFRtcXBZOFRLaTlZVUNlbEE?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2026-12-11T11:46+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-11T11:46+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-11T11:46+00:00"
+    }
+  }
 }
