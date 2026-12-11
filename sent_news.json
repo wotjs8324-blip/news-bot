@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887865&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887864&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888003&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888001&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888000&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261211_0003904684",
     "https://www.newsis.com/view/NISX20261211_0003904676",
     "https://www.newsis.com/view/NISX20261211_0003904672",
     "https://www.newsis.com/view/NISX20261211_0003904670",
@@ -4999,7 +4993,13 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235746",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uS1BCeDFZeUlJZEF1UHB3anRIdDJVS1d0WnlqZDRVX19jbkt2ekNOYkJsNjA5NXFXQXlUWF9scUVLbGRsN041RWcwQlJuNW5OX3VzMUFR?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xTFVIalNyNVN3QnVGdUVWMThMRWpFUXdrUVFlRkVDeWtaNk93WFFnczgwalY3eUprSm0wWXpCX2lrcXZ6UGN6VmdvakdsS1N2TTl0b0RB?oc=5",
-    "https://www.newsis.com/view/NISX20261211_0003905242"
+    "https://www.newsis.com/view/NISX20261211_0003905242",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sSjEzNVVaZWk0S1BnNldIcFV0WXZwUDBqV1dUdERJRm5KMEk3MkxnMnZ1Y09UdWR2ZWlIZGh0ZVM1dTdCVk5aT2tzazE0aWJ5anFVVENZMGVIZVk?oc=5",
+    "https://www.chosun.com/national/weekend/2026/12/12/4GXMS5EAXRGXFFEI35UBDO4PKM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/J7P6VXLV55BTPF3JQ6OEMIWCHY/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/2LZMQGHFYVFKXDNBJM4BU2L75Q/",
+    "https://www.donga.com/news/Inter/article/all/20261212/135187737/1",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aNWxQNUdzX3Z0MzZqZ2pFS0FDUll2ZU9mN2ZvVGttTnFrRlY5ZExiYUhyLXJLUU9BVU1DVXhqeGhiTFA5RGRtX2tCdmRNYzJ0X3B0NEt4RDhWUEE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕연은총재물가여전히높지만급격한금리인상은불필요",
     "젠슨황복귀에美증시급등코스피도반등하나",
     "美증시폭등에프리마켓삼전10sk닉스11",
     "美증시폭등에프리마켓서삼성전자10sk하이닉스11",
@@ -9031,7 +9030,8 @@
     "野보이콧에외교장관g20前임명불발",
     "ai데이터센터자금난우려코스피5대하락",
     "李강남등집값하락세확산전월세긴장끈놓치말아야중앙일보",
-    "美연준금리올렸지만내년엔인하전환김영익교수의반전전망"
+    "美연준금리올렸지만내년엔인하전환김영익교수의반전전망",
+    "코스피5넘게급락5000대까지밀려kbs뉴스"
   ],
   "opinion_date": "2026-12-11",
   "seen_opinion_links": [
