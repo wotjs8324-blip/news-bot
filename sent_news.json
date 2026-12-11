@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/economy/12231557",
-    "https://www.newsis.com/view/NISX20261210_0003904532",
-    "https://www.newsis.com/view/NISX20261210_0003904373",
-    "https://www.newsis.com/view/NISX20261210_0003904455",
-    "https://www.newsis.com/view/NISX20261210_0003904484",
-    "https://www.newsis.com/view/NISX20261210_0003904485",
-    "https://www.newsis.com/view/NISX20261210_0003904492",
-    "https://www.newsis.com/view/NISX20261210_0003903985",
-    "https://www.newsis.com/view/NISX20261210_0003904282",
-    "https://www.newsis.com/view/NISX20261210_0003903431",
-    "https://www.newsis.com/view/NISX20261210_0003904359",
-    "https://www.newsis.com/view/NISX20261210_0003904208",
     "https://www.newsis.com/view/NISX20261210_0003902845",
     "https://www.newsis.com/view/NISX20261210_0003904203",
     "https://www.newsis.com/view/NISX20261210_0003904259",
@@ -4999,7 +4987,19 @@
     "https://www.mk.co.kr/news/society/12232362",
     "https://www.newsis.com/view/NISX20261211_0003906157",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235947",
-    "https://www.chosun.com/international/international_general/2026/12/11/GY2WEM3FGIZWIMLBGQYDOY3FGY/"
+    "https://www.chosun.com/international/international_general/2026/12/11/GY2WEM3FGIZWIMLBGQYDOY3FGY/",
+    "https://www.yna.co.kr/view/AKR20261211178100007",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/11/GVTDAZRZMM3GMNDFMU2DINJYMQ/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/11/MJTDKMTGGFTGCMRWME3TCNZTHA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/11/GVRDCMJXGA3TINZRGA3DSMJYGM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/G56G2LXDQRBUBJP55XNQDQSTRA/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/11/ANOMEVSYBRG4LL6P7JFCIMKYQ4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/Y7NT5NCCKRHFFFVEICRUSSAWGU/",
+    "https://www.newsis.com/view/NISX20261211_0003906154",
+    "https://www.newsis.com/view/NISX20261211_0003906155",
+    "https://www.hankyung.com/article/2026121153667",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1YVURwNXI1NGxWMDQ0UWZ3R2ZzamF5Q25JMTNyTmN6VlptZTUzZXVPRDdLZmxYREp5ZDBRT2NIWTBzWklkWDl0d002bkxrNmtkcXRkVUFPU3paeWM?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKWm5iQ2loM3ZuTDhPczZDOTRkX0RsbXpJU0VWZkZMQ2ZWRW9lbnd2TzFzTTBhWlJIbmM1bDdfbnBLQnVmTjBDTzVfenNWZVRQOHVQRzNwTVhRUllrbmc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "부산사하구에서단독주택화재주민3명사망ytn",
-    "아시아증시정부대책에도ai회의론속하락세",
     "ai규제미금리인상코스피주요변수로부각ytn",
     "뉴욕증시젠슨황복귀소식에일제상승마감나스닥65",
     "증시조정금리상승에소비자심리두달연속하락",
@@ -9031,7 +9029,9 @@
     "우크라키이우도심서차량폭발로4명사망테러의심",
     "키이우중심부서차량폭발해4명숨져테러공격의심",
     "美무역대표중국車부품한국서원산지세탁",
-    "금리인상에커진부담美신용평가사내년만기사모사채올해4배"
+    "금리인상에커진부담美신용평가사내년만기사모사채올해4배",
+    "코스피5급락5천선턱걸이미긴축ai투자불안kbs뉴스",
+    "우크라키이우서차량폭발로4명숨져테러의심ytn"
   ],
   "opinion_date": "2026-12-11",
   "seen_opinion_links": [
