@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888921&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888598&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888882&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888880&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888876&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888875&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4996,10 @@
     "https://www.yonhapnewstv.co.kr/news/AKR20261213041359G0b",
     "https://www.chosun.com/entertainments/music/2026/12/13/G5STEYJZGQZGKMRVGQ3GMOLGMM/",
     "https://www.newsis.com/view/NISX20261212_0003906458",
-    "https://www.newsis.com/view/NISX20261213_0003906552"
+    "https://www.newsis.com/view/NISX20261213_0003906552",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1aZ0ZmYkpuQk14dTlsOU0yRTRkSG9LUlBNSnVsR18wQ0c4Nm5OaE1oSzI3VGE3aDVjS0libFZqU3dfWkVNMVpLYVQ2TXhsWHRXQmtWakswbVQxX1NuQTIzb0xta3puYld4ZE9Fd3ltcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wSjRTekdkVTNrc29GdzZaLTdDUk5ld1RwWGRiU1kzY0hQTTVxNzRPeUJJemNnVVpaYTdjVHg4UUtqM2Q4V1d2UW90YUpJUkYwYjJobTBwaGEtazJzc3c?oc=5",
+    "https://www.yna.co.kr/view/AKR20261213002200072"
   ],
   "initialized_feeds": [
     "조선일보",
