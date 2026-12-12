@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261211_0003905609",
-    "https://www.newsis.com/view/NISX20261211_0003905621",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235502",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235345",
-    "https://www.mk.co.kr/news/stock/12231956",
-    "https://www.mk.co.kr/news/stock/12231950",
-    "https://www.mk.co.kr/news/stock/12231223",
-    "https://www.mk.co.kr/news/business/12231958",
-    "https://www.mk.co.kr/news/business/12231953",
-    "https://www.mk.co.kr/news/business/12231216",
-    "https://www.mk.co.kr/news/business/12231212",
     "https://www.mk.co.kr/news/business/12231208",
     "https://www.newsis.com/view/NISX20261211_0003905653",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888441&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4988,18 @@
     "https://www.chosun.com/sports/baseball/2026/12/13/HBRDMMJYMRRDQYLEGNQTGNBQMM/",
     "https://www.chosun.com/jp/sports-jp/2026/12/13/XORBDOMWR5BSNI3NBZK2YXINGI/",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890138&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261213_0003906553"
+    "https://www.newsis.com/view/NISX20261213_0003906553",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB6TkNyOGtkc3VKLXZpQ05JTFNlZnc3U0Zwa1NqLTlhVkJuVVlGSE1lY1kwMTN3T1ZwcjFHdjlGTE1MWWExb3hDZ3BxM3RFNHJpVEpETGRRSkd5WmRFZUM2RXc2ZzBGdw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261213003200071",
+    "https://www.yna.co.kr/view/AKR20261212045000003",
+    "https://www.chosun.com/politics/diplomacy-defense/2026/12/13/M3GW3UGS5ZBMTFVIIU4D3JKBQM/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/13/HBTDCYTFMY2WMOLFMQ2TKYZWME/",
+    "https://www.chosun.com/jp/international-jp/2026/12/13/VAMHA6VB4VBJBJCMA6NBNDDDCI/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9RQkc3OFpVRVlWcjJGc3A3Q25mNGlST0RqZUpoZVhWeUFYTFJxcXdZUEJnbDZ0U1h4REFSY1g3ZnNEdnZ4TVc0ZDYydkVYOXZ1NVRIRWxR?oc=5",
+    "https://www.yna.co.kr/view/AKR20261212045100003",
+    "https://www.yna.co.kr/view/AKR20261212042100003",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890147&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.yna.co.kr/view/AKR20261212046700030"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,10 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "정부내년경제정책양극화완화에중점3대민생프로젝트내달발표",
-    "젠슨황복귀에5천피회복매수사이드카발동",
-    "국정원장에강금실외교장관임웅순통일홍익표지명",
-    "간편결제개인정보유출2배쑥디지털금융이용률하락",
     "보증금있는월세거주210241자가전세비중은하락",
     "중소중견수출기업15년새22늘어수출액35증가",
     "현직부장판사조희대탄핵추진비판계엄선포만큼이나민주주의역사에오점",
@@ -9031,7 +9027,11 @@
     "세르비아폭약공장폭발부상자최소1772명11명사망",
     "曺탄핵에국회사실상스톱여야대국민여론전에연말대치격화",
     "李대통령미국g20참석차출국별도한미정상회담성사주목",
-    "조희대탄핵뒤누가웃나헌재결론늦어질수록민주당에유리"
+    "조희대탄핵뒤누가웃나헌재결론늦어질수록민주당에유리",
+    "국토장관내년예산44가공적주택정책은결국예산",
+    "국토장관서울주택시장아직안정아냐공급속도획기적으로",
+    "대법원장탄핵에국회사실상스톱여야대국민여론전에연말대치격화",
+    "농축산가격안정이물가잡았다물가상승률3개월연속둔화"
   ],
   "opinion_date": "2026-12-12",
   "seen_opinion_links": [
