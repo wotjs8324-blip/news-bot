@@ -1,20 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261211_0003905178",
-    "https://www.newsis.com/view/NISX20261211_0003905503",
-    "https://www.newsis.com/view/NISX20261211_0003905432",
-    "https://www.newsis.com/view/NISX20261211_0003905509",
-    "https://www.newsis.com/view/NISX20261211_0003905365",
-    "https://www.newsis.com/view/NISX20261211_0003905510",
-    "https://www.newsis.com/view/NISX20261210_0003904449",
-    "https://www.newsis.com/view/NISX20261211_0003905501",
-    "https://www.newsis.com/view/NISX20261211_0003905502",
-    "https://www.newsis.com/view/NISX20261211_0003905395",
-    "https://www.newsis.com/view/NISX20261211_0003905463",
-    "https://www.newsis.com/view/NISX20261211_0003905497",
-    "https://www.newsis.com/view/NISX20261211_0003905496",
-    "https://www.newsis.com/view/NISX20261211_0003905449",
-    "https://www.newsis.com/view/NISX20261211_0003905492",
     "https://www.newsis.com/view/NISX20261211_0003905474",
     "https://www.newsis.com/view/NISX20261211_0003905485",
     "https://www.newsis.com/view/NISX20261211_0003904789",
@@ -4999,7 +4984,22 @@
     "https://www.newsis.com/view/NISX20261212_0003906510",
     "https://www.newsis.com/view/NISX20261212_0003906501",
     "https://www.newsis.com/view/NISX20261212_0003906509",
-    "https://www.mk.co.kr/news/politics/12232715"
+    "https://www.mk.co.kr/news/politics/12232715",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WVGZOY0lPR3R1clhUbmdGdTdhUElTR3ZmLUNtd0NwXzRpYkg0eWZ3UVN0bzRXV2otLUxxTDZwWi1lRHpTVHZMV19uOTV3bzBNSldNaEZIUVJ5VjQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zazNOTWV5Y2NoNHBtMWJKSXpiRHd0YnVWVlp1Rkc0NE4ySkgwTkxMRmNGRklPT083cG5PR1RLOS1SZXBlSWRsUVUzSUFNcTJFZUo5T2ZKaXJjRUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zdXpoYjZHX2JFbjZFV3F4WFJ6MTl5MHh1czVRdDFKYnFUc1ZoRnJIbEl5RmFzcGxRbnZiSFVycEVqVEYwMkVWM2YwZGR5XzVsRmpCdnZTb0l3aXJEUmc?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/12/GI2TKOLFGYYWIOJVMQ3GMYJSG4/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/12/HBSDCY3EG42DEZBSME3GCNZUGM/",
+    "https://www.chosun.com/international/international_general/2026/12/12/GJSDQZJSG5RGMMBVHEZWKMLBGU/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/U4PA3JH4LVH2TMJRN5YOKTJRFU/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/S4BCR3SK3VAQLJ6UD7JXTOSH4Y/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/12/2YV5NSA4AJHPTGCKVGD4D2RJ3Q/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/ZE7FDK573JDGVBTO2VLOQLTE2Q/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4cWN6Q1g4SUdZZnRqSy1PVlFRTWZpYzBrV1hNanV4cExWRnlPeFR6SjJpdXBCOEJZOVpsMnB4RTdiRVVmbTZsOXpoYUtSamw3OGt0SlJn?oc=5",
+    "https://www.donga.com/news/Society/article/all/20261212/135188529/1",
+    "https://www.newsis.com/view/NISX20261212_0003906512",
+    "https://www.hankyung.com/article/2026121259647",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1iREg0WEtGamNiTElFM1pIaUJpSmxZRVVBdlRwQkxwNFpLcXBCaDF1empIRmFEbEJ5cVJnSDBkOU5obzUtTHhXR1hycVd5WDFhYkFHSzNRNGlVMDA?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "젠슨황복귀에대만증시급등tsmc도상승",
     "코스피급등에5천선회복장초반매수사이드카ytn",
     "젠슨황복귀에반도체주강세아시아증시급등",
     "뉴욕증시나스닥6대급등마감엔비디아315중앙일보",
@@ -9031,7 +9030,8 @@
     "이대통령한준호임명여부고심정국파장에촉각ytn",
     "曺탄핵반대시국선언에민주당사법부독립침해아냐반박",
     "싸구려중국산부품으로미국위협美무역대표부이번엔韓자동차저격왜",
-    "장동혁헌재소장형은민주당의원형이보낸조희대탄핵안동생이판결"
+    "장동혁헌재소장형은민주당의원형이보낸조희대탄핵안동생이판결",
+    "미무역대표한국자동차기업정조준중국부품세탁kbs뉴스"
   ],
   "opinion_date": "2026-12-12",
   "seen_opinion_links": [
