@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZSXYyMXZuM3FXRXFGelV2ZlVOTVRpMGJyQm9UbnBrRjlQZFpjUWlLS1VhZWpNQ3pHSGlwcnRSVkhZSHl2ckU0eDJ1N2piengtZkg2TDl3?oc=5",
-    "https://www.donga.com/news/Society/article/all/20261211/135184090/1",
-    "https://www.donga.com/news/Society/article/all/20261211/135183738/1",
-    "https://www.donga.com/news/list/article/all/20261211/135184070/2",
-    "https://www.donga.com/news/Economy/article/all/20261211/135184038/1",
-    "https://www.donga.com/news/Economy/article/all/20261211/135184025/1",
     "https://www.donga.com/news/Economy/article/all/20261211/135183624/1",
     "https://www.donga.com/news/Inter/article/all/20261211/135183662/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008888839&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4993,13 @@
     "https://www.newsis.com/view/NISX20261208_0003900435",
     "https://www.newsis.com/view/NISX20261212_0003906527",
     "https://www.donga.com/news/Inter/article/all/20261212/135188548/1",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzd2ZFWFNXeVVKOFdXc1Q2NG55QWcxMkRnVVE5RGlKZ2hMOFNyRzY0S0FpeGJxVzI4R2FSaEc0RzdZTFF1YmwxbnpudWJEVWFZUndRd1EzaWlqd3ZWTlE?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzd2ZFWFNXeVVKOFdXc1Q2NG55QWcxMkRnVVE5RGlKZ2hMOFNyRzY0S0FpeGJxVzI4R2FSaEc0RzdZTFF1YmwxbnpudWJEVWFZUndRd1EzaWlqd3ZWTlE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261212230747rRe",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261212230534rDA",
+    "https://www.yna.co.kr/view/AKR20261212049000055",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/4MGPA3IPK5CMNIWLJ2KWI5FCUM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/J7QBKIREQ5HEXGXG5N2JOYZTKA/",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2X2o2T0lmYVBGd3R6TmZsVjFVMzM1elRNSm9Ka0NseEE4NW5TX2NsRU5KaTkyd19SYTVZd3RtSU9nYmp6c0ZwVkRhVzJTRGJjME5vMjNadDNQVGdaemc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕증시나스닥6대급등마감엔비디아315중앙일보",
     "현직판사재판계기법관탄핵계엄선포만큼민주주의역사에오점",
     "계엄선포만큼역사에오점현직판사조희대탄핵추진비판",
     "목동역인근건물서화재1명사망5명부상",
@@ -9031,7 +9030,8 @@
     "장동혁헌재소장형은민주당의원형이보낸조희대탄핵안동생이판결",
     "미무역대표한국자동차기업정조준중국부품세탁kbs뉴스",
     "세르비아폭약공장폭발1300여명부상소방관등최소7명사망종합",
-    "세르비아폭약공장폭발1300여명부상소방관등최소7명사망"
+    "세르비아폭약공장폭발1300여명부상소방관등최소7명사망",
+    "조희대탄핵한준호논란대통령지지율35최저치ytn"
   ],
   "opinion_date": "2026-12-12",
   "seen_opinion_links": [
