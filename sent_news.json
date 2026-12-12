@@ -1,37 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261211_0003905279",
-    "https://www.newsis.com/view/NISX20261211_0003905273",
-    "https://www.newsis.com/view/NISX20261211_0003905162",
-    "https://www.newsis.com/view/NISX20261211_0003905270",
-    "https://www.newsis.com/view/NISX20261211_0003904925",
-    "https://www.newsis.com/view/NISX20261211_0003905109",
-    "https://www.newsis.com/view/NISX20261211_0003905269",
-    "https://www.newsis.com/view/NISX20261211_0003905245",
-    "https://www.newsis.com/view/NISX20261211_0003905260",
-    "https://www.newsis.com/view/NISX20261211_0003905265",
-    "https://www.newsis.com/view/NISX20261211_0003905228",
-    "https://www.newsis.com/view/NISX20261211_0003905142",
-    "https://www.newsis.com/view/NISX20261211_0003905232",
-    "https://www.newsis.com/view/NISX20261211_0003905268",
-    "https://www.newsis.com/view/NISX20261211_0003905173",
-    "https://www.newsis.com/view/NISX20261211_0003905027",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235492",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235794",
-    "https://www.mk.co.kr/news/realestate/12231020",
-    "https://www.hankyung.com/article/202612114024i",
-    "https://www.hankyung.com/article/2026121141937",
-    "https://www.hankyung.com/article/2026121141097",
-    "https://www.hankyung.com/article/2026121140887",
-    "https://www.hankyung.com/article/2026121140797",
-    "https://www.yna.co.kr/view/AKR20261211078200001",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612111159080d6",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612111154332um",
-    "https://www.hankyung.com/article/202612113567H",
-    "https://www.yna.co.kr/view/AKR20261211083200008",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2Z1BXaEZWVzlKNWJjWnMwZFlnRjU5Q2lEanppMGNBZURZU2RNbWZ5LXYzR2NVc21fOUJfeWNTNEpxaFNWbE9YZ2NpdWNMaFE2MVZjeGQ1YjBWZXc?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DMzJHTXMzbnFDS25zYlNydk5MLUVmNWdvYmduc0QyM0JWSjBmcldkTkVSc3ZIQWV6eW9yc0ZFaU5CRy1pa1p4N19Fb2hwSWlQNGhWUFZhaUNGb3BKV3llbGVPUFh5dw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE42RmJiNk8zb2tKaGxYTkdGYy1pZHhrX3JJY21nQWZjVUtpQzA4YThtVlZFUWdyaE9TN2xVR2hwZVFib1JVcU5zaEowMUVGcEthSzZIZ2FwLTJFeE1TM2c?oc=5",
     "https://www.yonhapnewstv.co.kr/news/AKR202612111208031LE",
     "https://www.yonhapnewstv.co.kr/news/MYH202612111206456tu",
     "https://www.yonhapnewstv.co.kr/news/MYH20261211120533rSo",
@@ -4999,7 +4967,39 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236011",
     "https://www.mk.co.kr/news/realestate/12231805",
     "https://www.newsis.com/view/NISX20261212_0003906405",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261212152940Ssq"
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212152940Ssq",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83cEozR2pzU29la1RnS2FDcTlPRHhtY0JoR2NOQ0J1N0dKMnpTcER1OUVrVGZQWVNwaEt4bFAweFFjdG1pcVhJVktIZ3NLQWxWQjMwMmd2aFBPRE5RZHFfVWRiaV9uUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtX2pOYmFjZVRjbzlBSlZQRkpyVkdEYm5feXlSMUN4WnBxd21oLTMzUzUyYmhVeVZLalFrQ2xQM002RWt3TEdCOExHeEVNeWxuVGp2NUl1TGhtSjkyd2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01X2p3azl4ZnZhQ1pOWHJ1YWYwNVRiTW9mNUVSblI1a3pING5BNUFUcE1pZ0E2M2NPQXEwd0xDcnhhWDZHX0Q4cURwaDVVSFExN3NPUXR1Vk9HbGFHazJFUnVONWU?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80UzVJRC1nZk92ZjBLXzJ0S2xqd2FOQ0dPbzhsX01CRTVadzc5Wmg1UnZJOERuWDdUNm10QlNZdTg5QllWMndaSjk0ZzhCSGJNRk1xZzRHUHlLZ29CN2c?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212154425wCe",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212154349Hpj",
+    "https://www.yonhapnewstv.co.kr/news/AKR2026121215430431y",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212154301vLu",
+    "https://www.yonhapnewstv.co.kr/news/MYH202612121542403zq",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261212154144DYQ",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212153946O5f",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261212153311F2c",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261212152953jW0",
+    "https://www.yna.co.kr/view/AKR20261212036700083",
+    "https://www.yna.co.kr/view/AKR20261212036500051",
+    "https://www.chosun.com/economy/startup_story/2026/08/12/ZUN5KBZPV5GZDJITTXAVAUHTX4/",
+    "https://www.chosun.com/economy/economy_general/2026/12/12/PIUSMD2GRVDYBJNQXB2ALTIRKM/",
+    "https://www.chosun.com/national/incident/2026/12/12/MBN2GF7ULJCRLG7XDSMZO4BJTI/",
+    "https://www.chosun.com/culture-life/culture_general/2026/12/12/QFBOIKNYKNEWDIBIFNYUBXAIPA/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxbDB4WFZaWkNDSEtYWWRoenUwUzQtNFhVa2hVdi1VeURFdTdZZXdyREc0SXV1bXo2NVpIVVNQLUVOaEFKN1laU251eldXTkpMMnh2cUN3?oc=5",
+    "https://www.donga.com/news/Society/article/all/20261212/135188387/1",
+    "https://www.donga.com/news/Inter/article/all/20261212/135188389/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889932&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889933&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261212_0003906396",
+    "https://www.newsis.com/view/NISX20261212_0003906378",
+    "https://www.newsis.com/view/NISX20261212_0003906395",
+    "https://www.newsis.com/view/NISX20261212_0003906407",
+    "https://www.newsis.com/view/NISX20261212_0003906402",
+    "https://www.newsis.com/view/NISX20261212_0003906351",
+    "https://www.hankyung.com/article/2026121148396",
+    "https://www.mk.co.kr/news/politics/12232662"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "與예산법정기한내처리는국회책무국힘장외투쟁말고예산심사임해야",
     "프라보워인니대통령새부통령후보로현직장관2명지명",
     "국힘개각에靑만기친람의도강금실지명철회해야",
     "공모가27낮췄는데엠비디코스닥입성첫날21대하락",
@@ -9031,7 +9030,8 @@
     "슈카2027년생각보다안어려울수도금리인상에도긍정전망",
     "나경원李대통령g20뒤로숨지말고曺탄핵입장밝혀라",
     "曺탄핵에여야주말공방사법부독립방패아냐vs독재의문열어",
-    "美무역대표한국중국산부품세탁美에피해"
+    "美무역대표한국중국산부품세탁美에피해",
+    "한동훈조희대탄핵기준이면김상환헌재소장도탄핵사유"
   ],
   "opinion_date": "2026-12-11",
   "seen_opinion_links": [
@@ -9095,21 +9095,5 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53am1qeFpwNFNoTV9qMDlEQ2FHaGw3bmFIREJGQlpueW5za1VZRjk5cm5rV0w4eG9IMzRSRExQZW5xTHBOSmcwRFUzcWZJSWlFem5POXI4Slk?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVlhVR1U4bmlMV1hwa1hUZ2hVZG9PdUh1Qk5iMmRxVjFlT0xHSDVzZUNLMHhldUdhbzhPcGg0X1ZhMVBmTTJxOUd4bHVjeERFNWxVNUt3UTVqbFRtcXBZOFRLaTlZVUNlbEE?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-12T06:30+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-12T06:30+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-12T06:30+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-12T06:30+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-12T06:30+00:00"
-    }
-  }
+  "feed_health": {}
 }
