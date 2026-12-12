@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261211_0003905652",
-    "https://www.newsis.com/view/NISX20261211_0003905643",
-    "https://www.newsis.com/view/NISX20261211_0003905283",
-    "https://www.newsis.com/view/NISX20261211_0003905651",
-    "https://www.newsis.com/view/NISX20261211_0003905616",
-    "https://www.newsis.com/view/NISX20261211_0003905630",
-    "https://www.newsis.com/view/NISX20261211_0003905649",
-    "https://www.newsis.com/view/NISX20261211_0003905507",
-    "https://www.newsis.com/view/NISX20261211_0003905650",
-    "https://www.newsis.com/view/NISX20261211_0003905648",
-    "https://www.newsis.com/view/NISX20261211_0003905635",
-    "https://www.newsis.com/view/NISX20261211_0003905634",
     "https://www.newsis.com/view/NISX20261211_0003905622",
     "https://www.newsis.com/view/NISX20261211_0003905644",
     "https://www.newsis.com/view/NISX20261211_0003905619",
@@ -4999,7 +4987,19 @@
     "https://www.newsis.com/view/NISX20261211_0003905982",
     "https://www.newsis.com/view/NISX20261208_0003900468",
     "https://www.newsis.com/view/NISX20261207_0003898548",
-    "https://www.newsis.com/view/NISX20261206_0003897674"
+    "https://www.newsis.com/view/NISX20261206_0003897674",
+    "https://www.yna.co.kr/view/AKR20261212044900001",
+    "https://www.yna.co.kr/view/AKR20261212043200001",
+    "https://www.yna.co.kr/view/AKR20261213002800071",
+    "https://www.chosun.com/international/international_general/2026/12/13/ZDJW2YTC35GBTBSUHPT4ESWJOU/",
+    "https://www.chosun.com/economy/startup_story/2025/10/21/JRDENJFXKRHBPBU4JWOEMUT3EU/",
+    "https://www.chosun.com/politics/2026/12/13/MXY6TQQNGFDUJDRTYF56HHY2LE/",
+    "https://www.chosun.com/politics/2026/12/13/IYIDHL7EYFG3LKNJNU4JVUSSU4/",
+    "https://www.chosun.com/economy/real_estate/2026/12/13/SYKQDSKV5RB7RLMDLX5AAM5TLY/",
+    "https://www.newsis.com/view/NISX20261212_0003906480",
+    "https://www.yna.co.kr/view/AKR20261212045600001",
+    "https://www.yna.co.kr/view/AKR20261212041100001",
+    "https://www.chosun.com/politics/2026/12/13/SQOF5CLGCZFE7LYMPVY7C42HAQ/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피5000선회복반도체로봇mlcc株줄줄이급등",
-    "젠슨황복귀에양시장매수사이드카오천피안착할까",
-    "비철금속끌고연료전지민전북수출이달작년실적돌파",
     "정부내년경제정책양극화완화에중점3대민생프로젝트내달발표",
     "젠슨황복귀에5천피회복매수사이드카발동",
     "국정원장에강금실외교장관임웅순통일홍익표지명",
@@ -9031,7 +9028,10 @@
     "세르비아공장폭발11명사망1600명부상사보타주도의심",
     "재정빚더미벨기에총리긴축안합의실패에사임",
     "야당국회의장실복도점거탄핵안표결본회의지연mbc뉴스",
-    "세르비아폭약공장폭발부상자최소1772명11명사망"
+    "세르비아폭약공장폭발부상자최소1772명11명사망",
+    "曺탄핵에국회사실상스톱여야대국민여론전에연말대치격화",
+    "李대통령미국g20참석차출국별도한미정상회담성사주목",
+    "조희대탄핵뒤누가웃나헌재결론늦어질수록민주당에유리"
   ],
   "opinion_date": "2026-12-12",
   "seen_opinion_links": [
@@ -9096,5 +9096,18 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVlhVR1U4bmlMV1hwa1hUZ2hVZG9PdUh1Qk5iMmRxVjFlT0xHSDVzZUNLMHhldUdhbzhPcGg0X1ZhMVBmTTJxOUd4bHVjeERFNWxVNUt3UTVqbFRtcXBZOFRLaTlZVUNlbEE?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wTHVZS1VLT0hCUUd4NUxrOV8xQVg1d2lOY1dYaDAzQmdOejlaQkk2MDVHWE90OFdWNzVhekVybzk5dUNrX3FuYWJhelFLYVpGeFhtaDdXVQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-12T20:07+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-12T20:07+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-12T20:07+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-12T20:07+00:00"
+    }
+  }
 }
