@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261212104235acc",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261212103003f2T",
-    "https://www.yna.co.kr/view/AKR20261212026000083",
-    "https://www.yna.co.kr/view/AKR20261212025600007",
-    "https://www.yna.co.kr/view/AKR20261212025500001",
-    "https://www.yna.co.kr/view/AKR20261212025400075",
     "https://www.yna.co.kr/view/AKR20261212024900009",
     "https://www.yna.co.kr/view/AKR20261212025000011",
     "https://www.yna.co.kr/view/AKR20261212024300005",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5SQ09USUstWFFZeVgySnNqNHEySXVNc0htdjhfNWhMR0lFY3dEdzIzaFUySE9vdk5oaXlvTGcxejVSNnBpU2NrUHUyTU9EZmNBUnMwdVJR?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10NUlGcW53RWhlSWdLNzVjc0dUbE95dEFNMXVZSW56S2FkRmtVX2NqTElCQkFsR0g0QW9FR0NEMXdxdFc4akxMajZYRW5CMjVKTzlydGNn?oc=5",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235966",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KcnlVckhIREVrY01FTC1SX2tHTnViOTV2dG90eWlvam9TR29BUDVrTktqUVdCVUZMd0Y3SnNDYkpOUUxPVmNiMkRqbHJHanRhY2Z5SzZvbTRkWWM2ZEQtYmppRnBUb0hKNEwxeC0xZHlKbVpmcUlHek1B0gF6QVVfeXFMTko3YzcyM2F2ZnNORmUtZ3FRd2xoSVpKN1BadS1ZTmpaaEIyTFhtVnRjSkowYS13dlpGYl9LQ0pUWVdlUVE5cHVETTJoLU94UFpsbVFXTzZxLW5zR0o5ZFVxRWhuZWpYVGJWUTEyTXFCWW0yajFxaFpyRUE?oc=5"
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1KcnlVckhIREVrY01FTC1SX2tHTnViOTV2dG90eWlvam9TR29BUDVrTktqUVdCVUZMd0Y3SnNDYkpOUUxPVmNiMkRqbHJHanRhY2Z5SzZvbTRkWWM2ZEQtYmppRnBUb0hKNEwxeC0xZHlKbVpmcUlHek1B0gF6QVVfeXFMTko3YzcyM2F2ZnNORmUtZ3FRd2xoSVpKN1BadS1ZTmpaaEIyTFhtVnRjSkowYS13dlpGYl9LQ0pUWVdlUVE5cHVETTJoLU94UFpsbVFXTzZxLW5zR0o5ZFVxRWhuZWpYVGJWUTEyTXFCWW0yajFxaFpyRUE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261214001700108",
+    "https://www.yna.co.kr/view/AKR20261214001900087",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9XRS1zVWVlZlJ0VENCbFJoVERFQ3JKYXVZV0RBZko2b2Zyc3BrOWNkNS1DaE44ZERITThIUllMdHctb2sxTWVsSFhfdE9BR0xvNFUwbDFR?oc=5",
+    "https://www.hankyung.com/article/2026121257376",
+    "https://www.mk.co.kr/news/stock/12232543",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92WnJZTWtMXzR6LWw4dGVzck96R1IwN1V5R3M0NXdnbmFwXzI0bGhhYlFTd3pBXzl2N2l2MjhkeGk0Zm02ampET25rRUhKbjlwdDlnZzBZYktmdlN0MUE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "삼성전자역대급실적반도체대거승진hbm로봇인재중용",
     "30년묶인상속세올해도개편가물가물",
     "코스피6급등마감3거래일만에5천선회복mbc뉴스",
     "탄핵의강민주당도하냐익사냐중앙일보",
@@ -9031,7 +9030,8 @@
     "대법원장탄핵정국전북현안법안연내처리안갯속kbs뉴스",
     "살림살이커지는데자주재원줄어역대최저재정자주도kbs뉴스",
     "美무역대표베트남미국산모든공산품에무관세적용할것",
-    "국힘민주당의원인형이보낸탄핵안동생인헌재소장이판결mbc뉴스"
+    "국힘민주당의원인형이보낸탄핵안동생인헌재소장이판결mbc뉴스",
+    "미무역대표베트남미국산모든공산품에무관세적용ytn"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
