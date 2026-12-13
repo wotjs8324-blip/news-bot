@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/international/us/2026/12/11/XONR4H72EREKDGKXZ73VKSNLJU/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/12/GY4DQNLFGJSDKOBWGEZDIZBYMQ/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/12/B2AJ3GRV7NDTVDN6BL3ECDZPFQ/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/12/S42ROS5C5RGAVNTKK2JFZ74CHE/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/H5F6V6NIWBADZI3VHHTZSASUBQ/",
-    "https://www.chosun.com/jp/international-jp/2026/12/12/Y4D7QLK32RCTLCRSYPLF4KL76M/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/12/FWG4M4UO7ZDN3H5CAPGTGCWXFU/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TRkpJcU9RcXF3TWU0UkZmOTRBbVRZU1ZWWE9Gc1hSdDlwRmZFXzg1dFFEaTdOSTRvQkprZmxvRXJlRmJIMUJ4cXR1VEY1elpNOGd5em5n?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889795&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889785&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261209_0003901889",
-    "https://www.newsis.com/view/NISX20261212_0003906302",
-    "https://www.newsis.com/view/NISX20261212_0003906305",
-    "https://www.newsis.com/view/NISX20261211_0003906187",
     "https://www.newsis.com/view/NISX20261212_0003906297",
     "https://www.newsis.com/view/NISX20261211_0003906185",
     "https://www.newsis.com/view/NISX20261212_0003906270",
@@ -4999,7 +4985,21 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54MDEyRjBMdm5xTXdoYmtmSEFHOFRBeDlfZlZsMklqMFFmMjhfR0ZwNDduV3kteVpqaTU3OFpaX2doZ1l5LVVzRGM1R2VxLUpCMHRvbEhDeWtLd2daeWc?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11Ukw5QUpWdUJBUmtndDBoN1ptYlNSbW1RWHZXUUliUmFYaG1KazRycC0zZ1pwZnRRRjBNU0NZZUxGNUNNTlRmczM1T2p3VlFqVUwzMTFweWhkSzV2c3c?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BT0R3SElSZVc4Ym41cTdYSHpxVjc5U1VudUhHQ1RPd1J1VjhNN3NCSGZkMXlSOXJjQk1zSWc2WTR2Vm91d1lVTk5Qa0RVaVJuUmZKQVl5ZTIwVm1WeHc?oc=5",
-    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOHExMkIySXA0YXU0RlAtWkwwc2lRbnEycG9OcGtyT1ExMHlHVHlrS1BTMnVPME9TT1ZDUTh1aFN0aDVkYkUzZlJRY2ZaV21ERmppLVczOFg5d09GQWpBbDdQYjJEcTJIYjN3?oc=5"
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wOHExMkIySXA0YXU0RlAtWkwwc2lRbnEycG9OcGtyT1ExMHlHVHlrS1BTMnVPME9TT1ZDUTh1aFN0aDVkYkUzZlJRY2ZaV21ERmppLVczOFg5d09GQWpBbDdQYjJEcTJIYjN3?oc=5",
+    "https://www.yna.co.kr/view/AKR20261214001851071",
+    "https://www.chosun.com/culture-life/2026/12/14/W4WKRESUVBBWHJPESPRAL33QLY/",
+    "https://www.chosun.com/culture-life/travel/2026/12/14/DTS64MNGH5EQDDTJ5JS2NZMH3M/",
+    "https://www.chosun.com/politics/north_korea/2026/12/14/BGB5KNUBJZEPXMFOLSJLSVSLCM/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/14/GLKVITMXDZAQJGFICQSREXU2M4/",
+    "https://www.chosun.com/national/education/2026/12/14/4KJKLM7SZJCSRMBWLBIWSD24PM/",
+    "https://www.chosun.com/culture-life/book/2026/12/14/BJQVTJTXU5EAPEA5FOLQEK7BQY/",
+    "https://www.chosun.com/international/japan/2026/12/14/BT7MUS3UGNHLFA6KMFSP5O47NU/",
+    "https://www.chosun.com/national/2026/12/14/YM4LIHWZ7ZAGTOAZXC6M7KAGCA/",
+    "https://www.chosun.com/culture-life/culture_general/2026/12/14/MJPHCMW4HVHEBIRCFYBCTKFQ3U/",
+    "https://www.chosun.com/economy/2026/12/14/WH3R6KYDCRH2TIVEX47BGAKS34/",
+    "https://www.newsis.com/view/NISX20261207_0003898617",
+    "https://www.yna.co.kr/view/AKR20261214002200071",
+    "https://www.chosun.com/politics/politics_general/2026/12/14/44Z433KJDZGA5FFL75HW5DKOHE/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "30년묶인상속세올해도개편가물가물",
-    "코스피6급등마감3거래일만에5천선회복mbc뉴스",
     "탄핵의강민주당도하냐익사냐중앙일보",
     "與긴급토론회열며曺탄핵여론전내부선인용가능성있나",
     "오세훈특검탄핵말하자李국무회의끝내한성숙민생논의자리정치적논쟁부적절",
@@ -9031,7 +9029,9 @@
     "살림살이커지는데자주재원줄어역대최저재정자주도kbs뉴스",
     "美무역대표베트남미국산모든공산품에무관세적용할것",
     "국힘민주당의원인형이보낸탄핵안동생인헌재소장이판결mbc뉴스",
-    "미무역대표베트남미국산모든공산품에무관세적용ytn"
+    "미무역대표베트남미국산모든공산품에무관세적용ytn",
+    "美민주서39세오소프대선출마론확산차기주자각축전시동",
+    "보복탄핵에인사참사대통령지지율35최저추락"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
@@ -9112,6 +9112,24 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-13T18:00+00:00"
+    },
+    "KBS": {
+      "failing_since": "2026-12-13T18:15+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-13T18:15+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-13T18:15+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-13T18:15+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-13T18:15+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-13T18:15+00:00"
     }
   }
 }
