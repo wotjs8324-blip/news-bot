@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261212_0003906311",
-    "https://www.newsis.com/view/NISX20261212_0003906307",
-    "https://www.newsis.com/view/NISX20261212_0003906287",
-    "https://www.mk.co.kr/news/stock/12231743",
-    "https://www.mk.co.kr/news/realestate/12231749",
-    "https://www.mk.co.kr/news/realestate/12231739",
-    "https://www.mk.co.kr/news/realestate/12231740",
-    "https://www.mk.co.kr/news/realestate/12231741",
-    "https://www.mk.co.kr/news/realestate/12231738",
-    "https://www.mk.co.kr/news/realestate/12231734",
-    "https://www.mk.co.kr/news/realestate/12231737",
-    "https://www.mk.co.kr/news/realestate/12231735",
     "https://www.mk.co.kr/news/realestate/12231733",
     "https://www.mk.co.kr/news/realestate/12231736",
     "https://www.mk.co.kr/news/realestate/12231732",
@@ -4999,7 +4987,19 @@
     "https://www.chosun.com/jp/international-jp/2026/12/14/736JTMVXKBD6PKSQAGBWTCH3ME/",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889801&plink=RSSLINK&cooper=RSSREADER",
     "https://www.mk.co.kr/news/economy/12232550",
-    "https://www.newsis.com/view/NISX20261208_0003900755"
+    "https://www.newsis.com/view/NISX20261208_0003900755",
+    "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15eFN4cXI0V3R2MkNHQmdydXdSS3ZhdkVOcG9lMGJJeTRNMk45blB6WXczUFU0WUw1Z1dYVG1UN0plRGZpaEQ5U0RtMWJsVjR5VHVUblk5SVhWQ09ISlJ3THBMbng4NjA30gFoQVVfeXFMUFRfMUpadXhFQVl6NWdxZjBUMzNtdldsZjNlTTJfMjVlZENXZHdsb2NXM3FlYXpGenl5Nmd4Vzcwd1ZDSk14M25iOGN3OGo3cjk1NUJURHAwZE9OQ29wQmVISnQ1NF9mWU4?oc=5",
+    "https://www.yna.co.kr/view/AKR20261214002400087",
+    "https://www.yna.co.kr/view/AKR20261214002700527",
+    "https://www.chosun.com/jp/international-jp/2026/12/14/SYXWDEZMGJDJLJLV2FCRPG5VPA/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890927&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890926&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890924&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261214_0003907019",
+    "https://www.newsis.com/view/NISX20261213_0003906998",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890928&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZENoa3k0MkktWlQwWjV1N09ndHlXTHNWV2lYRHgyc0dhSlpHTVR3ck1uNWJzVldoMXliSFJDODRwWVF5TE5DY1NVSlZwX2tncGpFZ2FnVW1pSG8?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "與긴급토론회열며曺탄핵여론전내부선인용가능성있나",
-    "오세훈특검탄핵말하자李국무회의끝내한성숙민생논의자리정치적논쟁부적절",
-    "선관위특검첫청구구속영장8명중7명기각",
     "국힘닷새간전국돌며장외투쟁오늘경주서조작기소특검법규탄대회",
     "국힘장동혁경주조작기소특검법규탄대회참석",
     "미ustr이번주과잉생산관세조사결과발표",
@@ -9031,7 +9028,10 @@
     "미무역대표베트남미국산모든공산품에무관세적용ytn",
     "美민주서39세오소프대선출마론확산차기주자각축전시동",
     "보복탄핵에인사참사대통령지지율35최저추락",
-    "美무역대표바이든정부韓기업의중국내칩생산능력확대방치"
+    "美무역대표바이든정부韓기업의중국내칩생산능력확대방치",
+    "미민주서39세오소프대선출마론확산차기주자각축전시동",
+    "미국민주당서39세오소프대선출마론확산차기주자각축전시동kbs뉴스",
+    "미무역대표바이든정부중국서한국기업의칩생산확충방치"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
@@ -9097,18 +9097,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wTHVZS1VLT0hCUUd4NUxrOV8xQVg1d2lOY1dYaDAzQmdOejlaQkk2MDVHWE90OFdWNzVhekVybzk5dUNrX3FuYWJhelFLYVpGeFhtaDdXVQ?oc=5",
     "https://www.hankyung.com/article/2026121367631"
   ],
-  "feed_health": {
-    "한국경제 경제": {
-      "failing_since": "2026-12-13T19:00+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-13T19:00+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-13T19:00+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-13T19:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
