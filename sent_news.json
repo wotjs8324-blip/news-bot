@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/broadcast/2026/12/12/MRSGKYLFGZRGCYRZMI3DINBQG4/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/11/U42VMPADK5HHPFVWXZZMLIQ4JI/",
-    "https://www.chosun.com/jp/international-jp/2026/12/11/TI2OD44WBZGW3G4UCSG2TFCEBA/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yNXNFeHlERDE0WU1XdjhVRm5ZQXpzREQ5Wl9KZkNsSTJiMVFtaWdwZUMtdUtnSXJ1RlItT1VvOFlibkVfRG1pWklmaVdYWldJUUVVWkVn?oc=5",
     "https://www.donga.com/news/Society/article/all/20261212/135187708/1",
     "https://www.donga.com/news/Entertainment/article/all/20261212/135187705/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887929&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4995,11 @@
     "https://www.newsis.com/view/NISX20261213_0003906941",
     "https://www.newsis.com/view/NISX20261213_0003906940",
     "https://www.mk.co.kr/news/stock/12233076",
-    "https://www.newsis.com/view/NISX20261213_0003906925"
+    "https://www.newsis.com/view/NISX20261213_0003906925",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5SUEttVzVWMURuSXlXTHlvNmZUc1B3RU9lZlJ4d0UzVDU5a3lhV3EzampqYUcwMTgxS1JOMGxjNVJFR3RTZHY5MThuRWZGazAwcTFsd1BBZ29lYWRMZE9UUkNsOTJ1b1N6a001dldJUQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261213042200530",
+    "https://www.donga.com/news/Inter/article/all/20261213/135189785/1",
+    "https://www.donga.com/news/Politics/article/all/20261213/135191570/2"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "타이완증시도환호젠슨황복귀에9급등",
     "주호영與의원전원에친전조작기소특검헌법과충돌",
     "삼성금융계열사수장유임조직안정속신사업강화",
     "금융위내년도공인회계사선발인원50명줄인다1100명으로확정",
@@ -9031,7 +9030,8 @@
     "정점식한준호가대법원장탄핵하는세상신속히기각해야ytn",
     "헌재는탄핵심리법원은잇단판사회의격랑의사법부",
     "李대통령g20순방출국한미정상회담성사주목",
-    "與野조희대탄핵여론전가열탄핵안하면책임방기헌재가광기막아야"
+    "與野조희대탄핵여론전가열탄핵안하면책임방기헌재가광기막아야",
+    "정점식거짓인생한준호가대법원장탄핵하는세상헌재신속기각해야"
   ],
   "opinion_date": "2026-12-12",
   "seen_opinion_links": [
@@ -9096,21 +9096,5 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE8tVlhVR1U4bmlMV1hwa1hUZ2hVZG9PdUh1Qk5iMmRxVjFlT0xHSDVzZUNLMHhldUdhbzhPcGg0X1ZhMVBmTTJxOUd4bHVjeERFNWxVNUt3UTVqbFRtcXBZOFRLaTlZVUNlbEE?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9wTHVZS1VLT0hCUUd4NUxrOV8xQVg1d2lOY1dYaDAzQmdOejlaQkk2MDVHWE90OFdWNzVhekVybzk5dUNrX3FuYWJhelFLYVpGeFhtaDdXVQ?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-13T08:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-13T08:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-13T08:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-13T08:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-13T08:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
