@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/realestate/12231733",
-    "https://www.mk.co.kr/news/realestate/12231736",
-    "https://www.mk.co.kr/news/realestate/12231732",
-    "https://www.newsis.com/view/NISX20261212_0003906241",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RNFliV0ItbnZQdUhlOHpISzFFRGZsNk1rTjVNWTVCR1BJazBWSlZEOV9QUi1EaHdpNjh4cGNPWXNaRWxraVNKWGk4dGlCZlVHa2wyOU13?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fTWhCYjJvWWttUDZGUE5Hcml1TUEySlI4NktwbjJUczhuVkFYU3UxWEpzVklqdWJQMVgtTnJmbjhwVF9xakJUckpDaWdjMy0ycmh4RmpKRm01Vnc?oc=5",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84Uk81dG01YndmNndBMVpiU2o2NXFDdXZHYXNIUGpVOHJ5SHdFRl92d0ZkOGxNdV9wVlJaVGRVcVJvUlhiSW41a2Z0bldMTWoxTjBvNkNSaHNkQWM?oc=5",
-    "https://news.google.com/rss/articles/CBMid0FVX3lxTE94UXR4S2NzTGZxakVCM0E5SHVKcGdXanRpcWlZOWRaa1p3d0hrbDNJSWk3ZklqcmJ4dGFaUHljOE1XVXI1NkxBSUZzV2o2NmxrMkpmbUZib2ptOF9fSnV0c2J1VFNLN2ZBNHdQLVN6OTNBMk9EbjQ00gF3QVVfeXFMTXptTzZJRHVnUndQaElhZzN2ZVUxT0VibGluX3l4bVN1cXowSTBKS2hVUGRQTXlzQndRaWdQZGg2R2VmdzZ2SGFBdC1LdUlQVkFtcUZUVTlEeGNlSWE0cGZoY0hWc0NrRWVUcW43N0x3bHhLNmZNRDg?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IckZVLVBLLXRwM3M4Y1BMTlIyNUFqYWFDNWxsVnYyOVBmWjJySUg2UEtLbUFETjZxc1AxV0dsN28ydDkxQzlYQVRtbWF4eHA1SHZrNFpVRi12YzdTRHc?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1sXzdhQndfcFZNWmJoUDh6R0U0MGs5WGhzeGFHZmpRUEV3dVFiSTE0M2E5eTNRUXFndFpTNGRsVDliMUY0YW9kQVFteGVYc2ZwS3ROZ0l1cU9RR0xfNUE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RS09MamQ5bl9zc3M2T2pIUjY1SWdTNlVXS2xadjc4VlV4TE5CZ0RrNDVkdER6TXFOc3B5SkdjOWdMeDM2eFJNR0JpN1hhaFRzX0FlZ3FZWlJ5dmJPUmc?oc=5",
     "https://www.yonhapnewstv.co.kr/news/MYH20261212111023MsH",
@@ -4999,7 +4990,16 @@
     "https://www.newsis.com/view/NISX20261213_0003906998",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890928&plink=RSSLINK&cooper=RSSREADER",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aZENoa3k0MkktWlQwWjV1N09ndHlXTHNWV2lYRHgyc0dhSlpHTVR3ck1uNWJzVldoMXliSFJDODRwWVF5TE5DY1NVSlZwX2tncGpFZ2FnVW1pSG8?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008890923&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.yna.co.kr/view/AKR20261214002900009",
+    "https://www.chosun.com/jp/international-jp/2026/12/14/NNEKN5MYF5FATCBLTVZGX5HGXM/",
+    "https://www.newsis.com/view/NISX20261213_0003906932",
+    "https://www.mk.co.kr/news/stock/12232885",
+    "https://www.mk.co.kr/news/realestate/12231749",
+    "https://www.mk.co.kr/news/realestate/12231740",
+    "https://www.mk.co.kr/news/realestate/12231741",
+    "https://www.mk.co.kr/news/realestate/12231739",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03T0NfdlFZenA2X1U5UEsxSUdMekVZU3BDcTVIai1kazhvbnh2dkN4SkRxRURCdTUwZVF6ZGx2WWdad0Zma1V5ZGc3NWtmNnVyeFlIMDVR?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "국힘닷새간전국돌며장외투쟁오늘경주서조작기소특검법규탄대회",
     "국힘장동혁경주조작기소특검법규탄대회참석",
     "미ustr이번주과잉생산관세조사결과발표",
     "중소기업덮친고금리지방은행은6돌파연체율도빨간불",
@@ -9031,7 +9030,8 @@
     "美무역대표바이든정부韓기업의중국내칩생산능력확대방치",
     "미민주서39세오소프대선출마론확산차기주자각축전시동",
     "미국민주당서39세오소프대선출마론확산차기주자각축전시동kbs뉴스",
-    "미무역대표바이든정부중국서한국기업의칩생산확충방치"
+    "미무역대표바이든정부중국서한국기업의칩생산확충방치",
+    "대통령지지율최저탄핵과한준호에돌아선민심중앙일보"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
