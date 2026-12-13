@@ -1,27 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261212_0003906297",
-    "https://www.newsis.com/view/NISX20261211_0003906185",
-    "https://www.newsis.com/view/NISX20261212_0003906270",
-    "https://www.newsis.com/view/NISX20261211_0003906158",
-    "https://www.newsis.com/view/NISX20261212_0003906298",
-    "https://www.newsis.com/view/NISX20261212_0003906293",
-    "https://www.newsis.com/view/NISX20261211_0003905559",
-    "https://www.newsis.com/view/NISX20261211_0003905758",
-    "https://www.hankyung.com/article/202612114005i",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261212103722eNh",
-    "https://www.newsis.com/view/NISX20261212_0003906303",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261212105022wRz",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261212105001i2u",
-    "https://www.yna.co.kr/view/AKR20261212026600064",
-    "https://www.yna.co.kr/view/AKR20261212025800009",
-    "https://www.yna.co.kr/view/AKR20261212026500007",
-    "https://www.yna.co.kr/view/AKR20261212025900003",
-    "https://www.yna.co.kr/view/AKR20261212025200009",
-    "https://www.chosun.com/entertainments/enter_general/2026/12/12/GVKTIT7ALJCFRGLF5AG35UPOZ4/",
-    "https://www.chosun.com/politics/politics_general/2026/12/12/44ZBLVDBGZCQPLYR2IFWN2TJGA/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/12/MFRDOYJTMNRDONJZMVQTAMBQMU/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/12/4UWJBZFAENFNFM5GR2OUTYTIQE/",
     "https://www.donga.com/news/Inter/article/all/20261212/135188048/1",
     "https://www.donga.com/news/Entertainment/article/all/20261212/135188042/1",
     "https://www.donga.com/news/Society/article/all/20261212/135188013/1",
@@ -4999,7 +4977,29 @@
     "https://www.chosun.com/economy/2026/12/14/WH3R6KYDCRH2TIVEX47BGAKS34/",
     "https://www.newsis.com/view/NISX20261207_0003898617",
     "https://www.yna.co.kr/view/AKR20261214002200071",
-    "https://www.chosun.com/politics/politics_general/2026/12/14/44Z433KJDZGA5FFL75HW5DKOHE/"
+    "https://www.chosun.com/politics/politics_general/2026/12/14/44Z433KJDZGA5FFL75HW5DKOHE/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRMHpTcmJRQTZfbHJVYkVpSFVWYmJmWEwwajQ3bzVUN1BaU3I1VmwxRFU3cnB5WE84SXd5eTFEVkY0UGRfQUc5ZUNiRlBQWkNhQ2MyUXRpZDNhVjlyaEhXOHhtYjFvdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QWlZ1NnhMMENGT3lQQUQ1UnBTTDVab0NMbFMzYk10X3dTR0Y1NjM1NkNISkNuc1NRUElfUVpjUUxMdHU5WndZeHNlOVpTVW40bW50SVVsamxSS3JVM3JZb1hMcFc2dw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQTkktVlNRa0JDLUhlU3VtVk5POENDZ0pfaUg1SmZycUtaY1hqV3pWbWoyUGREbGZvWjBfM1pTaExJQkVTcVZhMWlqb3JCUTRQVUUzY0xidUhiclowU1N1WXBKamxwUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE11aXdmam4xMzFWSjBTUDFaeFhaMUxIMTh2X1NhUDZsV2JlMXp4NE1DR01qNzNkTEo0ZWhDblBYcFY3RWRaYmhTTGdlUDdQRkR2ckpwdHFXeVdFNS1yeXUyVTliaFpFUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3WnI3YzlDM05BSlhCSFE4QTVpTmJDNkVwZm14NUtySnZiMk9ydXppSkJIc2E3SDZPbkJ0SDVCbHZ5dmFtOExHZVczM0NQNDlaZjg1N1lQNnhLaDJMM3ZmWk1iYXVvUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TSGxmMEtrb1JpVmI3bEtINmQxblg0QUU3MFUtZ0J3OXpiV0o3dlUwNnk5NGJDOHVjOHQ0ZjNUNWkwcTVJUWpDUFdwQ1dRZ2dScnVUYjJ0bVNRMU5ER2xsQjFjcndLQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90UkRFQUl5X1hYbl9NWGdTREwxMHB5cG1hbUkwZ0hPM3c1TlNoNDVYX05mMmdJVVUzZm90M1JPTG9ibTZkOE1KdVljWGlzSFY0UVRXajhjVm02M20taF9YbzhMVjd2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9EaDRZdjdlWDVValVzZE05R0ZCQTU5cm1sTjF1WmZFeGs2eU5jbHZ4WGZZV1NXZklqWk56eGhwaTBLc1gwVEZ1MEVqTlZiNVlYanE1TmN1NnBNam9VaHFhWXlUOFlyQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE80QUpxSll0Vk9zUFF5djdtTExyMFdIMEZXUHJZbVpIRzd6OWNLMU1wd3pFWWVLZzVQYl9zMm9LSXY1NXl1YnJDcGJUV2ljTHZ1Vk9ucTVSZmIzOUhkMTNCOW1MRVNUUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5HSXl3dnBueWJZbTYyeVZISTYzQmhHRm93bmU1aURaMnlldzlTRGtEWHhQbGVEWUtKRGc3ejNndGtqQllwb3VMbnlhT3JiQWk5ZkRtaE52X0thZFV1dXU3NmtxMDVsZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rQW5GLWs2MGJNdmVrU2NzSUtieVhvNlZ4VzBzS056Sm1hMUxEZlBUT2lVSVBiSlFOU3puR2Q5UUNIc1Vwak5iUXBjcFpJc004ZFM4LU8yX3dZNG5VbTBIMmw0Tjdudw?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBXbS1lNklwOU52TVg3X3llb2paSjltZWdfMTM0eGpydjlHMmZSQlZTV054YzUyZ2VtdGRxVjRZQXY4b3kyeGtyN3NLbmNIRW1aLXBxQURBRG9KQ00?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rWkkycEp4NVNRMk1xUW1QdEZGbGt4RHZUS21oc05RMFNTWlAtZUY2aDhZSkl5T0ZndWtRc1o2UTVwQkNsWXN2UUhSc1Y3MkZ3aEc5NXdsY21SdUhhZHBpR2U3WXNQUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE05S19VcUFEUjBTUUZob1NHaTBjY1hvbHdiakdyR0s3V1dGbjdwd01YYjZpRjNhRE9VVFpkY053eTBHRmVJai1KN1NSQU9lb2xXU29pMDByRXpyTGU1U1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rbjJxS0tWcXJ6UWJJM296YVdhb0gtbk5pZEh5dzRJNHN6TnpuaE5ucElyY0VYNVNtenp0TWl6NWN4dnJQV3JXMU11V2Vab013NlZubHp3aDgzOHF1QkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ET3dxMUdycTdRZDNmZGZBOGdFYVlJcGtHWWJ5VjUzVzVoTlhZOTA0Mlc3N2N0RTh1YklDRklRLTZicU5VZG9SY0JTVk1SSTBmWnBBQnB4MGhObGtFOHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WNVNHajY0Wm5LQi1oVEt0Q0prVUxoSnVPOENNZDJLd0pQSzJjSC11YVdDRm1CLVRsTTN2WlhoMVdiblZzSTd5cEtmbzhubHRnLWtENjBDNERBR0hIbEE?oc=5",
+    "https://www.chosun.com/international/international_general/2026/12/14/YGGOFBMU4NB6TLOXZZEHYIVSOA/",
+    "https://www.chosun.com/jp/international-jp/2026/12/14/ER4FGGQ455CMRKP6A6Y4HWGPBU/",
+    "https://www.newsis.com/view/NISX20261211_0003905795",
+    "https://www.newsis.com/view/NISX20261214_0003907021",
+    "https://www.chosun.com/international/international_general/2026/12/14/GNRGINBWMVRTONTFMUYTQNBZMM/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "탄핵의강민주당도하냐익사냐중앙일보",
     "與긴급토론회열며曺탄핵여론전내부선인용가능성있나",
     "오세훈특검탄핵말하자李국무회의끝내한성숙민생논의자리정치적논쟁부적절",
     "선관위특검첫청구구속영장8명중7명기각",
@@ -9031,7 +9030,8 @@
     "국힘민주당의원인형이보낸탄핵안동생인헌재소장이판결mbc뉴스",
     "미무역대표베트남미국산모든공산품에무관세적용ytn",
     "美민주서39세오소프대선출마론확산차기주자각축전시동",
-    "보복탄핵에인사참사대통령지지율35최저추락"
+    "보복탄핵에인사참사대통령지지율35최저추락",
+    "美무역대표바이든정부韓기업의중국내칩생산능력확대방치"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
@@ -9112,24 +9112,6 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-13T18:00+00:00"
-    },
-    "KBS": {
-      "failing_since": "2026-12-13T18:15+00:00"
-    },
-    "MBC": {
-      "failing_since": "2026-12-13T18:15+00:00"
-    },
-    "YTN": {
-      "failing_since": "2026-12-13T18:15+00:00"
-    },
-    "채널A": {
-      "failing_since": "2026-12-13T18:15+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-13T18:15+00:00"
-    },
-    "중앙일보 경제": {
-      "failing_since": "2026-12-13T18:15+00:00"
     }
   }
 }
