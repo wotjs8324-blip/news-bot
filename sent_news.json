@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261212_0003906299",
-    "https://www.newsis.com/view/NISX20261212_0003906296",
-    "https://www.newsis.com/view/NISX20261212_0003906294",
-    "https://www.newsis.com/view/NISX20261211_0003905933",
-    "https://www.newsis.com/view/NISX20261212_0003906261",
-    "https://www.newsis.com/view/NISX20261212_0003906289",
-    "https://www.newsis.com/view/NISX20261212_0003906264",
-    "https://www.newsis.com/view/NISX20261212_0003906286",
-    "https://www.newsis.com/view/NISX20261212_0003906275",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5235966",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235970",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5235963",
     "https://www.mk.co.kr/news/stock/12232543",
@@ -4999,7 +4989,17 @@
     "https://www.newsis.com/view/NISX20261214_0003907018",
     "https://www.mk.co.kr/news/stock/12232534",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB0b2R4TFFzMjFSYzFDOWRQMjVzZW9ZSlFVMExVS3NEamVFazlFUmV6YjdGSUNUYmtVSFl6U1N1cUE0ZFhRdmlrNDVXNmFFazdNV1ZnbTRjOXpWTDI0SDAtVEk2ekFjUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JSkR3Z1ZEQXp5U1huR29lV2FENkRyWnliaGN6cElpR3I4N2JwbVJvV3k1Y0ZsQWFGRTVmT2kyWVZWNUhid2wwbC1PQ1JLY1c0TW5QcG5SdlJsYnJzUGhlRXUzS3VFZw?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JSkR3Z1ZEQXp5U1huR29lV2FENkRyWnliaGN6cElpR3I4N2JwbVJvV3k1Y0ZsQWFGRTVmT2kyWVZWNUhid2wwbC1PQ1JLY1c0TW5QcG5SdlJsYnJzUGhlRXUzS3VFZw?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE93bXVTNHQ1bGZtU2w4WlNpZDVjRk5acU9DdDh4MWgxWWlSMVBVX0xzQ2NydzIwWEZCdmxNOVhodHVKRkNlMW1USlZHNTc5MHhFUlBMV3NWdF9iUWgzd0FfbVoyellhNklhaWdnQmxKa3g4N1d4Yl96MFpMNNIBe0FVX3lxTE84WFhhdnJCdndQU29mSlF0T0hMZzBLRlNmbnB0SkVRWmZaLXQzUTBrUTd4dmMyWkVxd3RxZWFkVmlfR243T1NRRnVyRmZLckVtQWVDaVBhRk83TW12bXppZEVrdEFKY2g5Vm1xZWFjU3JHdk5xQkVsaDU3RQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OcW51b21jX1R3UDBtbUlsZ3J3X05adTdJLUlmN1JOV29WcnB0MWlleGlnVF9UMHVvMVdxSldwT29vS1lMYkE2WjB4Q0xDY2tkNE5ialJjNXk1eGJxT0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUSzN1V0lmRTJ1cTZadHhoTjlRUnFNcW1UQ2hhdlRoaWVoMDhoV2NLWFYtSHRWTWdaUXZXU20tUmJYdTZrQ2ZXam9OZjlMOUFjblBCbmdCUFBfT0hBUlE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261214001100075",
+    "https://www.chosun.com/jp/sports-jp/2026/12/14/MUVATTAY7VCWHNSLIOAX536WM4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/14/W6NFPSEWMFA4TB6DMDKC6SB53Y/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/14/A5YM52P6BJAKHPYZYM6FLAOMXY/",
+    "https://www.chosun.com/jp/economy-jp/2026/12/14/MWLLH3J3IRHY7FQHJTQHMXOEJE/",
+    "https://www.newsis.com/view/NISX20261210_0003903822",
+    "https://www.yna.co.kr/view/AKR20261214001300071"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "변협민주당조희대탄핵소추신중히재고해야중앙일보",
     "화재로일가족3명숨져현장에기름냄새",
     "삼성전자역대급실적반도체대거승진hbm로봇인재중용",
     "30년묶인상속세올해도개편가물가물",
@@ -9031,7 +9030,8 @@
     "靑한준호결정적한방없어李대통령임명강행기류",
     "美무역대표바이든정부중국서韓기업의칩생산확충방치",
     "대법원장탄핵정국전북현안법안연내처리안갯속kbs뉴스",
-    "살림살이커지는데자주재원줄어역대최저재정자주도kbs뉴스"
+    "살림살이커지는데자주재원줄어역대최저재정자주도kbs뉴스",
+    "美무역대표베트남미국산모든공산품에무관세적용할것"
   ],
   "opinion_date": "2026-12-13",
   "seen_opinion_links": [
