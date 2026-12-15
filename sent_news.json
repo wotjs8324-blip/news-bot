@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Politics/article/all/20261215/135201758/1",
-    "https://www.donga.com/news/Economy/article/all/20261215/135200766/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893355&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893348&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893309&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893286&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008893215&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008891875&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12234391",
-    "https://www.mk.co.kr/news/economy/12234390",
     "https://www.newsis.com/view/NISX20261215_0003909183",
     "https://www.newsis.com/view/NISX20261215_0003909085",
     "https://www.newsis.com/view/NISX20261215_0003909159",
@@ -4999,7 +4989,17 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OTkxzUjV3dnBoVUdvaGhTeUxzcW5yMUZHQXZ5eElfLWowZ3Z2ZllGeFJXMWp0RDkzdG5DMFpGTVJaSUo2OHl3b2hKcFhkT2FmZ05uMjZB?oc=5",
     "https://www.donga.com/news/Inter/article/all/20261216/135208059/1",
     "https://www.newsis.com/view/NISX20261216_0003910466",
-    "https://www.newsis.com/view/NISX20261216_0003910478"
+    "https://www.newsis.com/view/NISX20261216_0003910478",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VazZOd2ZJYmhPWW5NcjR2elY3QkxNWXg4RFpQSTVKVWpQTVY3eEpSNHUzTjNMam01MS1wWDNhUGdjd0N3Wmphb2xkZEtDcUtISm80WFFuSGhDdXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hRFFoeUstalZzWVlBN3RZNEE0NjQwYkZ5QXVMYnhwYXpIV2ZTTTBqS0lhR3RMcmZabGM3c3AxcXo2RmozRTI3cTY2Y2dhT0NyT3dsNUwwdzdva2p1X1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EeHJ2a2RzaGtCZjVxcy1vRVpVcmtWOXd2UFYyUWRpSHlsMTE0ZTV3SzdkS012dnVra242Nlk0TGpxLWdEa1RPUHN3cl9XODVFVjJkTFZqNkNsNmxONmc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261216021817H7N",
+    "https://www.yna.co.kr/view/AKR20261216003500081",
+    "https://www.chosun.com/economy/economy_general/2026/12/16/GY4DAOJTMNRTIZDBGVRWMYZWHA/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80TWtkakdVOThScHQ2NXN0Q0xMeTdwSlFMMG5zUWpETC1hMjhRYWpITG1rbG5NRmVkaFRvdUxzSDNhTmk4QWFrMW9GLWM2djBZRy0wTUp3?oc=5",
+    "https://www.newsis.com/view/NISX20261216_0003910475",
+    "https://www.newsis.com/view/NISX20261216_0003910481",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PN1hQcGY3Ykw0dkJENmpyd0hsR0x4dUs1SVlKMEtPYXFkb0xHdkE1RkV5V0E3ekhJb05jMzJzaUVLVC05Ml9qZjJVSWNHOWJyQ1h3UE5LeEtFNGt3VEtzNjJfdlRfTE1lZXRoMktEcWhVOHJZTnIyNzVB0gF6QVVfeXFMT0l1RUp2UE9LY3ZBUGtzMGZUM1Q3R3lrLXloWG42dlNtU2JhZnZGTUVqYjlhdzNGdzM5UENJWUNXdExkMzE5LXZqWEVIS292eV9xempKeU5Ha01XSmhrWnN2ellEbmdkSi1HVlpRSW1uUGRhQjF2NUQ2dGc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스닥5대급등에매수사이드카발동",
     "코스피강보합코스닥4대급등",
     "lh영주귀국사할린동포140세대에임대주택공급",
     "코스닥상승세강해져5대급등매수사이드카발동",
@@ -9031,7 +9030,8 @@
     "美11월생산자물가전월대비01유가하락에숨고르기종합",
     "코픽스석달연속상승주담대금리또오른다",
     "한은내년6월까지물가상승먹거리인상속도더빨라질것",
-    "관세우크라전ai규제g20생중계내내난타전"
+    "관세우크라전ai규제g20생중계내내난타전",
+    "김형두그동안탄핵심판처럼이종석전헌재소장선넘었다mbc뉴스"
   ],
   "opinion_date": "2026-12-15",
   "seen_opinion_links": [
