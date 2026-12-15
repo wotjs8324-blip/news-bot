@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236432",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236431",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236378",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236377",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236376",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236375",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236374",
-    "https://www.hankyung.com/article/202612148291i",
-    "https://www.hankyung.com/article/202612148289i",
-    "https://www.mk.co.kr/news/world/12234376",
-    "https://www.mk.co.kr/news/realestate/12233531",
-    "https://www.mk.co.kr/news/realestate/12233530",
-    "https://www.mk.co.kr/news/realestate/12233529",
-    "https://www.mk.co.kr/news/business/12234375",
-    "https://www.mk.co.kr/news/business/12234373",
-    "https://www.newsis.com/view/NISX20261215_0003909057",
     "https://www.newsis.com/view/NISX20261215_0003909111",
     "https://www.newsis.com/view/NISX20261215_0003909100",
     "https://news.google.com/rss/articles/CBMie0FVX3lxTE1ka2RBSzJSX3VJcTVaQUxXbFVITlNibWkyT29lMnVUcFhONHJBZnBjX3d5dG1IckZhQVgyOFA4aldPNnRDalg3dVBnNlJKYVY1SzJiazBhckhpNFlNVnA1SnhRSXR1VXdYWXpCYUpfaHk5cmV6ZW1ESFZDONIBe0FVX3lxTE5VVVVvZTZDMF8zRHFvQm5ISEdycXhLTWFNREV1SVltLWh1d0I4LVU4OUNucFdaLUpoLTJSTHVzWURIbTdwQW5RS0Jmbktyd0Y4QXoyUVVaOXpvU0xscUJQZFNYYmNuMjRqMUxLUXJleWJrZ0VmdHhvMEZRVQ?oc=5",
@@ -4999,7 +4983,23 @@
     "https://www.newsis.com/view/NISX20261216_0003910468",
     "https://www.newsis.com/view/NISX20261216_0003910467",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894666&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/"
+    "https://www.chosun.com/international/international_general/2026/12/16/RNSXTY2L6JHUPCR4MGE6VV764I/",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MeFVnZ0kwX2pDUEJlSmZ3MHJGRFRNUWpNdWpJSVVqUVY1TWdfRmpBMGZSaGJxZXVhUGZFekJKWGRtTzJPM3FIQmdVRWs5U2cwTENTRVItRUYzdjhJQzhzV2xXS0NkZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5odXl1eTlxVHNObGtNajBhSUNGZVJyTm9QU0xVZWEzNWtfSGZGX2VGeWdpbjhsZVM5UWlfRE1GRjFXWmZuRFpxQWRpZjFia0EwUzBDTFpfc095TG1XVFpndDZaa0QxZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tNm1NZU5IdVhnQUtjbXhtYlpNTTB2VFM1b1NfRVU1WWlMdm9mcVBXOGJZYzRBUW5qcmZmd3lQbDN0QVJ2ekZOeUFZaml5Y19EZGJIY1pqdFp4UmhZU1RQOEFxdkRfdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tY0sxZU0zeGhwNUpwdlU2VDNmd19ZcVc4SlkzLTNDLUNGQ0JZaFo5LWxobkU4aUpLUFp1Vld6YkZWNVRvMkF5N29EWlZEY1pMQ2dCT20yQy1tUm96YUs5QTZxSkQ?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR202612160101050Tn",
+    "https://www.yna.co.kr/view/AKR20261216001000087",
+    "https://www.yna.co.kr/view/AKR20261216000900071",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/16/GJRDKMZZMQZTGOJTGAZGKY3DGI/",
+    "https://www.chosun.com/sports/sports_general/2026/12/16/ME3WMZTFGMZTKZTDGYYDGMBTGU/",
+    "https://www.chosun.com/national/nie/2026/12/16/XO5JD7GSGNHKDFRB76E3Y47WPE/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/16/MVQWCZJQME4TSZRSMY3DAOJYGU/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VbjFGYzQ0WUpBQ0F4RUtva3RtYmRiQzZkZFZkM2o5WFY3cUFhTWJ1UnJCcFRiY2Y2M2xYdVpuVHZQUTJXNUdNUGNmUDZFbjNfelRsWWtR?oc=5",
+    "https://www.newsis.com/view/NISX20261216_0003910470",
+    "https://www.newsis.com/view/NISX20261215_0003910265",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236435",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5236427"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9100,12 +9100,6 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5"
   ],
   "feed_health": {
-    "YTN": {
-      "failing_since": "2026-12-15T16:01+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-15T16:01+00:00"
-    },
     "동아일보": {
       "failing_since": "2026-12-15T16:01+00:00"
     },
