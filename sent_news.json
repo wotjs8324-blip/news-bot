@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261215063800371",
-    "https://www.yna.co.kr/view/AKR20261215065300030",
-    "https://www.yna.co.kr/view/AKR20261215069600005",
-    "https://www.yna.co.kr/view/AKR20261215067200054",
-    "https://www.yna.co.kr/view/AKR20261215061600017",
-    "https://www.yna.co.kr/view/AKR20261215067800057",
-    "https://www.yna.co.kr/view/AKR20261215066100005",
-    "https://www.yna.co.kr/view/AKR20261215066600091",
     "https://www.yna.co.kr/view/AKR20261215065400051",
     "https://www.yna.co.kr/view/AKR20261215067700052",
     "https://www.yna.co.kr/view/AKR20261215061800083",
@@ -4999,7 +4991,15 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uX2FoeTU3cGJZSGM0NzVPdk1fLU5vU04weTlGczc0QkVEZzNxLVpXdFFsVlB0U0F5dU1va2UzZ0Vrc29aOW9oYWZlVjBEQkEtZXVHb0JIT1dDTXhVY3c?oc=5",
     "https://www.yna.co.kr/view/AKR20261216004700087",
     "https://www.newsis.com/view/NISX20261215_0003908899",
-    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaWEyaEtlZE5iRHV2UV9QYXZ3VHRkZDlGVHdKb1dlenZ2dHlJVVR5Y081YWxfN25uVEdqWkhlVFMxMHIzVWhKdkZzWlRpZTk2dGkwNEF5V0tkSDg?oc=5"
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaWEyaEtlZE5iRHV2UV9QYXZ3VHRkZDlGVHdKb1dlenZ2dHlJVVR5Y081YWxfN25uVEdqWkhlVFMxMHIzVWhKdkZzWlRpZTk2dGkwNEF5V0tkSDg?oc=5",
+    "https://www.yna.co.kr/view/AKR20261216004800091",
+    "https://www.chosun.com/sports/baseball/2026/12/16/MU3WINBSGMZTSNJXGBRDMNLEGE/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894742&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894741&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894740&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008894738&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261216_0003910493",
+    "https://www.newsis.com/view/NISX20261215_0003910396"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9100,12 +9100,6 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5"
   ],
   "feed_health": {
-    "MBC": {
-      "failing_since": "2026-12-15T19:01+00:00"
-    },
-    "중앙일보 경제": {
-      "failing_since": "2026-12-15T19:01+00:00"
-    },
     "동아일보": {
       "failing_since": "2026-12-15T19:01+00:00"
     },
