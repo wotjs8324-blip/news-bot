@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261215068100063",
-    "https://www.yna.co.kr/view/AKR20261215067500064",
-    "https://www.yna.co.kr/view/AKR20261215066900009",
-    "https://www.yna.co.kr/view/AKR20261215063100017",
-    "https://www.yna.co.kr/view/AKR20261215053500061",
     "https://www.yna.co.kr/view/AKR20261215063800371",
     "https://www.yna.co.kr/view/AKR20261215065300030",
     "https://www.yna.co.kr/view/AKR20261215069600005",
@@ -4999,7 +4994,12 @@
     "https://www.chosun.com/jp/politics-national-jp/2026/12/16/NIMNGH7SLFEEVL3CXEX6WC34QA/",
     "https://www.newsis.com/view/NISX20261216_0003910487",
     "https://www.newsis.com/view/NISX20261216_0003910489",
-    "https://www.hankyung.com/article/2026121501427"
+    "https://www.hankyung.com/article/2026121501427",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50Vm1kS3VmV0psTDdRTkdPTXNtUUk2QTA2UU9rc3dEZVlxYzR2b3ZFLU1zbzF5QzZnaEZYcVlvSGdnR1l4Zkp0NDdlbVVqLUUxZzI1a1U0Mk9FN3c2Mmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uX2FoeTU3cGJZSGM0NzVPdk1fLU5vU04weTlGczc0QkVEZzNxLVpXdFFsVlB0U0F5dU1va2UzZ0Vrc29aOW9oYWZlVjBEQkEtZXVHb0JIT1dDTXhVY3c?oc=5",
+    "https://www.yna.co.kr/view/AKR20261216004700087",
+    "https://www.newsis.com/view/NISX20261215_0003908899",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaWEyaEtlZE5iRHV2UV9QYXZ3VHRkZDlGVHdKb1dlenZ2dHlJVVR5Y081YWxfN25uVEdqWkhlVFMxMHIzVWhKdkZzWlRpZTk2dGkwNEF5V0tkSDg?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피강보합코스닥4대급등",
     "lh영주귀국사할린동포140세대에임대주택공급",
     "코스닥상승세강해져5대급등매수사이드카발동",
     "속보코스닥5대급등세에매수사이드카발동ytn",
@@ -9031,7 +9030,8 @@
     "코픽스석달연속상승주담대금리또오른다",
     "한은내년6월까지물가상승먹거리인상속도더빨라질것",
     "관세우크라전ai규제g20생중계내내난타전",
-    "김형두그동안탄핵심판처럼이종석전헌재소장선넘었다mbc뉴스"
+    "김형두그동안탄핵심판처럼이종석전헌재소장선넘었다mbc뉴스",
+    "코스피24내린5010마감5천선간신히사수kbs뉴스"
   ],
   "opinion_date": "2026-12-15",
   "seen_opinion_links": [
@@ -9099,5 +9099,27 @@
     "https://www.hankyung.com/article/2026121368021",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "MBC": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-15T19:01+00:00"
+    }
+  }
 }
