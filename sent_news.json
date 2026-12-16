@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/startup_story/2026/12/14/6C27L4APMRH23KTW222G3PHK3I/",
-    "https://www.chosun.com/economy/startup_story/2026/07/20/3IPN66QPIRDLDMYCONGB4URF7E/",
-    "https://www.chosun.com/sports/sports_general/2026/12/16/GM2TOMZWMUYWMMLFMQYWINBWMU/",
-    "https://www.chosun.com/economy/tech_it/2026/12/16/DM4PM6KKS5FV5PFIW2NGNO5BMA/",
     "https://www.chosun.com/opinion/specialist_column/2026/08/30/M6PRXU2I4ZBM5OQPXFZJX5RSYA/",
     "https://www.chosun.com/opinion/specialist_column/2026/08/23/QATB2UI2BNC2HN5GVBP32PC2SI/",
     "https://www.chosun.com/international/international_general/2026/12/16/HFRTIN3EGUZDCM3DG44DENLDGY/",
@@ -4999,7 +4995,11 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896733&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896732&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896731&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261216_0003911100"
+    "https://www.newsis.com/view/NISX20261216_0003911100",
+    "https://www.yna.co.kr/view/AKR20261217004600091",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896745&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261216_0003912040",
+    "https://www.newsis.com/view/NISX20261217_0003912287"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피급락에실적직격탄저축銀3분기순익70뚝",
     "李대통령핵심지부동산놀랄정도로하락전월세장기적안정",
     "이대통령조작기소특검임명에책임지고권한행사하는게정상종합적으로판단",
     "이대통령이용철법무부장관임명안재가3개월만에공석해소kbs뉴스",
@@ -9031,7 +9030,8 @@
     "이대통령19일트럼프와마러라고정상회담핵잠등안보협의진전주목kbs뉴스",
     "이대통령강금실등임명수순지지율첫20대ytn",
     "전세빠지지않으면진정한하락장아냐내년서울집값전세전망",
-    "세금규제걷어내면집값월세잡힌다영미핀란드가증명한공식"
+    "세금규제걷어내면집값월세잡힌다영미핀란드가증명한공식",
+    "美연준부의장ai투자붐증시급락신용경색촉발할수도"
   ],
   "opinion_date": "2026-12-16",
   "seen_opinion_links": [
