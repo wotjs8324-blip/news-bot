@@ -1,43 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895434&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12235407",
-    "https://www.mk.co.kr/news/society/12235400",
-    "https://www.mk.co.kr/news/society/12235387",
-    "https://www.mk.co.kr/news/society/12235383",
-    "https://www.newsis.com/view/NISX20261216_0003910745",
-    "https://www.newsis.com/view/NISX20261216_0003910835",
-    "https://www.newsis.com/view/NISX20261216_0003910892",
-    "https://www.newsis.com/view/NISX20261216_0003910780",
-    "https://www.newsis.com/view/NISX20261216_0003911115",
-    "https://www.newsis.com/view/NISX20261216_0003910957",
-    "https://www.newsis.com/view/NISX20261216_0003911032",
-    "https://www.newsis.com/view/NISX20261216_0003910893",
-    "https://www.newsis.com/view/NISX20261216_0003910912",
-    "https://www.newsis.com/view/NISX20261216_0003910942",
-    "https://www.newsis.com/view/NISX20261216_0003910871",
-    "https://www.newsis.com/view/NISX20261216_0003910880",
-    "https://www.newsis.com/view/NISX20261216_0003910838",
-    "https://www.newsis.com/view/NISX20261216_0003910716",
-    "https://www.newsis.com/view/NISX20261216_0003910731",
-    "https://www.newsis.com/view/NISX20261216_0003910697",
-    "https://www.newsis.com/view/NISX20261216_0003910710",
-    "https://www.newsis.com/view/NISX20261215_0003910380",
-    "https://www.newsis.com/view/NISX20261216_0003911143",
-    "https://www.newsis.com/view/NISX20261216_0003911131",
-    "https://www.newsis.com/view/NISX20261216_0003911124",
-    "https://www.newsis.com/view/NISX20261216_0003911089",
-    "https://www.newsis.com/view/NISX20261216_0003911139",
-    "https://www.newsis.com/view/NISX20261216_0003911128",
-    "https://www.newsis.com/view/NISX20261216_0003910886",
-    "https://www.newsis.com/view/NISX20261216_0003911087",
-    "https://www.newsis.com/view/NISX20261216_0003911121",
-    "https://www.newsis.com/view/NISX20261216_0003911135",
-    "https://www.newsis.com/view/NISX20261216_0003911116",
-    "https://www.newsis.com/view/NISX20261216_0003911117",
-    "https://www.newsis.com/view/NISX20261216_0003911136",
-    "https://www.newsis.com/view/NISX20261216_0003911110",
-    "https://www.newsis.com/view/NISX20261216_0003911122",
     "https://www.newsis.com/view/NISX20261216_0003911129",
     "https://www.newsis.com/view/NISX20261216_0003911130",
     "https://www.newsis.com/view/NISX20261216_0003911120",
@@ -4999,7 +4961,45 @@
     "https://www.hankyung.com/article/202612162666H",
     "https://www.hankyung.com/article/202612162796H",
     "https://www.donga.com/news/Politics/article/all/20261217/135215506/1",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261217061408X2j"
+    "https://www.yonhapnewstv.co.kr/news/MYH20261217061408X2j",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsempPTnVoS0xvdWVpWXJrLV93TV90X3Z4WGxicVF3WnZMbzM4UWZUMEZFcTBsOUs4dURBamtmam9tSVh6b1ltZDE1ajRLblZRTEw0WlFPanJyYmhZTE1GVkp6Zy1jQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiPEFVX3lxTE9Zd3RiYnZpSnpkYlBtYnltd0l3NUFsZ2VxdVl2bHBGaV91ZmluSGFkRWNaY25yZXFHRl9Ubw?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KQmh3aFJIVHllUndua0d6UmZlMUZnWnNkSGpINm0tSExqQmxMSFRwbl9FeEFNNkJPRzZ0M0x4UnljT3RYTF9ORFRjWmhhNU9rbm5LT3pEbWIzbFZ4WkpSYkFoRG5GUGFINmYtVU9iX2NHazV6bUVhRk1B0gF6QVVfeXFMT3ZtUzZ2a1R3X1ZJdHAxblBiVFN6S1BFY2xaTEZNQ0tpRlRIOG5SeDk3TDZ6TW15U2dsTHZHS1lrUjMyS1RGWFBvc1RsOW1OeGp1ampORUwwMnFXMTMteW5aNFMxSGhDVXI0UmtmQW1zTkJZOUI0SkpwZGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBveGlEbFkwNHBMeFpxQXVQMzJXU0JkX1hlMEg3SlZ3dlM4d2dqTTU5S3FWVHhCdmFZV0RiMTRqVzk1Wlk5X3dnbGI5bzE2R3hRQTRRVGVhLXFzMldNUnfSAWNBVV95cUxOQjJjMnh2TVM5SUx5MnJjcktrVmhEWmk1UmlKaFRIQ2tmcjZEOGM2aGViZFdLRkJMM2FRYUt4Y0h6b3hBUFB5WG1LenZ4bzN5NDRuMmNqTXlrclVVLXYwaDJCWFk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SdGlCeUpiSGFkekpwbWY1eVhwMGc4bHNObUl4LXpiRHlMVXotTFliZFlCSjZzZWk0ZnJOVW5zZzlPOExLXzRvQUFPZDdGMU9MSnZZV1AtTEMwNm51UHfSAWNBVV95cUxPd0wzOTc1Z0VqOU9acUJwR0JzVWhua3pHcHBVVThsSkdVVXdCdzZUczdjV1Y4d29GSlh5MHlZWURqdmFYUGItOGIwNlVCcmd4b1BwbWpoMUNCMVV1VTNqblBMdE0?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QOG5aM0VadmswckJYX19keFNQdUhxZElUMThPSVBzdnNqeFRoZHBfX3Rfbl84UEliaE5RTVhOWXB3ZDlVNVRucWRpNTJ0clo0T1dENUxEM1VnbnFDOVHSAWNBVV95cUxQMUw2UDhhZ3JncjhFMWNTTFhOcU0zZnE0T3VXT1JaVjdpVEtTQ0lkTWxBWU1GU1NKaXp2T3hNYUdBeXRlOXhab0hON2RHbTNKbzVYYUJuUGFkX2V5enR0TWVfSUk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1LaWFjZnk0Sm9LQTBlQlBkcDFsY05MX2hJMmR3YnV0dWNGc2F2VFdNc1dYVVBGUUNYZFdoLW1rU1BhRFlDTFZZcVdkOVd0bWVOejVhWnI5YlBVLTZXQnfSAWNBVV95cUxQSVpQNXRMNWtXZGxEdUNYRnAtVHktOTQtVVFjUE1GNDNZVU5uQTVRRDhSMy1DVWtqR2F0MjQzMnhEUi1keE56d0E0MmlkSlp2a1ZaaGw3ZGlmTkhiN01VMnJvOHc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261217061821hcS",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261217061818vFq",
+    "https://www.yna.co.kr/view/AKR20261217011200054",
+    "https://www.yna.co.kr/view/AKR20261217010900055",
+    "https://www.yna.co.kr/view/AKR20261217010800062",
+    "https://www.yna.co.kr/view/AKR20261217010400051",
+    "https://www.yna.co.kr/view/AKR20261217010700064",
+    "https://www.yna.co.kr/view/AKR20261216186300007",
+    "https://www.yna.co.kr/view/AKR20261216186200007",
+    "https://www.yna.co.kr/view/AKR20261217010100072",
+    "https://www.yna.co.kr/view/AKR20261217009900071",
+    "https://www.yna.co.kr/view/AKR20261217010200053",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/17/GVTGCNBRG4YTAYTBMUYTEZRYGU/",
+    "https://www.chosun.com/sports/baseball/2026/12/17/GA2GKZRQMI2DQYZYHA3WCZTGG4/",
+    "https://www.chosun.com/economy/realty/realestate_finance/2026/12/17/GQ3WMNBRGVTGGMJRGI2DCMJRMQ/",
+    "https://www.chosun.com/sports/world-baseball/2026/12/17/HAYDKMBVMU4GCNJVMIYDOMBSGI/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1VlNFZFVyM053dU94NXNtaG9FOXlGalNyT1NITnc1UHpnSVYtUTBvd0Q2S2tJYjI5M2x1MHpLREJfOWxHNmlEaXlmZ0dLdVZUZ005aWxB?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896754&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896756&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896761&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896786&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896834&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896785&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.mk.co.kr/news/economy/12236220",
+    "https://www.mk.co.kr/news/society/12235828",
+    "https://www.newsis.com/view/NISX20261217_0003912302",
+    "https://www.mk.co.kr/news/business/12236210",
+    "https://www.newsis.com/view/NISX20261216_0003910778",
+    "https://www.mk.co.kr/news/realestate/12235373",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896759&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895412&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "규제사각틈타中불량철강수입3배",
-    "장동혁이대통령집값하락발언비판혼자다른나라살아ytn",
     "이대통령전작권반드시조기환수내달한미국방장관회담최대분수령",
     "장동혁경북장외집회서이대통령향해범죄자탄핵해야",
     "강남집값꺾였지만폭락전망은엇갈려",
@@ -9031,7 +9029,9 @@
     "민주당조희대탄핵청년민심간담회개최",
     "헌재오늘조희대탄핵심판전체평의소추쟁점일정등논의할듯",
     "李대통령페루리마도착17일후지모리대통령과정상회담",
-    "北서해로근거리탄도미사일발사한미정상회담발표직후"
+    "北서해로근거리탄도미사일발사한미정상회담발표직후",
+    "서울집값쉬어가는줄알았는데전문가가포착한상승장종료신호",
+    "다음주지방이전발표한은총재반발"
   ],
   "opinion_date": "2026-12-16",
   "seen_opinion_links": [
@@ -9100,5 +9100,24 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "YTN": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-16T21:31+00:00"
+    }
+  }
 }
