@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261216043000030",
-    "https://www.yna.co.kr/view/AKR20261216029300030",
-    "https://www.yna.co.kr/view/AKR20261216069300051",
     "https://www.yna.co.kr/view/AKR20261216070200062",
     "https://www.yna.co.kr/view/AKR20261216067000104",
     "https://www.yna.co.kr/view/AKR20261216069900008",
@@ -4999,7 +4996,10 @@
     "https://www.chosun.com/national/education/2026/12/17/FDXFHR4M2JGJZLGDWSVW52D7JM/",
     "https://www.chosun.com/culture-life/food-taste/2026/12/17/Z2A5KVWIZZEWBKAC2K6UEGVBU4/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LOWx2RlNrZERWYUoyWVh6OEJ1Z0V1WFBWT0FNLXlVQzhuMEhWdzVJcGd5RElpRkpjMlpCdjNaNEVJVlg0bG9QRkZieGZfM0RJSGhaeUxR?oc=5",
-    "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/"
+    "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nRGE3OU1FM18zM0pEMDhUUzJyWHA3SS1SeE1iMjZPZXVSMWhQUzMtdUZyUnhXejFGdlU2dHl6T09Id2pkSHBKc1dwSlRUeFV6R1hLZ0xTSV9aZm84N1E?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261217032822bI5",
+    "https://www.yna.co.kr/view/AKR20261217003800098"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9100,5 +9100,21 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-16T18:30+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-16T18:30+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-16T18:30+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-16T18:30+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-16T18:30+00:00"
+    }
+  }
 }
