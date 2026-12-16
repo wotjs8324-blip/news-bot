@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261216101618mb8",
-    "https://www.yna.co.kr/view/AKR20261216071000062",
-    "https://www.yna.co.kr/view/AKR20261216054700061",
-    "https://www.yna.co.kr/view/AKR20261216060700371",
-    "https://www.yna.co.kr/view/AKR20261216073000009",
-    "https://www.yna.co.kr/view/AKR20261216072000009",
-    "https://www.yna.co.kr/view/AKR20261216071500063",
-    "https://www.yna.co.kr/view/AKR20261216063400009",
-    "https://www.yna.co.kr/view/AKR20261216071700064",
-    "https://www.yna.co.kr/view/AKR20261216066600071",
-    "https://www.yna.co.kr/view/AKR20261216070800009",
     "https://www.yna.co.kr/view/AKR20261216043000030",
     "https://www.yna.co.kr/view/AKR20261216029300030",
     "https://www.yna.co.kr/view/AKR20261216069300051",
@@ -4999,7 +4988,18 @@
     "https://www.newsis.com/view/NISX20261217_0003912286",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5236790",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE5PN1hQcGY3Ykw0dkJENmpyd0hsR0x4dUs1SVlKMEtPYXFkb0xHdkE1RkV5V0E3ekhJb05jMzJzaUVLVC05Ml9qZjJVSWNHOWJyQ1h3UE5LeEtFNGt3VEtzNjJfdlRfTE1lZXRoMktEcWhVOHJZTnIyNzVB0gF6QVVfeXFMT0l1RUp2UE9LY3ZBUGtzMGZUM1Q3R3lrLXloWG42dlNtU2JhZnZGTUVqYjlhdzNGdzM5UENJWUNXdExkMzE5LXZqWEVIS292eV9xempKeU5Ha01XSmhrWnN2ellEbmdkSi1HVlpRSW1uUGRhQjF2NUQ2dGc?oc=5",
-    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JSjhlQTk4bG5xMlJGTVpHMGlneE1kUWcyV1RsWlVjSERsYmVYcnZsZEZKLW00MUEwbUI1TFUyVGxtcnk5Yl9idDBMM2ZPSGV5NkhDUl9tMWlVMkR5bGRjbWFFc9IBY0FVX3lxTE9JSjhlQTk4bG5xMlJGTVpHMGlneE1kUWcyV1RsWlVjSERsYmVYcnZsZEZKLW00MUEwbUI1TFUyVGxtcnk5Yl9idDBMM2ZPSGV5NkhDUl9tMWlVMkR5bGRjbWFFcw?oc=5"
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9JSjhlQTk4bG5xMlJGTVpHMGlneE1kUWcyV1RsWlVjSERsYmVYcnZsZEZKLW00MUEwbUI1TFUyVGxtcnk5Yl9idDBMM2ZPSGV5NkhDUl9tMWlVMkR5bGRjbWFFc9IBY0FVX3lxTE9JSjhlQTk4bG5xMlJGTVpHMGlneE1kUWcyV1RsWlVjSERsYmVYcnZsZEZKLW00MUEwbUI1TFUyVGxtcnk5Yl9idDBMM2ZPSGV5NkhDUl9tMWlVMkR5bGRjbWFFcw?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTFB6YjRqaVlhUXNKdE84cFBlWEpCaVVIaWpXVnppWXYwQm5lS2RHUjg2a1lmN1Q3bDQ2M3RSN2ZCQTNtS1BJMHVGTHI1NWdkM21rWVNFaHZUSV9oMklUUjlpWDljOTc1OTRsNDVaM2phdHNpLThiOHV1YkJUMNIBe0FVX3lxTFA5dnJub1lxMnlVWE5TLWJwb3g0alB6ZVB4Y1g5Q0tsTGsta2wyT2hWSU13cXVoTnRILWRDVXhtQW96Q2N2bDd0eTZLLUZUZFpzN1l3bjFsVWg0VGlheXc1SXhpRGtCUkgwQVUzNEJpZFhtRUQ4TE9ya0wzZw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261217003700079",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/17/KZFF2MVVE5ACLG5HQ4ISKUQB7U/",
+    "https://www.chosun.com/national/2026/12/17/MSGPDS52MJER3KQF45QCWOXW24/",
+    "https://www.chosun.com/politics/2026/12/17/7TYRN37ZXFBVTOA6YK5P4B7ORY/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/17/NXWFPBM7HFGZBPWOM6DWX2SZBQ/",
+    "https://www.chosun.com/culture-life/book/2026/12/17/23RHVCKWCRDUBNU75FKRQCD2FQ/",
+    "https://www.chosun.com/national/education/2026/12/17/FDXFHR4M2JGJZLGDWSVW52D7JM/",
+    "https://www.chosun.com/culture-life/food-taste/2026/12/17/Z2A5KVWIZZEWBKAC2K6UEGVBU4/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LOWx2RlNrZERWYUoyWVh6OEJ1Z0V1WFBWT0FNLXlVQzhuMEhWdzVJcGd5RElpRkpjMlpCdjNaNEVJVlg0bG9QRkZieGZfM0RJSGhaeUxR?oc=5",
+    "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "장동혁경북장외집회서이대통령향해범죄자탄핵ytn",
     "코스피급락에실적직격탄저축銀3분기순익70뚝",
     "李대통령핵심지부동산놀랄정도로하락전월세장기적안정",
     "이대통령조작기소특검임명에책임지고권한행사하는게정상종합적으로판단",
@@ -9031,7 +9030,8 @@
     "순방중인李대통령강금실임웅순홍익표도임명강행수순",
     "이대통령19일트럼프와마러라고정상회담핵잠등안보협의진전주목kbs뉴스",
     "이대통령강금실등임명수순지지율첫20대ytn",
-    "전세빠지지않으면진정한하락장아냐내년서울집값전세전망"
+    "전세빠지지않으면진정한하락장아냐내년서울집값전세전망",
+    "세금규제걷어내면집값월세잡힌다영미핀란드가증명한공식"
   ],
   "opinion_date": "2026-12-16",
   "seen_opinion_links": [
