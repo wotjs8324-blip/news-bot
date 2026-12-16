@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261216070200062",
-    "https://www.yna.co.kr/view/AKR20261216067000104",
-    "https://www.yna.co.kr/view/AKR20261216069900008",
-    "https://www.yna.co.kr/view/AKR20261216064000002",
-    "https://www.yna.co.kr/view/AKR20261216069700053",
-    "https://www.yna.co.kr/view/AKR20261216069600052",
-    "https://www.yna.co.kr/view/AKR20261216067600062",
-    "https://www.yna.co.kr/view/AKR20261216068600064",
-    "https://www.yna.co.kr/view/AKR20261216068700001",
-    "https://www.yna.co.kr/view/AKR20261216064700009",
-    "https://www.yna.co.kr/view/AKR20261216066300055",
-    "https://www.yna.co.kr/view/AKR20261216068100052",
     "https://www.yna.co.kr/view/AKR20261216068800505",
     "https://www.yna.co.kr/view/AKR20261216067400056",
     "https://www.yna.co.kr/view/AKR20261216066900060",
@@ -4999,7 +4987,19 @@
     "https://www.chosun.com/international/international_general/2026/12/17/Q43MRKGRSNDWJFMYTJHM6DUJK4/",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nRGE3OU1FM18zM0pEMDhUUzJyWHA3SS1SeE1iMjZPZXVSMWhQUzMtdUZyUnhXejFGdlU2dHl6T09Id2pkSHBKc1dwSlRUeFV6R1hLZ0xTSV9aZm84N1E?oc=5",
     "https://www.yonhapnewstv.co.kr/news/AKR20261217032822bI5",
-    "https://www.yna.co.kr/view/AKR20261217003800098"
+    "https://www.yna.co.kr/view/AKR20261217003800098",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mUWxsSGZqajBMN3VGQ3pWYVN6LUJOUS01Ni1BX3Q0eERFQVBfZS1FeXJEVENqS1pMZW1TTGx1MHdBc2JMbUxmaDFzOU90aDE2aXJoVUhDZk9XTm8?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261217033727ujb",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261217033207bST",
+    "https://www.yna.co.kr/view/AKR20261217004200081",
+    "https://www.yna.co.kr/view/AKR20261217004400527",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/17/WI5AIWSGFJHCLJXBWIRRSVKJRA/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZUxyQWMtRjg4eU5YeFpYMUVENFNyM1hLbTd3NkpVS3UtUWk5UnF1Rmlyank0X2Rla2tEaDVwVzFFcDRreHRHQTJ2Y0pfcVBxODNmb1BB?oc=5",
+    "https://www.donga.com/news/Politics/article/all/20261217/135215440/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896730&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896729&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896728&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896726&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9100,21 +9100,5 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-16T18:30+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-16T18:30+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-16T18:30+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-16T18:30+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-16T18:30+00:00"
-    }
-  }
+  "feed_health": {}
 }
