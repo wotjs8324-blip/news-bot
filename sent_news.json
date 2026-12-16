@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261216_0003910924",
-    "https://www.newsis.com/view/NISX20261216_0003910896",
-    "https://www.newsis.com/view/NISX20261216_0003910992",
-    "https://www.newsis.com/view/NISX20261216_0003910971",
-    "https://www.newsis.com/view/NISX20261216_0003910962",
-    "https://www.newsis.com/view/NISX20261216_0003910908",
-    "https://www.newsis.com/view/NISX20261216_0003910988",
-    "https://www.newsis.com/view/NISX20261216_0003910963",
-    "https://www.newsis.com/view/NISX20261216_0003910993",
     "https://www.newsis.com/view/NISX20261216_0003910981",
     "https://www.newsis.com/view/NISX20261216_0003910983",
     "https://www.newsis.com/view/NISX20261216_0003910977",
@@ -4999,7 +4990,16 @@
     "https://www.chosun.com/jp/culture-life-jp/2026/12/17/7IRK4MYGLNDLTM7ZLV5TSYPK7E/",
     "https://www.chosun.com/jp/sports-jp/2026/12/17/OUXVIG5JKZH4BCRE7IVX64E4PA/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1vQVF5RFAwT2hVakFlcEx1bXBITThSSVlaem0wUndNaWlTd1NncmFIM2lRQ3FSb3FlenNhWXE4ZHRVUWlJNlNFZW5Wd3N3NFdaZWpvYkdB?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895304&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895304&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261217014846ZyV",
+    "https://www.yna.co.kr/view/AKR20261216188651108",
+    "https://www.yna.co.kr/view/AKR20261217002000109",
+    "https://www.chosun.com/international/international_general/2026/12/17/HEYTKMRUHBSDOYZXMQZDIMZRGY/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/17/5UDTZWGNDVDFXAPL7XCCXP6SAY/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/17/SZYE4WINPNEVZNJS4OG44ZXHA4/",
+    "https://www.donga.com/news/Culture/article/all/20261217/135215411/1",
+    "https://www.newsis.com/view/NISX20261217_0003912284",
+    "https://www.newsis.com/view/NISX20261216_0003911432"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "장동혁李당장해고해야국힘문경서조작기소특검법반대집회",
     "장동혁경북장외집회서이대통령향해범죄자탄핵ytn",
     "코스피급락에실적직격탄저축銀3분기순익70뚝",
     "李대통령핵심지부동산놀랄정도로하락전월세장기적안정",
@@ -9031,7 +9030,8 @@
     "대통령빼면탄핵변론평균2회법조계曺심리시간끌이유없어",
     "순방중인李대통령강금실임웅순홍익표도임명강행수순",
     "이대통령19일트럼프와마러라고정상회담핵잠등안보협의진전주목kbs뉴스",
-    "이대통령강금실등임명수순지지율첫20대ytn"
+    "이대통령강금실등임명수순지지율첫20대ytn",
+    "전세빠지지않으면진정한하락장아냐내년서울집값전세전망"
   ],
   "opinion_date": "2026-12-16",
   "seen_opinion_links": [
