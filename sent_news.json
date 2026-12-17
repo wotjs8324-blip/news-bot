@@ -1,6 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/2026121631496",
     "https://www.mk.co.kr/news/stock/12235434",
     "https://www.mk.co.kr/news/business/12235437",
     "https://www.mk.co.kr/news/realestate/12235418",
@@ -4999,7 +4998,8 @@
     "https://www.mk.co.kr/news/society/12237056",
     "https://www.newsis.com/view/NISX20261217_0003914016",
     "https://www.yonhapnewstv.co.kr/news/MYH20261217190654zzK",
-    "https://www.hankyung.com/article/2026121751007"
+    "https://www.hankyung.com/article/2026121751007",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008896757&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9100,5 +9100,12 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5RUkN1SG9kaHhWS3JHMUEtc2hkSHJZSE1qSVJZd3dwQnp4Q0FKQTlEeERxRWxKcVJOVGpvYTN6VXJEb2FXOGp0MFlxT3VCNWVZSVU3bkp3?oc=5",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2026-12-17T10:16+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-17T10:16+00:00"
+    }
+  }
 }
