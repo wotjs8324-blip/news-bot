@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261217062900008",
-    "https://www.yna.co.kr/view/AKR20261217063300054",
-    "https://www.yna.co.kr/view/AKR20261217059800056",
-    "https://www.yna.co.kr/view/AKR20261217061400527",
-    "https://www.yna.co.kr/view/AKR20261217062600060",
-    "https://www.chosun.com/national/national_general/2026/12/17/PQGHHJ7M3VBQDCFIPX2REVPQYE/",
-    "https://www.chosun.com/economy/startup_story/2024/09/03/DEEYL26PONFRDPOTERLHM3KRV4/",
-    "https://www.chosun.com/politics/assembly/2026/12/17/FGIC2F5IGVAJXKAGLEKBANENFI/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/17/GE4DCMZQGJRTAZRXMUZDKZLBG4/",
-    "https://www.chosun.com/national/incident/2026/12/17/MTHT7N4GVNDVRKQ4X47KLNBS4I/",
-    "https://www.chosun.com/politics/assembly/2026/12/17/ZUB5BIOASZDYRGJCZMRTKTI3ZQ/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/17/MQ3TKMLBGI4TCNJUHFQWMZDCMM/",
     "https://www.chosun.com/national/court_law/2026/12/17/75X2AN52H5EGFF2JACV64MNQFE/",
     "https://www.chosun.com/economy/stock-finance/2026/12/17/MJRTCZJVMNTDGNTCGI3TGYJUMY/",
     "https://www.chosun.com/opinion/specialist_column/2026/02/22/3ZD45FE25JERLJGTBEEA7KJPGA/",
@@ -4999,7 +4987,19 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898666&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898665&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261218_0003914133",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898668&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898668&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QbHJiaE5MVl9YX1ZJNlZhSFBPWnlnNTc1WUJoMDZLMl9lUVFIanB5N1hNWXhVYXl0QUJLQ09NZ3BfSW1ZZ3pEWkJGdGFfdDhkVHAtX3JDOEFlWU1SdkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KUW5tOHNtY1RzTzlXNnRNZHhzMlNPUEhBeWQ0THRGc2FzWUluLTZLc2Z5WmtBdXlKTThKUXY1a1g3NlVibHRQeDZjWlBYT1BhaEFRQ3RlUTVJMjhOTmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB5WjBKZnB3TFpxWFo1VG16Wmx4UEtTcTZwS0o4UVBBckpnSXhpVTJjQ3VMem5NcEdlSno1WjQ3VlNvY09pNTVEejZKRDdDQVk5VjJXSFdPT3dDTG1OWEE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9jMER6QUZvSm1NWUxOT3QzaVc0VzhBWWt6RVhmaFJfWHpRc2dBcDJjcDNfc3ltMVhIS1cyQ05Vc3piYzVuUldpUHpXNVJGOU1JcGh0a1FvcktmVVV0YUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10WDlWNWp6V2ZleGowUnVlVjBpSWhmUi1jcGFGNlJqWDdJS0JxVnZwNlRrUS1RbjVWYWhfVm1QT2ZPNlVzblZldnVCRkRwQm5HWHhZcXlXTDNmT21GaUE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261218004100072",
+    "https://www.chosun.com/economy/economy_general/2026/12/18/BYXVZQK5GZCWRBESCXJU3XEPZQ/",
+    "https://www.chosun.com/jp/economy-jp/2026/12/18/4PSUUB3BUNHE5FDOT5T6BLP6EE/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/18/7X6VOUCSEFGW3OB3Z73R7E4UEA/",
+    "https://www.newsis.com/view/NISX20261217_0003913238",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5uSmZKci0yMXF2T3VKWF91MzlTRVA1WTNOeE14b0xBMEJSNUtIdy03V0EzSWN2MFhLdDlxSkFCdktzSlVNVEd2bEVQdzVEZEFkS0FQVkxGWllnQzBiaWc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261218004200087"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕증시ai주반등에나스닥145앤트로픽상장후최고가",
-    "산불비상강릉대형산불주의보한낮포근공기탁해ytn",
     "미미중정상회담2주앞두고자국기업에중국주의보발령",
     "테슬라스페이스x합병추진월가가보는변수는",
     "달라진외국인불어난증안펀드증시수급개선이끌까",
@@ -9031,7 +9029,9 @@
     "페루서k방산세일즈모레미국서한미정상회담mbc뉴스",
     "美신규실업수당청구57년만에최저ai해킹에통계왜곡우려",
     "ecb올해세번째금리인상2029년에야물가목표도달종합2보",
-    "한페루회담이대통령k방산페루안보에기여하길"
+    "한페루회담이대통령k방산페루안보에기여하길",
+    "유럽중앙은행올해3번째금리인상에너지충격장기화ytn",
+    "물가상승률넘게임대료못올려멕시코시티새임대법통과"
   ],
   "opinion_date": "2026-12-17",
   "seen_opinion_links": [
@@ -9101,21 +9101,5 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdEQ2M0tOYXRZZHRYbmtzekFJTEZPVWZINHo5MTZuZk5LT1hiNnFrRFdpUXVjUDh5OUtTWThhWWNvckdyR0lZYm5MTU9veGdscnVaUjNHZ2E?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-17T17:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-17T17:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-17T17:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-17T17:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-17T17:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
