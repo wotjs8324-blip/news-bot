@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50R21TVXJQU2hkWnlRNlhPOHZBZ3pOdXpkcWRXVGg1LWZLaDBfVkJPRUlJc3J2VWphNGplSUV4d2pRYkFibk5kek53bzNUZlhuZDJTam1ISUU5cFExQnfSAWNBVV95cUxPM1k0SzZEYTVjaDdia192cnVjSllDdHhJZTByV2dGRmc3QzJ3UVlEYm1VdTlZTXFqTVFaX09Lei11UVlZUUJ6NDJIZU41Z3BGUkFEMm5Hb1lSV3FuRHpUS2wtRms?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fRWVNSTJIMTdIOTJMUndETU5zZHQ5SkhuaWxMMWxPeHpibHJJejJOMjV0cFdka19vbDhQelR4UUhvdlJhYlp3ZlNXR1NOVktSM29IdkU5Vm13ejRoUFHSAWNBVV95cUxObWlKNFhuUmRLZllXb2hqRHJQdkJEbk9wTHNPOGhhc1lRT2pLOUh2NWZ6NkNUa0lhVmpUQWw3bHRpOUdERUdHWHVFbGw4b0czNTBacXU2VEMzQjI4UFAxM0hqOUk?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261217102634HdY",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261217102404Us9",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261217102202pFl",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261217102148uFS",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261217102025jC3",
     "https://www.yna.co.kr/view/AKR20261217068900002",
     "https://www.yna.co.kr/view/AKR20261217069000003",
     "https://www.yna.co.kr/view/AKR20261217009200371",
@@ -4999,7 +4992,14 @@
     "https://www.donga.com/news/Economy/article/all/20261217/135221471/2",
     "https://www.newsis.com/view/NISX20261217_0003913778",
     "https://www.newsis.com/view/NISX20261218_0003914132",
-    "https://www.newsis.com/view/NISX20261218_0003914127"
+    "https://www.newsis.com/view/NISX20261218_0003914127",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTE42WDlUYmU4WXRVUE8yWGN0Q1JwZmloZ0xaSENISGNCMW9UZU01NUR3YjRlUjJ3XzlxWkg3Ym9ldzNPWElJY19fc1hNWEk2YXp4QnZlTDdoVG5JTUluTFRqc0sxWXc?oc=5",
+    "https://www.chosun.com/economy/economy_general/2026/12/18/MVQWIMLGMFQWGMJQMIYGEZJTG4/",
+    "https://www.chosun.com/culture-life/culture_general/2026/12/18/52ORPHUBPFEYRJLXQG5NHQNCLM/",
+    "https://www.chosun.com/sports/baseball/2026/12/18/GUZDKMBWMJQTCYZWHA4TQMRUMQ/",
+    "https://www.chosun.com/jp/international-jp/2026/12/18/LR7ASVEH6ZFSRHIVEFD7C3NG7A/",
+    "https://www.donga.com/news/Society/article/all/20261218/135222912/1",
+    "https://www.yna.co.kr/view/AKR20261217189253082"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "강릉산불확산478명긴급대피",
     "미국우크라이나고위급회담준비중젤렌스티대통령",
     "뉴욕증시ai주반등에나스닥145앤트로픽상장후최고가",
     "산불비상강릉대형산불주의보한낮포근공기탁해ytn",
@@ -9031,7 +9030,8 @@
     "李대통령페루대통령궁서공식환영식곧후지모리와정상회담",
     "민주당청년들만나조희대탄핵정당성설명납득어렵다지적도kbs뉴스",
     "페루서k방산세일즈모레미국서한미정상회담mbc뉴스",
-    "美신규실업수당청구57년만에최저ai해킹에통계왜곡우려"
+    "美신규실업수당청구57년만에최저ai해킹에통계왜곡우려",
+    "ecb올해세번째금리인상2029년에야물가목표도달종합2보"
   ],
   "opinion_date": "2026-12-17",
   "seen_opinion_links": [
