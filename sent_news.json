@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261217_0003912808",
-    "https://www.newsis.com/view/NISX20261217_0003912823",
-    "https://www.newsis.com/view/NISX20261217_0003912822",
-    "https://www.newsis.com/view/NISX20261217_0003912790",
-    "https://www.newsis.com/view/NISX20261217_0003912818",
-    "https://www.newsis.com/view/NISX20261217_0003912700",
-    "https://www.newsis.com/view/NISX20261217_0003912817",
-    "https://www.newsis.com/view/NISX20261217_0003912512",
-    "https://www.newsis.com/view/NISX20261217_0003912797",
     "https://www.newsis.com/view/NISX20261217_0003912769",
     "https://www.newsis.com/view/NISX20261217_0003912811",
     "https://www.newsis.com/view/NISX20261217_0003912809",
@@ -4999,7 +4990,16 @@
     "https://www.newsis.com/view/NISX20261218_0003914134",
     "https://www.newsis.com/view/NISX20261218_0003914130",
     "https://www.newsis.com/view/NISX20261218_0003914136",
-    "https://www.newsis.com/view/NISX20261218_0003914141"
+    "https://www.newsis.com/view/NISX20261218_0003914141",
+    "https://www.yna.co.kr/view/AKR20261218004900001",
+    "https://www.yna.co.kr/view/AKR20261218004000001",
+    "https://www.yna.co.kr/view/AKR20261218005200091",
+    "https://www.yna.co.kr/view/AKR20261218005300071",
+    "https://www.chosun.com/jp/international-jp/2026/12/18/HAL6WQDUJFDIXFWYCVNUSHENA4/",
+    "https://www.newsis.com/view/NISX20261217_0003912739",
+    "https://www.newsis.com/view/NISX20261218_0003914142",
+    "https://www.newsis.com/view/NISX20261218_0003914138",
+    "https://www.chosun.com/politics/politics_general/2026/12/18/6MWALPWVGVFW5LLUAFY5UP34FU/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "강릉산불에478명긴급대피축구장32개면적피해",
     "與는조희대탄핵野는한동훈조작징계공방여야오늘의총서내홍폭발",
     "코스피급등하자인버스담은1초고수들삼전닉스는매도",
     "강릉산불주민인터뷰민가많아서위험긴급대피",
@@ -9031,7 +9030,8 @@
     "고려대학생총회조희대탄핵소추규탄안가결ytn",
     "트럼프항변44분만에공화당장악하원대통령거부권뒤집었다",
     "美클리블랜드연은총재내년몇번더인상물가안정최우선",
-    "고려대학생총회서밤샘토론끝대법원장탄핵규탄안가결종합"
+    "고려대학생총회서밤샘토론끝대법원장탄핵규탄안가결종합",
+    "韓페루정상회담방산조선자원협력"
   ],
   "opinion_date": "2026-12-17",
   "seen_opinion_links": [
@@ -9101,5 +9101,27 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0tbWg3MzVlQ3RHLUh6VlNMd2ZnNk1YeUNiNWFVbU9SVVV3UTMtMTdKaDZMdzZfNkw2UmRMYm9TazI5enhNSGc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdEQ2M0tOYXRZZHRYbmtzekFJTEZPVWZINHo5MTZuZk5LT1hiNnFrRFdpUXVjUDh5OUtTWThhWWNvckdyR0lZYm5MTU9veGdscnVaUjNHZ2E?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "YTN": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "MBN 사회": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-17T19:01+00:00"
+    }
+  }
 }
