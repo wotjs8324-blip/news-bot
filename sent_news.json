@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Society/article/all/20261217/135216667/1",
-    "https://www.donga.com/news/Society/article/all/20261217/135216658/1",
-    "https://www.donga.com/news/Politics/article/all/20261217/135216545/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897277&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897275&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897104&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897271&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008897303&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12236468",
-    "https://www.mk.co.kr/news/economy/12235542",
-    "https://www.mk.co.kr/news/economy/12235538",
     "https://www.newsis.com/view/NISX20261217_0003912819",
     "https://www.newsis.com/view/NISX20261217_0003912711",
     "https://www.newsis.com/view/NISX20261217_0003912427",
@@ -4999,7 +4988,18 @@
     "https://www.chosun.com/national/2026/12/18/ODSWOG35MRF3VI2FRFZIE5HBJA/",
     "https://www.newsis.com/view/NISX20261218_0003914137",
     "https://www.yonhapnewstv.co.kr/news/AKR20261218030339FQ7",
-    "https://www.yna.co.kr/view/AKR20261218004600004"
+    "https://www.yna.co.kr/view/AKR20261218004600004",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE42OVBhVWQtZ2I1ZTAtTmNWN3RWNExYYTBhMHBSU1RSMEV5SE0wcHhZMnB2ZlBoMTNJbDZhQWhJTzlUTnhSYzJvUEJvWTVLd0xfNk5GUDlhbUxSZmowOHJCYXZQYnpZZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FNnZTbXk3YTBqcFAzdjNuM3VzVk13RFRmbDFGT2JIeUp4QTU1czJLdVZvUzcwUFpUYVp0QzdIdWNWdVBWcUhGWFFOSzNELTJCXzBTYjhUamhtNGxZYmc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261218004500072",
+    "https://www.yna.co.kr/view/AKR20261217185151085",
+    "https://www.yna.co.kr/view/AKR20261218002151004",
+    "https://www.chosun.com/jp/economy-jp/2026/12/18/CMFRWEG3WVFWJPUAAVH3RC6VVM/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE04anZaZ2lOQ3cxNHJhREVuRnVmOGtLUHFJRlR4YzdpNjcybk9RN1JRLWVMYkYtc050TXdPY1EwS0hkUDlmSVI1N21KOGt6LWVBMU1SR1l3?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898707&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54bFpBNzZkN1hqdnA0NTJ2VXN1WTFCWGNNbm52Uk9nbVdUcWpwTk15VGdfWDBwcnliZmk0MDNDbW1QbGk4ZDlpMV9wbnY4WV9Hc3JwZTd0VnctbmRfb1E?oc=5",
+    "https://www.chosun.com/international/international_general/2026/12/18/5B6DXTDGSJEKZL5QM4HIKYUDXI/",
+    "https://www.newsis.com/view/NISX20261218_0003914135"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "달라진외국인불어난증안펀드증시수급개선이끌까",
-    "수출기업10곳중8곳내년수출증가조선반도체주도기대",
-    "배우김민표창받았다대형산불번질뻔한화재막아",
     "속보강릉대형산불주의보헬기투입진화율50ytn",
     "강릉산불에478명긴급대피축구장32개면적피해",
     "與는조희대탄핵野는한동훈조작징계공방여야오늘의총서내홍폭발",
@@ -9031,7 +9028,10 @@
     "유럽중앙은행올해3번째금리인상에너지충격장기화ytn",
     "물가상승률넘게임대료못올려멕시코시티새임대법통과",
     "고려대학생총회서대법원장탄핵규탄안가결2166명찬성",
-    "고려대학생총회서대법원장탄핵소추규탄결의안가결"
+    "고려대학생총회서대법원장탄핵소추규탄결의안가결",
+    "고려대학생총회조희대탄핵소추규탄안가결ytn",
+    "트럼프항변44분만에공화당장악하원대통령거부권뒤집었다",
+    "美클리블랜드연은총재내년몇번더인상물가안정최우선"
   ],
   "opinion_date": "2026-12-17",
   "seen_opinion_links": [
