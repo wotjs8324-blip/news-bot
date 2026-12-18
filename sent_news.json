@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261218_0003914255",
-    "https://www.newsis.com/view/NISX20261218_0003914256",
-    "https://www.newsis.com/view/NISX20261218_0003914259",
     "https://www.newsis.com/view/NISX20261218_0003914264",
     "https://www.newsis.com/view/NISX20261218_0003914265",
     "https://www.newsis.com/view/NISX20261218_0003914254",
@@ -4999,7 +4996,10 @@
     "https://www.chosun.com/sports/world-football/2026/12/19/MMYDENDBGVRWGODCMQ3DIYZSGI/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/19/6JZK6YJY5JHOPB2AUPDJLTSUG4/",
     "https://www.chosun.com/jp/economy-jp/2026/12/19/CHNB6NG66RDGXK2LDMZTDUS4XY/",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Zc3lMYkFNaHNMaXRwdjkwRnBvbVRvN3dMeFFVVFhoeG5Xc3haRElRbUlia1VNTTdHcjg3ZkU1X0szTVItMmdRWGh2SFktVU9MUHlweXRzREhYOVJ4eWc?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Zc3lMYkFNaHNMaXRwdjkwRnBvbVRvN3dMeFFVVFhoeG5Xc3haRElRbUlia1VNTTdHcjg3ZkU1X0szTVItMmdRWGh2SFktVU9MUHlweXRzREhYOVJ4eWc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261219024858cpA",
+    "https://www.newsis.com/view/NISX20261219_0003915776",
+    "https://www.newsis.com/view/NISX20261219_0003915775"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "美제조업경기11개월연속확장고용지수4년여만에최고",
     "與조희대탄핵안260쪽마무리헌재가기각못할것으름장",
     "강릉산불7시간만에큰불잡혀주민512명긴급대피인명피해는없어",
     "여야자정넘겨예산안마라톤합의불발2일재협상",
@@ -9031,7 +9030,8 @@
     "국내최대여성단체曺탄핵반대헌재앞회견",
     "엔비디아ai클라우드하위고객까지심사요구수출통제강화",
     "러중앙은행기준금리14동결물가불안에인상가능성시사",
-    "엔비디아ai클라우드하위고객까지심사요구수출통제강화ytn"
+    "엔비디아ai클라우드하위고객까지심사요구수출통제강화ytn",
+    "美소비자심리10개월만에최고물가상승우려는여전"
   ],
   "opinion_date": "2026-12-18",
   "seen_opinion_links": [
@@ -9102,18 +9102,5 @@
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9fdEQ2M0tOYXRZZHRYbmtzekFJTEZPVWZINHo5MTZuZk5LT1hiNnFrRFdpUXVjUDh5OUtTWThhWWNvckdyR0lZYm5MTU9veGdscnVaUjNHZ2E?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95cTBYX0Q2MktBd3dLYjA4YUVfSHdLZkxPbUxfcmtkZU54R2xKRzBpX19wY1g3MUNOZURqX2N5Rk5FdnBuajgyYmF1SXB6TEEzbGsyaUE5Yw?oc=5"
   ],
-  "feed_health": {
-    "한국경제 경제": {
-      "failing_since": "2026-12-18T17:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-18T17:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-18T17:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-18T17:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
