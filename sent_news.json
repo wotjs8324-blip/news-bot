@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Inter/article/all/20261218/135223460/1",
-    "https://www.donga.com/news/Entertainment/article/all/20261218/135223452/1",
-    "https://www.donga.com/news/Society/article/all/20261218/135223446/1",
-    "https://www.donga.com/news/Economy/article/all/20261217/135217382/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898927&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898910&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898919&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898907&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008898906&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261218_0003914253",
     "https://www.newsis.com/view/NISX20261218_0003914320",
     "https://www.newsis.com/view/NISX20261218_0003914324",
     "https://www.newsis.com/view/NISX20261218_0003914288",
@@ -4999,7 +4989,17 @@
     "https://www.chosun.com/sports/world-football/2026/12/19/HA3TKYTBMI4DGYLGME3DSYTBMM/",
     "https://www.newsis.com/view/NISX20261218_0003915699",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pekNycVYwQUo4X0V6SEdCSjJERUJZQU5vMHZ4YkM4OERpLW9qLVJpRnJGTWZ2OV9FaUNQeHFlVUpnVzZKV3l3eUI3Ukw0RXhqQmNYMXUxTDhBd2ttZGfSAWNBVV95cUxNdkpNQU5hY29yeGFPTFo3NVktdGJzejh3aTBudVk3bHJQNnVjZzhwQXAydnhzRU5ObXRDeGJfNmlDYUFtMGI4alI3SjFhMkhxTTF0YXowY3VnLVFYalJHT0hwTFE?oc=5",
-    "https://www.yna.co.kr/view/AKR20261219004400081"
+    "https://www.yna.co.kr/view/AKR20261219004400081",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85MGY0WEp0NTNTVlpzaFpLTWpVLXh0b0I3R1RDRHhyc1c2RTZZZ2JJZkEzQVp3ZE12c3VjZk5TcmNLT1ZDMDhTVWY3akFPa3ExWXBtaWI0cEx5Yi1DZUE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261219004900071",
+    "https://www.yna.co.kr/view/AKR20261219004800072",
+    "https://www.chosun.com/sports/world-football/2026/12/19/GRSWMNRSGQ3DKZTFMVSTMMJUGM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/19/ANFHTD2OZZCSVAMC3C5HLBFWRU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900326&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900325&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900324&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261219_0003915779",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nbGtCaVFTVjA3dVVIdi1nekZfQkxqdjlscXNvUlF3dkJjTk9VRGpPNjh4TUZDNHFHYjVEa1dpaUh0OFRMV0o0bFRFLUZLdlR0elg2R05B?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "與조희대탄핵안260쪽마무리헌재가기각못할것으름장",
     "강릉산불7시간만에큰불잡혀주민512명긴급대피인명피해는없어",
     "여야자정넘겨예산안마라톤합의불발2일재협상",
     "조작기소특검은폭거전직검사장들위헌소송준비",
@@ -9031,7 +9030,8 @@
     "엔비디아ai클라우드하위고객까지심사요구수출통제강화",
     "러중앙은행기준금리14동결물가불안에인상가능성시사",
     "엔비디아ai클라우드하위고객까지심사요구수출통제강화ytn",
-    "美소비자심리10개월만에최고물가상승우려는여전"
+    "美소비자심리10개월만에최고물가상승우려는여전",
+    "임은정대통령좀말려줬으면한준호임명전의원들에한말중앙일보"
   ],
   "opinion_date": "2026-12-18",
   "seen_opinion_links": [
