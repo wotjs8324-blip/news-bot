@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261218_0003914875",
-    "https://www.newsis.com/view/NISX20261218_0003914877",
-    "https://www.newsis.com/view/NISX20261218_0003914883",
-    "https://www.newsis.com/view/NISX20261218_0003914873",
-    "https://www.newsis.com/view/NISX20261218_0003914543",
-    "https://www.newsis.com/view/NISX20261218_0003914675",
-    "https://www.newsis.com/view/NISX20261218_0003914878",
-    "https://www.newsis.com/view/NISX20261218_0003914871",
-    "https://www.newsis.com/view/NISX20261218_0003914640",
-    "https://www.newsis.com/view/NISX20261218_0003914868",
-    "https://www.newsis.com/view/NISX20261218_0003914874",
     "https://www.newsis.com/view/NISX20261218_0003914681",
     "https://www.newsis.com/view/NISX20261218_0003914741",
     "https://www.newsis.com/view/NISX20261218_0003914869",
@@ -4999,7 +4988,18 @@
     "https://www.hankyung.com/article/2026121902597",
     "https://www.hankyung.com/article/202612188211i",
     "https://www.mk.co.kr/news/business/12237654",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Bc1gyQ1VrdHo2ZUNUY2NjTkpucGloWFZ5QkZBZlJib1otbGp2YTRrR1l2RVV6MmxzME1iako3T2U2dDRCRkF1aWotTXlLSzlCTnI2Q1ppR0dFTWhYZThvXzRqZUtSN1lWN1RRanc4cw?oc=5"
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Bc1gyQ1VrdHo2ZUNUY2NjTkpucGloWFZ5QkZBZlJib1otbGp2YTRrR1l2RVV6MmxzME1iako3T2U2dDRCRkF1aWotTXlLSzlCTnI2Q1ppR0dFTWhYZThvXzRqZUtSN1lWN1RRanc4cw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5JalpOVUlqZ2tPZU9YZVN1VlBmUU1iMEtrOHNOOUtyUWd5blpxb1NKbGxzblJlc3pBdW5WTnNHSnd6bHFLcW5WbHJfYjlvUTNLNmstNXpWWGhpNGhTWGdrb185Q3hqUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLaE1OWnVyd1N6ZkpPNTFlWFVNYnVseHdRV05KMUttY0U5U2tWdFBEaUd3d2N1azJTMWFFYTNGTklxZlQ3X1gxWEtTYk1xTF9FR2xuUWJGNm54VUZRV1J3UDJWNVhJcm0zUHVr?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/19/MNTDEZTFMUYDEZTBGE2TOYZVGM/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/19/G4YGCMRZGFTDEYJXME2TGMBSGA/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/19/P3HBDX2T5VFJBEEITM7R3BFCCM/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XNHU3Vl9xQkZqWHNteVAtWjB3SGNXWVBVUzAtSWdMTExPM2ZZMVlDd2QxWUtFRjItSHVIYVQyb3J5ZndpQ3pyRUZsU205MUlfaGczdzRR?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900780&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.hankyung.com/article/2026121902777",
+    "https://www.hankyung.com/article/202612190258i",
+    "https://www.hankyung.com/article/2026121902487",
+    "https://www.hankyung.com/article/202612190252i"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "여야2027년도예산안합의국채발행줄이고지방지원확대kbs뉴스",
     "코스피美기술주훈풍에2대상승외국인5일째사자",
     "이형일경제부총리올해연간수출11兆달러첫돌파전망",
     "미국국채금리일제히상승10년물5다시돌파",
@@ -9031,7 +9030,8 @@
     "오늘한미정상회담안보경제현안논의mbc뉴스",
     "이대통령한미정상회담뒤핵잠연료농축재처리진전당부",
     "李대통령트럼프에황금빛드라이버등국산골프용품선물",
-    "오늘한미정상회담핵잠원자력안보협력등논의ytn"
+    "오늘한미정상회담핵잠원자력안보협력등논의ytn",
+    "李대통령마러라고서트럼프와4번째정상회담"
   ],
   "opinion_date": "2026-12-18",
   "seen_opinion_links": [
