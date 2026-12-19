@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261218107100003",
-    "https://www.yna.co.kr/view/AKR20261218100100030",
-    "https://www.chosun.com/national/transport-environment/2026/12/18/4VU7Y5FPUZGFHGTQ4CFHK33ZOM/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/18/GBSWCOJUMZRTOMJYMMYGMNBTGA/",
-    "https://www.chosun.com/economy/science/2026/12/18/MIZTAZLEGEZTKOBTGI2WMZJUME/",
-    "https://www.chosun.com/national/national_general/2026/12/18/FQGHJP3WV5HTZNJWYZXUBSBNXI/",
-    "https://www.chosun.com/economy/science/2026/12/18/MNRDANDBGI3DQYRSGY2DGYRUGQ/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/18/GEZDOYJSMM3DKMTGHA3GKN3FGA/",
-    "https://www.chosun.com/economy/stock-finance/2026/12/18/MI4DQOBUMIZDKZDBGBRWCY3EMM/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/18/BLRC2QLETFDOLM5Z5Z2IEI47ZQ/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/18/J7D4A3BBEND5LLLDPLV24DXFNM/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/18/7J24Q7ZSSBBNPEBZ3RPI5O3OGM/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWTDl2NWNVMldMYnRzT1R1VFlTdUE0NzFPSlkyRkxVMDRVemZOU3lQSEpxMkdVV1BEQ3hndFVSSExnclplMDd3VHRqY3g3d1ZoSFlyWFJn?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45akdjdzdxMEZtT1lvME5yQlZXbkY2dlJZVk9sOFoyaDNsRWI5SEJ6V2JFRl9KeU5jUjRwc0FWY1RaYVpvNmpYU2wtYkN2d1dCOGlOY1lB?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261218/135225480/1",
@@ -4999,7 +4987,19 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90THk5M2hUZ2tvVURyeHFvTFJFSnk5WS0wbVctcUo2M2NHU1k2TGlZek9INHF1cUFWaGpYdkdmeWtHVGdfXzZfSExtUkM5V3RPLTZqTU53?oc=5",
     "https://www.donga.com/news/Society/article/all/20261219/135230376/2",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900902&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900964&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900964&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tV3dRVV95TFpxMzZ1ck40TjRvTHY3bmp1Rjdma0FrN2lPQi0xTkJJN29MWnBkd0FfNGQwTkhZaGRXVm93anNteEpaYXBZNWVXd0pUUlczUUJBRXM?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9VbEhYOUpCZldqSW05b25tTkF2a2VTLTEwUzlOcm54cnpWdUhjdk5jTmpkS3hDWDlfamV1T05MQVV0bGJrUHdJZnVQb1E0ajhRUC03cUZWa1NjcFFLZXpfd3NpZ283QQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261219049551007",
+    "https://www.chosun.com/entertainments/movie/2026/12/19/GIZDGZRXHE2TONDGGQYTQNJUGM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/LIWJNDG4WBASDJYOGJCCXVQXAQ/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900906&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900905&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900904&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900903&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.hankyung.com/article/202612189040i",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXTm5aRHdYa19NZU1OS2psRTY0cHY4NUFwaUxsbVZ1c3BiLU9CWFFNdlFXT01QSVFfb1BCcE9HRTRWd29TdHNscjdSN2dXeDU2ZUd6aGNiR200ajNMOVdGSS1kY3RHZw?oc=5",
+    "https://www.newsis.com/view/NISX20261219_0003916075"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "靑북중정상회담한반도평화안정에기여하는방향으로이뤄지길",
-    "시각장애인연주단한빛예술단장애인인식개선콘테스트대상으로고용노동부장관상",
     "李대통령집값띄우기허위거래제재대폭강화해야",
     "이대통령집값띄우기과태료3천만원너무약해제재강화어떨까",
     "국힘예산합의했지만미래기금비판대통령한사람이100조털어먹어",
@@ -9031,7 +9029,9 @@
     "한미정상회담불참미국방보수행사가서성경다산전도",
     "무분별한탄핵방지제도질문에헌재소장답변할수없는상황",
     "국방장관빠진한미회담안보보다통상중국앞세웠다ytn",
-    "외신북미회담준비불분명김정은응할유인줄어종합"
+    "외신북미회담준비불분명김정은응할유인줄어종합",
+    "조희대측탄핵자체문제정면돌파국회소추단은대리인단안갯속kbs뉴스",
+    "트럼프주한미군철수위협은무역적자줄이기위한협상카드활용의도ap"
   ],
   "opinion_date": "2026-12-19",
   "seen_opinion_links": [
