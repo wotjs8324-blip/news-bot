@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261218_0003914238",
-    "https://www.newsis.com/view/NISX20261218_0003915207",
-    "https://www.newsis.com/view/NISX20261218_0003915121",
-    "https://www.newsis.com/view/NISX20261218_0003915211",
-    "https://www.newsis.com/view/NISX20261218_0003915163",
-    "https://www.newsis.com/view/NISX20261218_0003915158",
-    "https://www.newsis.com/view/NISX20261218_0003915197",
-    "https://www.newsis.com/view/NISX20261218_0003915205",
-    "https://www.newsis.com/view/NISX20261218_0003915192",
-    "https://www.newsis.com/view/NISX20261218_0003915190",
-    "https://www.newsis.com/view/NISX20261218_0003915175",
     "https://www.newsis.com/view/NISX20261218_0003914614",
     "https://www.newsis.com/view/NISX20261218_0003915174",
     "https://www.newsis.com/view/NISX20261218_0003915177",
@@ -4999,7 +4988,18 @@
     "https://www.mk.co.kr/news/society/12238459",
     "https://www.newsis.com/view/NISX20261215_0003908898",
     "https://www.yna.co.kr/view/AKR20261219061400001",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRFdNX05EaS1OZG9YT1hxVll4cEl5WUNyaWdOWERkVmZkZlAwMDJDTzhhVGJVb1F6ajduWU1Ec0VDak9JWVRiNXJlV0RRZDh0VnRHaTlKRk01dTdiV1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjRFdNX05EaS1OZG9YT1hxVll4cEl5WUNyaWdOWERkVmZkZlAwMDJDTzhhVGJVb1F6ajduWU1Ec0VDak9JWVRiNXJlV0RRZDh0VnRHaTlKRk01dTdiV1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5NTkFKUkpmcmM2eFhIRjFIZWgyOVpLSU5vSnlDM2I2bWJaZWYzRFNXV3o3X3hsbzlzeWoyV2RUWThudTJzZkcyamZoOFBXQlFpbFQyZVN5c3h2QW00WUEyVk5CZC1wdw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA0RXh0al85Y0RaX254bzRNdHU4MGt6Tl9vQjVvZzJwVGJCenkwTGdZNFNNX3BOdTRIb3cySEZRSmFOWFhCSE1KOXFOM0tkeVJEYlRCNTZmckI3VGxYS0t5ekFhM25Zdw?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/19/GAZWMMJWMJQTCMRUGEZTEMJXG4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/MQRWVGAHXNEXDJ7H22FXNHY4FE/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/19/UHUIQEQ6RRGIRC7UBX65IEJZUQ/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/3DXO3TA3PJFPDIOBC7H3WGLOLA/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/XQO33TQBT5AALGXDGHIHLA37CM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/19/5MRR4NCTGVGFJGSEACCGLQT22A/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/2EBIETKGNFEMNF5GZBMMY2SFTE/",
+    "https://www.mk.co.kr/news/economy/12237761",
+    "https://www.newsis.com/view/NISX20261219_0003916099"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "현직검사국회상대권한쟁의개정형소법헌법상영장신청권침해",
     "올해증시방어구원투수는기타법인역대최대80조원순매수",
     "공공이기존주택사들여공공임대전월세공급",
     "李대통령여야예산안합의에훈훈한모습잘집행하겠다",
@@ -9031,7 +9030,8 @@
     "민주한미정상회담의미있어진보당전작권환수빈손종합",
     "외신트럼프주한미군철수로무역압박북미정상회담엔北응할지의문",
     "국힘사법독립수호시민문화제개최조희대위헌탄핵기각하라",
-    "李대통령한반도평화위한피스메이커역할뒷받침"
+    "李대통령한반도평화위한피스메이커역할뒷받침",
+    "외신트럼프주한미군철수위협노골적북미회담北동의징후없어종합"
   ],
   "opinion_date": "2026-12-19",
   "seen_opinion_links": [
