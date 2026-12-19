@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/economy/12237004",
-    "https://www.mk.co.kr/news/economy/12236993",
-    "https://www.mk.co.kr/news/economy/12236978",
-    "https://www.mk.co.kr/news/economy/12236979",
-    "https://www.mk.co.kr/news/economy/12236976",
-    "https://www.mk.co.kr/news/economy/12236975",
-    "https://www.mk.co.kr/news/economy/12236968",
-    "https://www.mk.co.kr/news/economy/12236967",
-    "https://www.mk.co.kr/news/economy/12236953",
     "https://www.mk.co.kr/news/economy/12236945",
     "https://www.mk.co.kr/news/economy/12236924",
     "https://www.newsis.com/view/NISX20261218_0003915162",
@@ -4999,7 +4990,16 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901022&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261218_0003915411",
     "https://www.newsis.com/view/NISX20261220_0003916120",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95a3lQTzlCYzUxa1JaOHRSLUFRdHZHX19LWTQ0QXdDd3BVSy1xYXE3d1F5d0RjaWloUzdOVUJxWmJOV2FqOWRfeDRMdDg4T2R6WlYyWVQ3VlUwS0J3WEk5RUNhZm0yUQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95a3lQTzlCYzUxa1JaOHRSLUFRdHZHX19LWTQ0QXdDd3BVSy1xYXE3d1F5d0RjaWloUzdOVUJxWmJOV2FqOWRfeDRMdDg4T2R6WlYyWVQ3VlUwS0J3WEk5RUNhZm0yUQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261220000300054",
+    "https://www.chosun.com/sports/world-football/2026/12/20/GFQTAOJWHFRGKZJXG5RDQMDBMY/",
+    "https://www.chosun.com/entertainments/2026/12/20/A6GMHLDFANBUTFRZLWBZ7DOCJ4/",
+    "https://www.chosun.com/sports/basketball/2026/12/20/GYZGKMJVHBRDGNJRMFRDQYRRMQ/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/5MRK4JLVX5B4RNCKXKGT3T2S4Q/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/HMFXSLKXKFHABL4CJ4ZAAOW47A/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/TWCK3OOQPRHP7KBRB6PVK7H55Y/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/XMHVNLQXSNAAROVVMDTR57DGKM/",
+    "https://www.chosun.com/international/us/2026/12/20/7JN6YYCORVA4BMWELZ35B4QUTA/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "올해증시방어구원투수는기타법인역대최대80조원순매수",
     "공공이기존주택사들여공공임대전월세공급",
     "李대통령여야예산안합의에훈훈한모습잘집행하겠다",
     "이임성조작기소특검조은석내란특검예방사무실논의",
@@ -9031,7 +9030,8 @@
     "외신트럼프주한미군철수로무역압박북미정상회담엔北응할지의문",
     "국힘사법독립수호시민문화제개최조희대위헌탄핵기각하라",
     "李대통령한반도평화위한피스메이커역할뒷받침",
-    "외신트럼프주한미군철수위협노골적북미회담北동의징후없어종합"
+    "외신트럼프주한미군철수위협노골적북미회담北동의징후없어종합",
+    "골프회동에잘모르겠다던트럼프정상회담다음날골프장으로"
   ],
   "opinion_date": "2026-12-19",
   "seen_opinion_links": [
@@ -9118,6 +9118,24 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-19T15:15+00:00"
+    },
+    "KBS": {
+      "failing_since": "2026-12-19T15:30+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-19T15:30+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-19T15:30+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-19T15:30+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-19T15:30+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-19T15:30+00:00"
     }
   }
 }
