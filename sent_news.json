@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
-    "https://www.donga.com/news/Inter/article/all/20261218/135226137/1",
-    "https://www.donga.com/news/It/article/all/20261218/135225840/1",
-    "https://www.donga.com/news/Economy/article/all/20261218/135226083/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899756&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899797&plink=RSSLINK&cooper=RSSREADER",
     "https://www.mk.co.kr/news/society/12237787",
     "https://www.mk.co.kr/news/society/12237786",
     "https://www.newsis.com/view/NISX20261218_0003915306",
@@ -4999,7 +4993,13 @@
     "https://www.chosun.com/jp/sports-jp/2026/12/20/YBX5IFRQ6FDLBO7VTVXTB6BPYU/",
     "https://www.newsis.com/view/NISX20261220_0003916127",
     "https://www.yonhapnewstv.co.kr/news/AKR20261220033721RDz",
-    "https://www.yna.co.kr/view/AKR20261220002000091"
+    "https://www.yna.co.kr/view/AKR20261220002000091",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Sa2dIR1g5VWZGY3FUcDk5dnVQVWQ2MjdnNURuQW45dHc4VWhNd3pVRlNFZmxjTHpMbW9YX19KZWZicEVTRFlIWEtpejBGV3JiRFIxVldlM0xwWWZIaFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QS1lwQ01CNExzUEcwbkZ5bnFYLWxjRExOWmZBekZDQnNZWng1Nk5DdzVHdThsUEVteEM3dDBkUmlqY01NM2c1WVdUUlJWbjVCZWZxNnZQY25QZy1xaFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZUxyQWMtRjg4eU5YeFpYMUVENFNyM1hLbTd3NkpVS3UtUWk5UnF1Rmlyank0X2Rla2tEaDVwVzFFcDRreHRHQTJ2Y0pfcVBxODNmb1BB?oc=5",
+    "https://www.newsis.com/view/NISX20261218_0003915218",
+    "https://www.newsis.com/view/NISX20261220_0003916128",
+    "https://www.newsis.com/view/NISX20261216_0003912070"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "中cctv김정은시진핑정상회담개최채널a",
     "100조α시장안정프로그램내년에도유지금리상승대비",
     "中企소상공인5만2000곳에64조원대출연계정책민간금융협력강화",
     "이대통령여야예산안합의에감사투명하고합리적으로잘집행할것",
@@ -9031,7 +9030,8 @@
     "골프회동에잘모르겠다던트럼프정상회담다음날골프장으로",
     "한미정상회담종료이번정상회담한미동맹당면과제점검의미ytn",
     "젤렌스키정적잘루즈니대선준비하나주영대사사임종합",
-    "금리상승주식위협못해역사데이터는주식우위"
+    "금리상승주식위협못해역사데이터는주식우위",
+    "32억찍었던올파포23억대급매서울집값하락확산"
   ],
   "opinion_date": "2026-12-19",
   "seen_opinion_links": [
