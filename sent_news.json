@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBCVmllQzRRWEYwRHdNeVhQWGUzUm9oOFNIZE8wVnd3ZjhKSDlBcmpScTEtWGlIYThpTlBrbnVWN05VbWFweU9BckhXcWlOOFNPNHdKRk5R?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TZUxyQWMtRjg4eU5YeFpYMUVENFNyM1hLbTd3NkpVS3UtUWk5UnF1Rmlyank0X2Rla2tEaDVwVzFFcDRreHRHQTJ2Y0pfcVBxODNmb1BB?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261218/135226161/1",
     "https://www.donga.com/news/Inter/article/all/20261218/135226137/1",
     "https://www.donga.com/news/It/article/all/20261218/135225840/1",
@@ -4999,7 +4997,9 @@
     "https://www.yonhapnewstv.co.kr/news/AKR202612200319509gU",
     "https://www.yna.co.kr/view/AKR20261220001900009",
     "https://www.chosun.com/jp/sports-jp/2026/12/20/YBX5IFRQ6FDLBO7VTVXTB6BPYU/",
-    "https://www.newsis.com/view/NISX20261220_0003916127"
+    "https://www.newsis.com/view/NISX20261220_0003916127",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261220033721RDz",
+    "https://www.yna.co.kr/view/AKR20261220002000091"
   ],
   "initialized_feeds": [
     "조선일보",
