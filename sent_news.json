@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261218097000017",
-    "https://www.yna.co.kr/view/AKR20261218107200054",
-    "https://www.yna.co.kr/view/AKR20261218108400007",
-    "https://www.yna.co.kr/view/AKR20261218105100017",
-    "https://www.yna.co.kr/view/AKR20261218107400062",
-    "https://www.yna.co.kr/view/AKR20261218106100063",
-    "https://www.yna.co.kr/view/AKR20261218104600011",
-    "https://www.yna.co.kr/view/AKR20261218104400057",
-    "https://www.yna.co.kr/view/AKR20261218102100001",
-    "https://www.yna.co.kr/view/AKR20261218093300017",
     "https://www.yna.co.kr/view/AKR20261218107100003",
     "https://www.yna.co.kr/view/AKR20261218100100030",
     "https://www.chosun.com/national/transport-environment/2026/12/18/4VU7Y5FPUZGFHGTQ4CFHK33ZOM/",
@@ -4999,7 +4989,17 @@
     "https://www.mk.co.kr/news/stock/12237715",
     "https://www.mk.co.kr/news/realestate/12238430",
     "https://www.mk.co.kr/news/business/12237722",
-    "https://www.mk.co.kr/news/business/12237719"
+    "https://www.mk.co.kr/news/business/12237719",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82aUpwRWF3VEFMT0xhbTNEbWlUUXMzbkhRNXMwTHFwdHpBT1dtLU5wWm9ub3Q0T3lvT2t4VG41T2pIUmppWG1kMlFadWJ0N0s4M09qRXdXbkx4RWs?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GZnM0ZlJoNFpWNFNMMGdZUkktX1JLSkRLMzNZT3BvNExWTExweVRUdTJYUW4zTFBZZHloQUdVYnFZNG9la3JMSnl3VVJDVkR2bzVCTXRzNnY3RXhsVklzbW1MTkJrUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBlbFJhT1YzR3hmOGtDWlRlZE5nUU1rYmptNEpodDFfeXg5RndTYkowSjE5bFRqRTFhdFZNRkdBQTJsdmh5NExGV1hYUll0OU80Q1lISTR3SXVoRzh1R2FrLXlBdnVhMExEOUU2cTNBNA?oc=5",
+    "https://www.yna.co.kr/view/AKR20261219059300004",
+    "https://www.yna.co.kr/view/AKR20261219056700004",
+    "https://www.yna.co.kr/view/AKR20261219059200082",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE90THk5M2hUZ2tvVURyeHFvTFJFSnk5WS0wbVctcUo2M2NHU1k2TGlZek9INHF1cUFWaGpYdkdmeWtHVGdfXzZfSExtUkM5V3RPLTZqTU53?oc=5",
+    "https://www.donga.com/news/Society/article/all/20261219/135230376/2",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900902&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900964&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9103,27 +9103,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95cTBYX0Q2MktBd3dLYjA4YUVfSHdLZkxPbUxfcmtkZU54R2xKRzBpX19wY1g3MUNOZURqX2N5Rk5FdnBuajgyYmF1SXB6TEEzbGsyaUE5Yw?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUjVLcEIyX2t1YXVYQzdoMk1rMGJiN1Y2M1dXZF8tOGQ0aEFjcmVrcGtHTlZPNjRPcG43UlgtSG52bEJySEQxTUNMUzM5V3pTaElfWEl3?oc=5"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-19T10:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-19T10:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-19T10:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-19T10:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-19T10:45+00:00"
-    },
-    "MBC": {
-      "failing_since": "2026-12-19T11:01+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-19T11:01+00:00"
-    }
-  }
+  "feed_health": {}
 }
