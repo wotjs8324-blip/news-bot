@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261218122700055",
-    "https://www.yna.co.kr/view/AKR20261218117700001",
-    "https://www.yna.co.kr/view/AKR20261218120200057",
-    "https://www.yna.co.kr/view/AKR20261218122600007",
-    "https://www.yna.co.kr/view/AKR20261218061051004",
-    "https://www.yna.co.kr/view/AKR20261218120600009",
-    "https://www.yna.co.kr/view/AKR20261218122100062",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/18/MJRTCZJTGRQTOMLDMFSDQZDFMI/",
     "https://www.chosun.com/economy/industry-company/2026/12/18/GM4DGYZUG5SWMZTEGAZGEZDEMI/",
     "https://www.chosun.com/entertainments/2026/12/18/ZYLJYYYNZBDPFJVMJK5ZHB7GJY/",
     "https://www.chosun.com/economy/economy_general/2026/12/18/XDCAX5PORRAZ5OFVUODIYOLAUU/",
@@ -4999,7 +4991,15 @@
     "https://www.yna.co.kr/view/AKR20261220001700081",
     "https://www.chosun.com/sports/world-baseball/2026/12/20/MI4DCOJWMNTGKYJVMU2TQOLBMU/",
     "https://www.newsis.com/view/NISX20261218_0003914767",
-    "https://www.yna.co.kr/view/AKR20261219056351082"
+    "https://www.yna.co.kr/view/AKR20261219056351082",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObVI5bmRyOVBvM2dUU2VFLXIwOHJ4NVUyTDl5M1gydTZxU25sOFl2SzJjUDliQU1OLUNIbDUydWNia1VXSnZGOTNZSzdTUklOQTVGclpnYWxjdnFGOEE0R1Vwd3lHU1FxNU5zcWhFN0s3SV9KblRvWlBn0gF6QVVfeXFMTWxYLVp3N2c1SkdDcEZIa20zaVlHZmxrVFJvQ0pnX1RyQ2pvRFZPTC10NjNzQ0FIZTZiV2l3cFE1RXl4MmJ5NG4wYXFBa0Vxd052X052VTZKZ3BWMUsza2ZQZ2RTLUw2R0N6SzZob1RDN0NGekFGZGdUakE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvbG9OQU1LVjRlTlVjRFFMNkFNOVdfN3FmbHpRUFllbTVBQ0pWOVpaMi1LRW9TdzdYNHllOGJKUVhCaWZXUTVPRkFLSFlCSF9fYnIxMHdRNWFQRzAzeEE?oc=5",
+    "https://www.chosun.com/national/court_law/2026/12/20/EZ72DSPJPBGE5O5LD6SAL6TIVM/",
+    "https://www.chosun.com/national/national_general/2026/12/20/XW5TJJJA2JHSHDIE6NYL3SXAGM/",
+    "https://www.chosun.com/culture-life/book/2026/12/20/GM5IJFFBSVBQ3ETSNEDP3ZDHZA/",
+    "https://www.chosun.com/politics/politics_general/2026/12/20/AQ4IHEQNNNCN7GGSCHTDMJIXKY/",
+    "https://www.chosun.com/sports/world-football/2026/12/20/MFSTCZBWGQZTKNBSHAZWKZRQHA/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/20/QPKFMYKJ5RDDFD34E6IVM5U2IE/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "이임성조작기소특검조은석내란특검예방사무실논의",
     "中cctv김정은시진핑정상회담개최채널a",
     "100조α시장안정프로그램내년에도유지금리상승대비",
     "中企소상공인5만2000곳에64조원대출연계정책민간금융협력강화",
@@ -9031,7 +9030,8 @@
     "외신트럼프주한미군철수위협노골적북미회담北동의징후없어종합",
     "골프회동에잘모르겠다던트럼프정상회담다음날골프장으로",
     "한미정상회담종료이번정상회담한미동맹당면과제점검의미ytn",
-    "젤렌스키정적잘루즈니대선준비하나주영대사사임종합"
+    "젤렌스키정적잘루즈니대선준비하나주영대사사임종합",
+    "금리상승주식위협못해역사데이터는주식우위"
   ],
   "opinion_date": "2026-12-19",
   "seen_opinion_links": [
@@ -9103,5 +9103,18 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE95cTBYX0Q2MktBd3dLYjA4YUVfSHdLZkxPbUxfcmtkZU54R2xKRzBpX19wY1g3MUNOZURqX2N5Rk5FdnBuajgyYmF1SXB6TEEzbGsyaUE5Yw?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUjVLcEIyX2t1YXVYQzdoMk1rMGJiN1Y2M1dXZF8tOGQ0aEFjcmVrcGtHTlZPNjRPcG43UlgtSG52bEJySEQxTUNMUzM5V3pTaElfWEl3?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-19T18:15+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-19T18:15+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-19T18:15+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-19T18:15+00:00"
+    }
+  }
 }
