@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/AKR20261219122628Bf7",
-    "https://www.yna.co.kr/view/AKR20261219038000005",
-    "https://www.yna.co.kr/view/AKR20261219034600017",
-    "https://www.yna.co.kr/view/AKR20261219037900001",
-    "https://www.yna.co.kr/view/AKR20261219037700001",
-    "https://www.yna.co.kr/view/AKR20261219027752063",
-    "https://www.yna.co.kr/view/AKR20261219037500001",
-    "https://www.yna.co.kr/view/AKR20261219037300001",
     "https://www.yna.co.kr/view/AKR20261219037100001",
     "https://www.chosun.com/sports/sports_general/2026/12/19/MVTDSZBSGI3DOOJZGM2DANJVGQ/",
     "https://www.chosun.com/entertainments/enter_general/2026/12/19/GMZWKOBYHBRTAZJWGVSGEZRVMU/",
@@ -4999,7 +4991,15 @@
     "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3N1JqRjhRZ25BbDh3aktaV0JwNzVQVE1FVXl4ZDllSlBtT0hWeU41ZFktdWtBeWRzX0lvWV8xQ1NhYUl1aC1GVXQ1S3VuYkxvb0trX09NbTl3QTFzSlBRWm5DWGo?oc=5",
     "https://www.newsis.com/view/NISX20261221_0003916642",
     "https://www.newsis.com/view/NISX20261217_0003913207",
-    "https://www.newsis.com/view/NISX20261221_0003916651"
+    "https://www.newsis.com/view/NISX20261221_0003916651",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1nTG5HUC02Q19xclF0bm42MVpydm83WmN0YWRMeUM4TG91clNPT3dIRC1HZGt4OTY2UVk3UWpVM3FBXzktRko4cWg3RUtMUXNfX3FnRTU5bG1KV1otN283RzlvbVJ1UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1VTzd0cHh0eUhGVXJjaEU4b0Y5ekp2VGdDbTRaWDVwOHE4WFpEbWdxTEpWXy1ObElnaVUzWkwzc0tHRHd6WjRkaEwtVWwtc0dBZzdCeWR5RF9aU1FGYlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WUkZYNF9rLUFCNGFkdzJ3dDZydmVvUlFpOElweUlKeUM3NGJoT1pGakpMVjJ0RldjVHhQcmFnYW0wRXdSQWV6UkpKSjllVUYwTkxpOVR0WTNjQVFsX1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQTlNtbWtzZ2JNWWJ3aTJFRFoxOHJNQ2JFUG95R1NXLWNVRlZhenBKRkNWenRQMTVOQnJERmpIdUxuZWkxaTAzTkg4enZucG9yTGozbXZnaG9qSkxmbmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBxWHd6MVFUZDJEY2Vab0c4Z0tfZThFQm82cjd2Q09XVDVKMXM1STJKMk1LSjF0SndJemZzYzFwLVhOOXV1QXpqUk5mOVZVTjRoeHIxbUlYWDBBSW9hOUE?oc=5",
+    "https://www.newsis.com/view/NISX20261221_0003916652",
+    "https://www.newsis.com/view/NISX20261220_0003916580",
+    "https://www.yna.co.kr/view/AKR20261221001900071"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "이임성조작기소특검내란특검예방특검사무실등논의",
     "주요대기업장애인고용2년연속늘었지만증가율은3117둔화",
     "해외와지역기업잇는다산업부5극3특기술경쟁력강화",
     "신촌재개발임대지우고분양늘린다서울시규제완화에152가구35가구",
@@ -9031,7 +9030,8 @@
     "曺탄핵심판사건헌재오늘집중논의전국법관회의도열려",
     "위헌논란에파견검사한명도못받고조작기소특검일단출발",
     "전국대학총학생회모레대법원장탄핵규탄총궐기국회로행진kbs뉴스",
-    "조작기소특검오늘현판식열고공식출범ytn"
+    "조작기소특검오늘현판식열고공식출범ytn",
+    "美상원서中첨단ai칩접근저지위한수출통제강화법통과"
   ],
   "opinion_date": "2026-12-20",
   "seen_opinion_links": [
@@ -9104,15 +9104,5 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUjVLcEIyX2t1YXVYQzdoMk1rMGJiN1Y2M1dXZF8tOGQ0aEFjcmVrcGtHTlZPNjRPcG43UlgtSG52bEJySEQxTUNMUzM5V3pTaElfWEl3?oc=5",
     "https://www.hankyung.com/article/2026122012141"
   ],
-  "feed_health": {
-    "채널A": {
-      "failing_since": "2026-12-20T19:00+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-20T19:00+00:00"
-    },
-    "중앙일보 경제": {
-      "failing_since": "2026-12-20T19:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
