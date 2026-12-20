@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Culture/article/all/20261219/135229725/1",
-    "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900495&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899264&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900538&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12229882",
-    "https://www.newsis.com/view/NISX20261219_0003915851",
-    "https://www.newsis.com/view/NISX20261218_0003914626",
-    "https://www.newsis.com/view/NISX20261218_0003915574",
-    "https://www.newsis.com/view/NISX20261218_0003914983",
     "https://www.newsis.com/view/NISX20261218_0003915397",
     "https://www.newsis.com/view/NISX20261218_0003914604",
     "https://www.newsis.com/view/NISX20261218_0003915424",
@@ -4999,7 +4989,17 @@
     "https://www.hankyung.com/article/202612177237H",
     "https://www.hankyung.com/article/202612190003i",
     "https://www.newsis.com/view/NISX20261220_0003916596",
-    "https://www.donga.com/news/Society/article/all/20261220/135232582/1"
+    "https://www.donga.com/news/Society/article/all/20261220/135232582/1",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFAwc3lyVk9GZmU3Q1pGb3AxTkhSdWVLOE1qY0ptcUw3NnBhSU52LV90TVpTQlluUWYyRXJjci1MS0NUWUFLRktGWlp2VkFlRDROYl9STFNHOHpYVjI5aHFTX2VLUnZLSE9WS1p1dXBYX25oZXdwbHhEVUFn0gF6QVVfeXFMTWVfanV0SmFzSnl3NlhpUDI4TDBlV1kxU1lOVXFmYkFBbkk4cWo2a1dpRTF5VTVneEpFSkY1TUlVdWNpYmJYUFdQSmE3djFnOGtzWlVqZVlFbEx3TW43NjFRX2oyT1JCc19nR1N0dGE1MmVnY0RtSkJoWnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tamxwbjd6aVgxOTVXTWdtOFN2ZklLYkVmemd1MmFjM1VQMlpWZzR5OGtlZ3lfc2FNdzI3V1F2UEwtN0tkNENMNmtTTzdQN1k1VnpnTENUS3gzVVFGU1B0dm50cHVvYWdVc3l1UlFzamJQVlVmU2wxX1VB0gF6QVVfeXFMT2Ffc0xKbkZkdC1sME90cjUtQjI3dlFCSEE2UWQ5MTNrSGk3bkRzc1hTNzRFNFZtSE1lbnpsOE1EdWRvVHdtR0UyaGVSenNrUGJfQUVGaVFKUThCYnQ4Tl9ZNUV3ZnM1QXc2S1RrSzBjVXREbEdzdGF1eVE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261220054400098",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/20/7IQOBUYMDBH6FOPE6THB6FFE2U/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/20/Q2YMHIES7JEETHP4WNBDSMOAWQ/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9uSDFvd3MzdHBZd1hWMHJDQ2xWbmVhLUFuRVVlS3ZoTzlDaGNBUE81T0tLZWdRYnJEOTVLTko5cG5XaUVPLW8tWTkyZXowMGI3Yi1nNnJ3?oc=5",
+    "https://www.mk.co.kr/news/society/12238830",
+    "https://www.newsis.com/view/NISX20261216_0003910672",
+    "https://www.newsis.com/view/NISX20261220_0003916594",
+    "https://www.newsis.com/view/NISX20261220_0003916582"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9104,5 +9104,27 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUjVLcEIyX2t1YXVYQzdoMk1rMGJiN1Y2M1dXZF8tOGQ0aEFjcmVrcGtHTlZPNjRPcG43UlgtSG52bEJySEQxTUNMUzM5V3pTaElfWEl3?oc=5",
     "https://www.hankyung.com/article/2026122012141"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "YTN": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-20T12:01+00:00"
+    }
+  }
 }
