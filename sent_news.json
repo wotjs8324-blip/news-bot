@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/sports/baseball/2026/12/19/GY4WCMTGGEYTEY3BG4YTGYLDGA/",
-    "https://www.chosun.com/sports/baseball/2026/12/19/GYZDCYZUMFSTQMJYGA3TKZLBMU/",
     "https://www.chosun.com/national/weekend/2026/12/19/ZIYXKXULMNFPXOB3WR7IIGZX4Q/",
     "https://www.chosun.com/national/national_general/2026/12/19/YHNNDGSSTNFTNHBWPTWOXCK5NA/",
     "https://www.chosun.com/jp/international-jp/2026/12/19/PWWAYXELINFSDFNIMBE4ZOYVRI/",
@@ -4999,7 +4997,9 @@
     "https://www.chosun.com/sports/world-football/2026/12/21/GRTDGMBRMMZDSNBUGA2TAOJTGM/",
     "https://www.mk.co.kr/news/realestate/12237619",
     "https://www.mk.co.kr/news/realestate/12237617",
-    "https://www.mk.co.kr/news/realestate/12237614"
+    "https://www.mk.co.kr/news/realestate/12237614",
+    "https://www.yonhapnewstv.co.kr/news/AKR202612210236356A9",
+    "https://www.chosun.com/sports/world-football/2026/12/21/MUZGKN3GGVSDIYZWGQ3TKNRSGU/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9106,18 +9106,6 @@
   ],
   "feed_health": {
     "동아일보": {
-      "failing_since": "2026-12-20T17:30+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-20T17:30+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-20T17:30+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-20T17:30+00:00"
-    },
-    "한국경제 정치": {
       "failing_since": "2026-12-20T17:30+00:00"
     }
   }
