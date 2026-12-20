@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/19/C6YGE4ULUJA4LATLSPAZHJQ33U/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/XIM3ABNITRG2TH6RKYOLPRCPBY/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/19/LHJ3ZEPIEBG3DBDIJM5LI6VKGI/",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900698&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12238338",
-    "https://www.newsis.com/view/NISX20261219_0003915926",
-    "https://www.newsis.com/view/NISX20261219_0003915924",
-    "https://www.newsis.com/view/NISX20261219_0003915925",
-    "https://www.newsis.com/view/NISX20261219_0003915916",
-    "https://www.newsis.com/view/NISX20261219_0003915895",
-    "https://www.newsis.com/view/NISX20261218_0003915213",
-    "https://www.newsis.com/view/NISX20261219_0003915928",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IbXl0c21sZXNRT19UeWlOUG0xZ2N6Z1E1d1l0amJGSThjRjdua2Q1RFo0WkNHajA1NDhZMFNpeFo2QVVGb1FEUUU5T0VnMlcwNlllcFBPY1AyMl9YNV93OFFYQmdQUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vMld2YTlNSlZZa1NHUFdNajR2dUx5WGdzdTY1Y3E0MVJRTnVUY20wejJRMHJ6REVJa0EtcHJDaWRaRVZGaG9ibXQ0dC1ISDZYSFgxZ1A0cHFMN0lzR0E?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYUTA4aWJONmhIT0NNa1NKdURWbnBmLXVVUTByTGFPQXk0QWdudTRySnBFdmZVdXozcUxndkNRLXB0YUJmX2pLT3BlZE1hLWZ4NEdPTWRTWF9OSm9ZTHc?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9tbUN1c0EtdHMxaUpRYlFEZ0VkdzMzQTloQlBteGJ4VzdIZWNkOU5nT0hjQmZjU0tSRWozLTNKdTlUdHNtYVdLN05JSnZIR1pNSHdEb3VfLUVTczNSdUE?oc=5",
@@ -4999,7 +4986,20 @@
     "https://www.chosun.com/sports/world-football/2026/12/21/MUZGKN3GGVSDIYZWGQ3TKNRSGU/",
     "https://www.newsis.com/view/NISX20261221_0003916650",
     "https://www.chosun.com/jp/sports-jp/2026/12/21/VZLYX6TCUVFTNL5H2BSBCV2UGM/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJMFNnZDkwSWRGUnBtWGFVYlA2TlJvNjQzT3FmamppT0JYWTRvakN5RVhsT3lpVFZKWmNUZm1BaTlDV3hVYVROSVFVLVNIVkp5WXo0VHBB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJMFNnZDkwSWRGUnBtWGFVYlA2TlJvNjQzT3FmamppT0JYWTRvakN5RVhsT3lpVFZKWmNUZm1BaTlDV3hVYVROSVFVLVNIVkp5WXo0VHBB?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvNWF6YkRLVi1FYzJxWWhaM0J1T0IzcEJESU9lbENyN2hPOGt4bk9TV0pPVG5JcW5Lc3d2Q21SZVEtRUhhVGJtMG93RUZzVWpEZ25IMWVIRExQSms?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TY3FqSlA5aGlUR0hkVWY5UUdxQlN6LUZ2RmxiUG9DYS1WSDNhYk5Ic1d4TFVpbWdXSXBadHRia2ZnVkY0N2RfOTNHNGZHclUxV01fU2E0WkQ3YTBNdmJlTEpFZUFGLVhQbW1udFdpbw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261221001800081",
+    "https://www.chosun.com/culture-life/culture_general/2026/12/21/MAIXTJKRWBCGXLH24M5AFWTXUE/",
+    "https://www.chosun.com/culture-life/book/2026/12/21/TTERS437XBE3POV2HFEPLTJREE/",
+    "https://www.chosun.com/economy/weeklybiz/2026/12/21/KSP5RJY3RNHRJCIWFFD4F4HRII/",
+    "https://www.chosun.com/politics/politics_general/2026/12/21/KXM7JLA3UJC4PEWT7QQ5FCQFTI/",
+    "https://www.chosun.com/national/welfare-medical/2026/12/21/3CZ5ZP2ZORDA7OWL535F7HXDE4/",
+    "https://www.chosun.com/national/2026/12/21/PODWVSFWZZAL7EVLVOMFMU5HTQ/",
+    "https://www.chosun.com/culture-life/2026/12/21/Z6UYX4ZJBBHJZHCUY36MLGRR3Y/",
+    "https://www.chosun.com/national/education/2026/12/21/CS4ZEHJK5FEW3NIWSDWXBGUYHM/",
+    "https://www.chosun.com/culture-life/fashion-beauty/2026/12/21/LORZ6QHI4BA6LPCREA6YR2NUMY/",
+    "https://www.chosun.com/international/europe/2026/12/21/ZMZDOZPVAFFLDHDSYGDOEUULP4/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9104,27 +9104,5 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mUjVLcEIyX2t1YXVYQzdoMk1rMGJiN1Y2M1dXZF8tOGQ0aEFjcmVrcGtHTlZPNjRPcG43UlgtSG52bEJySEQxTUNMUzM5V3pTaElfWEl3?oc=5",
     "https://www.hankyung.com/article/2026122012141"
   ],
-  "feed_health": {
-    "KBS": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "MBC": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "동아일보": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-20T18:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
