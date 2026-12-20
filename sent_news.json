@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261219100134hNC",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612191001100XX",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261219095947CT4",
-    "https://www.yna.co.kr/view/AKR20261219029600091",
-    "https://www.yna.co.kr/view/AKR20261219029500071",
-    "https://www.yna.co.kr/view/AKR20261219028300061",
-    "https://www.yna.co.kr/view/AKR20261219027100072",
-    "https://www.yna.co.kr/view/AKR20261219011551504",
-    "https://www.yna.co.kr/view/AKR20261219028600007",
-    "https://www.yna.co.kr/view/AKR20261219029300063",
     "https://www.yna.co.kr/view/AKR20261219028000062",
     "https://www.yna.co.kr/view/AKR20261219028800001",
     "https://www.yna.co.kr/view/AKR20261218145000062",
@@ -4999,7 +4989,17 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OeklTcXEzX20wMDNHTlE0VUdJZ0V5OEhqaGFmWWdpZTBnR2VWdHNmc0xFTTduUmhCaHFyVlVyOVlDZFlfa3l5UWtUNnhWNWdfMUQ3WDhn?oc=5",
     "https://www.newsis.com/view/NISX20261220_0003916624",
     "https://www.newsis.com/view/NISX20261220_0003916623",
-    "https://www.newsis.com/view/NISX20261220_0003916622"
+    "https://www.newsis.com/view/NISX20261220_0003916622",
+    "https://www.chosun.com/national/regional/yeongnam/2026/12/20/DQBHZCIDF5GAFFL7ER4H4BSVTY/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/20/MY4DEZDBMYYGKZJXHA2WGMRSGE/",
+    "https://www.chosun.com/jp/international-jp/2026/12/20/OE6DYHUZVRANZIWUL7DZURWOUY/",
+    "https://www.chosun.com/jp/international-jp/2026/12/20/VUFMTQUTSFBVFK4CZLLN5AMFDU/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/20/F2NHJGNPJFAQXFQPCIUWIKS3TY/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/20/344V7UAXVRGJTNLXYMCRGY6YI4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/20/VPOQ6G42LZF6VLMSZTJVGB67CQ/",
+    "https://www.newsis.com/view/NISX20261216_0003911029",
+    "https://www.newsis.com/view/NISX20261220_0003916614",
+    "https://www.yna.co.kr/view/AKR20261220056900004"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "민주당예산안통과에국민삶변화로이어지도록살필것",
     "사상최대예산안통과여야지도부지역구예산대거증액ytn",
     "테슬라스페이스x합병초읽기서학개미전략은",
     "기존장비수리유지보수까지규제美中반도체산업명줄끊기나서",
@@ -9031,7 +9030,8 @@
     "명백증거로탄핵국회대리인단발표사회피멍조희대각하에사활kbs뉴스",
     "총학공동행동曺탄핵강력반대23일국회로행진",
     "美국방수권법안상원에서도통과실패주한미군전작권영향주목",
-    "전국대학총학생회조희대탄핵은정치보복23일신촌국회총궐기"
+    "전국대학총학생회조희대탄핵은정치보복23일신촌국회총궐기",
+    "전국대학총학생회23일曺탄핵소추규탄총궐기국회로행진"
   ],
   "opinion_date": "2026-12-20",
   "seen_opinion_links": [
@@ -9119,6 +9119,15 @@
     },
     "동아일보": {
       "failing_since": "2026-12-20T13:45+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-20T14:01+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-20T14:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-20T14:01+00:00"
     }
   }
 }
