@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261218_0003915154",
-    "https://www.newsis.com/view/NISX20261219_0003915859",
-    "https://www.newsis.com/view/NISX20261219_0003915847",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237200",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237198",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbGprOXphVmtiZjk2WFpGQ3JVMzQ5a0xwZ2tyLW9ubDBmSG80QXFiU3NDcTlZRlFzVVFHbWd2Q0NXXzNRX2p1azhLUzh2dGZFM3BFanZQR3BwMTgwaG9yM3ZUODNLeWxldmlxSkFacXhqZVo5SlE?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fOXo1RGItdHRGb3g1NVlGaVFjcUhTY3NHMzVFQ2ViRXNjWU5GdHdzWDBsVGE5dTJ2eWJMSzl5VGwxYTliLWVtZjhMVnhBQU9SVlQtOUxRempRT1RxanlpU1o1VFJGQjRkVFZ1eTYwdHFGck0zWUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPNEZRMk44clNLUnNOVzZSN0RwdzlhWDlFZmNPRVVMVmtFV3JxaEk0d2F0MHNqVTRQV1h0djJKUk9qNW5QLUtQQUdhX0FBUHNrQmpSb0RrQ3c3NGN2X3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6SnVfSjY5ck8tTV9Yamo3bERLSHVYZFVubTd1cVl3cmpoZk5OVnEzRnhEMVFKOGZqM0tRZkF1MTA4aVZKN2JLSmtpdUw4STdQdVlxN3cwbkpGbE9kUFE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1vMTJxaWFYX1laUkRFd21DMGstb3BFZlV4a2pDazc5c1hocFhlME5wdU04aUZyeWpYWkw2QWVqX0M3aldWbHJPSlBaRk5NYTF4bEpTVy1pZC1tTHVuUWc?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261219101254eif",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261219101139cAW",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261219100308rPT",
     "https://www.yonhapnewstv.co.kr/news/MYH20261219100134hNC",
     "https://www.yonhapnewstv.co.kr/news/MYH202612191001100XX",
     "https://www.yonhapnewstv.co.kr/news/MYH20261219095947CT4",
@@ -4999,7 +4986,20 @@
     "https://www.newsis.com/view/NISX20261220_0003916619",
     "https://www.mk.co.kr/news/society/12238843",
     "https://www.chosun.com/international/international_general/2026/12/20/GRRGKZRQMUZTEMJYGY2WKNLCGM/",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHbUkxZFVxbXBZQ2tRcTN1dE1UV0RmYW1IbHExTmg2bVhNYlppZFNZd3hsNG00aVFLOTkzY3pvdGZHVzhFanRHa1ItN3NWQnZVQkJiaURMTmU3X212Rmc?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHbUkxZFVxbXBZQ2tRcTN1dE1UV0RmYW1IbHExTmg2bVhNYlppZFNZd3hsNG00aVFLOTkzY3pvdGZHVzhFanRHa1ItN3NWQnZVQkJiaURMTmU3X212Rmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2cERib1ZGWU1MS3AtbFVSRmxuODNKVDdzbGVvb0lTNlR4ZnAyZHpfSy01a2VXcWlBMERXRkpxV0d3ZWJKNzJ2VS1zMzR2SEZvSV9xak1iWmU2UFBuU0HSAWNBVV95cUxQMGhvV2ZuSEtaZGVWelBGc0s1ZmhUS3pCdF9QM3hzeVJYNE5BN21rSktjazVaN0ttR2ZVUW5JeWVLQXhzVzZJX1RaOHlVZVpGVTZ5X2RJLWZXV1JfNHY3ZHFCLTg?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lSkdlMHhCMk1VZFM3V2VGRWxXYjY4bjZpemlUbFdRaEliZk1tWlRhNnA3Qk1HR2RMMC1PZGwtOHVoeDI1Tm5rQzF4aVh2aWF1Sks1d2JIUl9qZTlONUHSAWNBVV95cUxQQ0k0eF9ES0ZrSi1JRHROVEUxcC1mSkZLQTRncVpBcG12WUFBUmVxLTJtR1BNTE5BdjF4TlNJTE80T1RoODRUSHMxN092ejZ1U1B2RFVOY1JHcTk3WTZ3M0hvdTg?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/20/GVQTAMJYMMYDGMBTMVSDEMRSME/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/20/MJSTQOJWMU4GCNTBG43TQNDEMM/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/20/MIZDMMBSMQYGCZJYGFRDCMZSME/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/20/HBSGGYJYMNRDGMZZGA2GEY3EME/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/20/HTNR5RWEK5G47DLHN2Z4QLA2WI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/20/IJTLRCLZRNBYPIFOCNG4BJSIV4/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/20/ZSVKCH4LMVHHXNIZCKIRKSTMPY/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OeklTcXEzX20wMDNHTlE0VUdJZ0V5OEhqaGFmWWdpZTBnR2VWdHNmc0xFTTduUmhCaHFyVlVyOVlDZFlfa3l5UWtUNnhWNWdfMUQ3WDhn?oc=5",
+    "https://www.newsis.com/view/NISX20261220_0003916624",
+    "https://www.newsis.com/view/NISX20261220_0003916623",
+    "https://www.newsis.com/view/NISX20261220_0003916622"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "사상최대825조원내년예산국회본회의통과정부안대비41조순증종합",
     "민주당예산안통과에국민삶변화로이어지도록살필것",
     "사상최대예산안통과여야지도부지역구예산대거증액ytn",
     "테슬라스페이스x합병초읽기서학개미전략은",
@@ -9031,7 +9030,8 @@
     "소득증가보다빠른집값상승전문가중산층살수있는서울아파트62",
     "명백증거로탄핵국회대리인단발표사회피멍조희대각하에사활kbs뉴스",
     "총학공동행동曺탄핵강력반대23일국회로행진",
-    "美국방수권법안상원에서도통과실패주한미군전작권영향주목"
+    "美국방수권법안상원에서도통과실패주한미군전작권영향주목",
+    "전국대학총학생회조희대탄핵은정치보복23일신촌국회총궐기"
   ],
   "opinion_date": "2026-12-20",
   "seen_opinion_links": [
@@ -9117,11 +9117,8 @@
     "한국경제 정치": {
       "failing_since": "2026-12-20T13:15+00:00"
     },
-    "MBC": {
-      "failing_since": "2026-12-20T13:30+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-20T13:30+00:00"
+    "동아일보": {
+      "failing_since": "2026-12-20T13:45+00:00"
     }
   }
 }
