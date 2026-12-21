@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tLUR0Y0xmZXYxTTgxWUhINkZJZEVwcXo3QzBkdmF5U0RhQ3NvdGRKdW5Tc29hTmVVMFZLcmp4WWtEVjBzYm1lZF9TQ2RaY05NZEZ4MWZvWFZDUlh3eWc?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc25DWmladFpjTy0yVWE1eGJYZmppLUljcHhkSmk0TmdyZTRCTE04LUJoNXdRVGtfUXdVbU9oNTNTVl9NQ1ZfQUQtWmxSeS1QSnRyQWlWdDhqQ1o0R3c?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE52UFZFVzE5cjQtblZMOXp3eU1XWEt1TXROUjVTNGlqLWtCOTRQWlJqelF6a0VqX1ZCUHRQalpsU3NEdjRpQUhhdnpFandIdzZKa2xremRBbXhfMUJZWXfSAWNBVV95cUxQQmtac0F2clphaXJ1bXJoWW1CX0ozS1ZwWkpxT1lPY1U3amRPZmREbXlhOC0zNlBlUjRYZmcyODY5WDhfRXZEaGowVHRzTWJwd1NEdjJQelNaaVU4YTZxS0xwdFk?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261221102756xBg",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261221102713YUU",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612211026476mn",
     "https://www.yonhapnewstv.co.kr/news/AKR202612211026372ZE",
     "https://www.yonhapnewstv.co.kr/news/MYH20261221102304mBq",
     "https://www.yonhapnewstv.co.kr/news/MYH20261221101759lDZ",
@@ -4999,7 +4993,13 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237088",
     "https://www.mk.co.kr/news/stock/12239025",
     "https://www.mk.co.kr/news/realestate/12239019",
-    "https://www.yna.co.kr/view/AKR20261222004300079"
+    "https://www.yna.co.kr/view/AKR20261222004300079",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40LWRHYW5zNGt0bHM1d0VNVHhQdHRfaU5mTWdTMXJWTHJxc2VlNjZvM25qY0VxSUFqaXZZRHZKMjU1Z2J4VC1zOXZvYi1KSEtCRVVrRVZKb05ISnMzSjloLVo3MWQxZw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261222004500079",
+    "https://www.yna.co.kr/view/AKR20261222004600056",
+    "https://www.yna.co.kr/view/AKR20261222002351108",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/22/3URQOESDJJCHXO3HWBEYKS7P7Y/",
+    "https://www.yna.co.kr/view/AKR20261222003351071"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "젠슨황청문회질타에도후계자지명못해사임요구거부",
     "전용기조희대탄핵느낌온다기각하면헌재도문닫아야",
     "오픈ai성장둔화보도에코스피장중고점대비5하락",
     "코스닥매도사이드카발동4대급락",
@@ -9031,7 +9030,8 @@
     "중앙대다빈치캠퍼스서도조희대탄핵소추규탄결의안가결",
     "연세대학생총회개회중앙대탄핵규탄가결ytn",
     "조작기소특검보에홍용호변호사물망8명정원채우나kbs뉴스",
-    "이스라엘총리실트럼프아이젠코트회담이란핵대응집중"
+    "이스라엘총리실트럼프아이젠코트회담이란핵대응집중",
+    "美전문가삼성투자직후한미회담트럼프구독동맹인식종합"
   ],
   "opinion_date": "2026-12-21",
   "seen_opinion_links": [
