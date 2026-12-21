@@ -1,22 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261221_0003916895",
-    "https://www.newsis.com/view/NISX20261221_0003916910",
-    "https://www.newsis.com/view/NISX20261221_0003916855",
-    "https://www.newsis.com/view/NISX20261221_0003916913",
-    "https://www.newsis.com/view/NISX20261221_0003916888",
-    "https://www.newsis.com/view/NISX20261221_0003916821",
-    "https://www.newsis.com/view/NISX20261221_0003916890",
-    "https://www.newsis.com/view/NISX20261221_0003916868",
-    "https://www.newsis.com/view/NISX20261221_0003916884",
-    "https://www.newsis.com/view/NISX20261221_0003916902",
-    "https://www.newsis.com/view/NISX20261220_0003916637",
-    "https://www.newsis.com/view/NISX20261221_0003916762",
-    "https://www.newsis.com/view/NISX20261221_0003916729",
-    "https://www.newsis.com/view/NISX20261221_0003916896",
-    "https://www.newsis.com/view/NISX20261221_0003916898",
-    "https://www.newsis.com/view/NISX20261218_0003915219",
-    "https://www.newsis.com/view/NISX20261221_0003916889",
     "https://www.newsis.com/view/NISX20261221_0003916832",
     "https://www.newsis.com/view/NISX20261221_0003916831",
     "https://www.newsis.com/view/NISX20261221_0003916854",
@@ -4999,7 +4982,24 @@
     "https://www.hankyung.com/article/2026122136381",
     "https://www.chosun.com/economy/economy_general/2026/12/21/MUYGCMBRME3WCYJUMI4GENRQMM/",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHdjJmZDdwRjBZN3N4VWxMWV9TVExtWDRxRmF1LWtvcDg1Tk9jNExUYmVUeTdIYi1rUU9na1JNWHVEZ2I1UzJNdUtwS012U3FGV2laRTItRHpNUHpwc0E?oc=5",
-    "https://www.hankyung.com/article/2026122139577"
+    "https://www.hankyung.com/article/2026122139577",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261221224359CHW",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261221225425Ae3",
+    "https://www.yna.co.kr/view/AKR20261221170100079",
+    "https://www.yna.co.kr/view/AKR20261221158052001",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242598/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242480/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242482/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242471/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242478/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242110/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242102/2",
+    "https://www.donga.com/news/Opinion/article/all/20261221/135242098/2",
+    "https://www.newsis.com/view/NISX20261221_0003918381",
+    "https://www.newsis.com/view/NISX20261221_0003918382",
+    "https://www.newsis.com/view/NISX20261221_0003918384",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903566&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261221224813ePn"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "오류동현대연립층수제한완화로재건축정상화25층529가구로재건축",
-    "공소청63지방선거사범1947명기소당선자138명재판행",
     "정점식이대통령에조희대탄핵논의요구ytn",
     "정점식조희대탄핵기각시與전원사퇴해산약속하라",
     "한일정상회담1월초후쿠이현온천에서열린다",
@@ -9031,7 +9029,9 @@
     "李대통령김규하합참의장임명안재가내정3주만",
     "李대통령김규하합참의장임명안재가",
     "이대통령김규하합참의장임명안재가ytn",
-    "이재명대통령김규하합동참의장임명안재가"
+    "이재명대통령김규하합동참의장임명안재가",
+    "이대통령김규하합참의장임명안재가내정3주만",
+    "조희대탄핵정국국회서與사법부충돌"
   ],
   "opinion_date": "2026-12-21",
   "seen_opinion_links": [
@@ -9105,5 +9105,36 @@
     "https://www.hankyung.com/article/2026122012141",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TVGpFRmNkOGJyaG51SGhBVGZpRXNhb1pVZTY0OVE2bXVJdU9ySHZMcW8zSm5PX2RuZlllUVg1dTJ1SmFoS1E?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-21T14:01+00:00"
+    }
+  }
 }
