@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261221_0003917302",
-    "https://www.newsis.com/view/NISX20261221_0003917303",
-    "https://www.newsis.com/view/NISX20261221_0003917229",
-    "https://www.newsis.com/view/NISX20261221_0003917304",
-    "https://www.newsis.com/view/NISX20261221_0003917289",
-    "https://www.newsis.com/view/NISX20261221_0003917265",
     "https://www.newsis.com/view/NISX20261221_0003917296",
     "https://www.newsis.com/view/NISX20261221_0003917264",
     "https://www.newsis.com/view/NISX20261221_0003917274",
@@ -4999,7 +4993,13 @@
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237617",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrTW1oUXpSQ0NBZGNwczFFVVpYMVViWmtDbzBEeVVJeVhQWS1FZHB0VEdQMElvN2pJWWZyS0NvUVV2YlNkSzU5eHVTbjFGdFRqeGttWWdsd3ZTV3pNSEpsOFdpdXJsMVg4VUFKU0xEcw?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSGxhMTFiUFh0Mk1aVnBuWmRvS2JUY3BpTDJJU0tDZlhGVnEtN0xueURacjBtR0ZUaVVFMjM4a0xhSWZCTGowQVdxODRQVXVJS3drM1R3?oc=5",
-    "https://www.mk.co.kr/news/economy/12239913"
+    "https://www.mk.co.kr/news/economy/12239913",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kQnhsMWd1ZzEzOXRCaEZEaEd5MWltVVd4bXB4Mnp0MVBQdmFmZHRybWtoM3dFZ3plc2o3YmN0OXVVcmhJSE9EWGhUSHZPb3JoamZEU3BB?oc=5",
+    "https://www.donga.com/news/Society/article/all/20261222/135243521/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903750&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903626&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903788&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903748&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "한미내주핵협의그룹회의북중회담직후비핵화메시지주목종합",
     "젠슨황불륜은빙산의일각美의원상무차관이수출규제회피도와",
     "다시강세장오나했더니오픈ai매출쇼크에亞증시美선물급락",
     "오픈ai쇼크韓증시덮쳤다코스피5급락하며5300선반납종합",
@@ -9031,7 +9030,8 @@
     "학생사회목소리전해지길연세대밤샘총회끝曺탄핵규탄가결종합3보",
     "대통령모교중앙대학생총회조희대탄핵규탄가결",
     "美하원반도체수출통제법안만장일치가결트럼프에송부중앙일보",
-    "농축산물공산품가격하락에생산자물가4개월만에내려"
+    "농축산물공산품가격하락에생산자물가4개월만에내려",
+    "연세대도탄핵규탄가결대학가잇단한밤총회"
   ],
   "opinion_date": "2026-12-21",
   "seen_opinion_links": [
@@ -9105,5 +9105,18 @@
     "https://www.hankyung.com/article/2026122012141",
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TVGpFRmNkOGJyaG51SGhBVGZpRXNhb1pVZTY0OVE2bXVJdU9ySHZMcW8zSm5PX2RuZlllUVg1dTJ1SmFoS1E?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-21T22:33+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-21T22:33+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-21T22:33+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-21T22:33+00:00"
+    }
+  }
 }
