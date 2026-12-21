@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261221_0003917106",
-    "https://www.newsis.com/view/NISX20261221_0003917110",
-    "https://www.newsis.com/view/NISX20261221_0003917050",
-    "https://www.newsis.com/view/NISX20261221_0003917108",
-    "https://www.newsis.com/view/NISX20261221_0003917101",
-    "https://www.newsis.com/view/NISX20261221_0003917044",
-    "https://www.newsis.com/view/NISX20261221_0003916946",
-    "https://www.newsis.com/view/NISX20261221_0003917047",
-    "https://www.newsis.com/view/NISX20261221_0003917012",
     "https://www.newsis.com/view/NISX20261221_0003917098",
     "https://www.newsis.com/view/NISX20261221_0003916973",
     "https://www.newsis.com/view/NISX20261221_0003917075",
@@ -4999,7 +4990,16 @@
     "https://www.donga.com/news/Entertainment/article/all/20261222/135243346/1",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902256&plink=RSSLINK&cooper=RSSREADER",
     "https://www.yna.co.kr/view/AKR20261222002000061",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oZHUxemNEdjdIdXNtWVllQWRYX0hSOTIzc0tmNjZ5NGJvZ004VUFUVlNlWFcyZ3YyeWJZTjlSODBlSlptQjNOYjNlUjd4VFYzdzdQY0dzekt0X0ItY2c?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oZHUxemNEdjdIdXNtWVllQWRYX0hSOTIzc0tmNjZ5NGJvZ004VUFUVlNlWFcyZ3YyeWJZTjlSODBlSlptQjNOYjNlUjd4VFYzdzdQY0dzekt0X0ItY2c?oc=5",
+    "https://www.yna.co.kr/view/AKR20261222001900072",
+    "https://www.yna.co.kr/view/AKR20261222003200082",
+    "https://www.chosun.com/sports/baseball/2026/12/22/GY4GMNJUGQ3WIMBRHFRTGMBYHA/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1LRV85VnpoNFhuLTZoMmRxOGtGSXROYlM3eHBBcnM2eldZcHFoSHV0SjZBaHlKSjFmSGRhaGlTQ3FERXZuX1JKM3hpemtQU2RpY2dpSDNB?oc=5",
+    "https://www.donga.com/news/Inter/article/all/20261222/135243370/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008903645&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261222_0003918416",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237588",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIa2lRUVRUVUk0aWlUMlF4MWhTc2xVRU1iMjlvS0tMRWhBSVR6MGpzdlpNaEotSHhoZGx3N0VsSGxsbnl5MEFQako1T2tzUlhYNmdvbXo1OGR0MXc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "이임성조작기소특검서울변회장만나특별수사관추천요청",
     "7거래일째오르던코스피장중하락전환2대하락종합",
     "젠슨황청문회질타에도후계자지명못해사임요구거부",
     "전용기조희대탄핵느낌온다기각하면헌재도문닫아야",
@@ -9031,7 +9030,8 @@
     "부산대학생총회7시간15만에대법원장탄핵규탄안가결",
     "속보부산대학생총회대법원장탄핵소추규탄결의안가결ytn",
     "중앙대다빈치캠퍼스서도조희대탄핵소추규탄결의안가결",
-    "연세대학생총회개회중앙대탄핵규탄가결ytn"
+    "연세대학생총회개회중앙대탄핵규탄가결ytn",
+    "조작기소특검보에홍용호변호사물망8명정원채우나kbs뉴스"
   ],
   "opinion_date": "2026-12-21",
   "seen_opinion_links": [
