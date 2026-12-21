@@ -1,16 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWTDl2NWNVMldMYnRzT1R1VFlTdUE0NzFPSlkyRkxVMDRVemZOU3lQSEpxMkdVV1BEQ3hndFVSSExnclplMDd3VHRqY3g3d1ZoSFlyWFJn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAzUUJxOEZVa2lPOXVRWEhvNk05VFVqVjFhNmE4c0o1Vkl1eXotOWRYT0w3UzdpUEo0RE5xYk9IMWk0V1hhQkRzamJWTmZNM2Q5OU9odDBB?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902174&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902293&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902281&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902265&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902256&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008902259&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12239028",
-    "https://www.mk.co.kr/news/society/12239017",
-    "https://www.newsis.com/view/NISX20261221_0003916990",
     "https://www.newsis.com/view/NISX20261221_0003917065",
     "https://www.newsis.com/view/NISX20261221_0003917129",
     "https://www.newsis.com/view/NISX20261221_0003917114",
@@ -4999,7 +4988,18 @@
     "https://www.chosun.com/jp/sports-jp/2026/12/22/R4J7D6RQIZH3RBXX5BWVYVRTIQ/",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/22/7IAGN2JWLNHR3OGGWXTUPDLXL4/",
     "https://www.newsis.com/view/NISX20261222_0003918410",
-    "https://www.hankyung.com/article/2026122139711"
+    "https://www.hankyung.com/article/2026122139711",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA4eV82Q25KNEl5c2djaTAxMk0yd1M4cS1VMExHc2NYMmxQejZ0VTgzUmRCVmY3d2ZDZ0o0a3ZtdnBSblpsMG1EakhOWFdiaUFWdWlmdXk3M0ZzM2UycVE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261221166851051",
+    "https://www.chosun.com/sports/baseball/2026/12/22/GM2TIYJTGA2DKMRVGU3WGOJZGU/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/22/RNK6BLT5SRFIZBS4PFZOWUFU6M/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/22/BB2U73V5TNF3LPAIST4ZYQINXM/",
+    "https://www.donga.com/news/Culture/article/all/20261222/135243336/1",
+    "https://www.donga.com/news/Society/article/all/20261222/135243328/1",
+    "https://www.newsis.com/view/NISX20261221_0003917250",
+    "https://www.hankyung.com/article/202612224026i",
+    "https://www.donga.com/news/Society/article/all/20261222/135243323/1",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5jQWNLVS1FRTVmSDRENUJZdVM3dVdRaHNZVjhxSWxEb05jdjdWQ2RRckJNWFRwcFpmSG5pd25iSEN0OEFEdTg3ZE9sbE1tT2NxV1lRS1BaalpJWTdxZFE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "교육감선거관여백승아기소63지방선거관련현역의원4명기소",
-    "민주내란감싸는야당국민의힘대법원장탄핵광기kbs뉴스",
     "홍콩증시美반도체수출강화우려에속락h주045",
     "美국무부민감도낮은무기기술韓수출규제완화내달시행기대",
     "이임성조작기소특검서울변회장만나특별수사관추천요청",
@@ -9031,7 +9029,9 @@
     "부산대학생총회서대법원장탄핵규탄안가결3487명찬성",
     "연세대학생총회성사중앙대탄핵규탄가결ytn",
     "부산대학생총회7시간15만에대법원장탄핵규탄안가결종합2보",
-    "이재명대통령김규하합참의장임명안재가"
+    "이재명대통령김규하합참의장임명안재가",
+    "부산대학생총회7시간15만에대법원장탄핵규탄안가결",
+    "속보부산대학생총회대법원장탄핵소추규탄결의안가결ytn"
   ],
   "opinion_date": "2026-12-21",
   "seen_opinion_links": [
