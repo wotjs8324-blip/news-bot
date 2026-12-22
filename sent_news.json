@@ -1,20 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261222061200030",
-    "https://www.yna.co.kr/view/AKR20261221120100003",
-    "https://www.yna.co.kr/view/AKR20261222070200004",
-    "https://www.yna.co.kr/view/AKR20261221114600003",
-    "https://www.yna.co.kr/view/AKR20261221130500030",
-    "https://www.yna.co.kr/view/AKR20261222069900001",
-    "https://www.yna.co.kr/view/AKR20261221154600530",
-    "https://www.yna.co.kr/view/AKR20261221157300002",
-    "https://www.yna.co.kr/view/AKR20261221169800002",
-    "https://www.yna.co.kr/view/AKR20261221135200002",
-    "https://www.yna.co.kr/view/AKR20261222066200062",
-    "https://www.yna.co.kr/view/AKR20261222047700002",
-    "https://www.yna.co.kr/view/AKR20261222068200051",
-    "https://www.yna.co.kr/view/AKR20261222068000009",
-    "https://www.yna.co.kr/view/AKR20261222068500065",
     "https://www.yna.co.kr/view/AKR20261222071100001",
     "https://www.chosun.com/economy/startup_story/2026/12/07/VF3BVJ7WRFGYNAPD53DO5RESM4/",
     "https://www.chosun.com/economy/economy_general/2026/12/22/AAZCD7KRXFDKTDT4P3JFBS3ECU/",
@@ -4999,7 +4984,22 @@
     "https://www.hankyung.com/article/2026122245377",
     "https://www.hankyung.com/article/2026122244747",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE05YVVRdWNteHJ0MV9wd1daWGFJVmhFdnJiaWhZQzVjbm9kelZ1U21IN2RrNGdIZ1BKb2s4UllhSFRXTFpHSGZXRnpEMzIxWEhRV0otNXpGMlc2NU1NNmlZd2R2ZTJrR2FyV0J6UlU1cw?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsT2w0UkxEa0hWM2hHQzNXX2hQMzFyME5saHl4S2ljSy11UzlOM2NIUVFQRVZOaG1pQ2NlVnF3ZTRZbUNPaVRKLXg1NmZtcmpieThXWE9ObnNXU0VlSmc?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsT2w0UkxEa0hWM2hHQzNXX2hQMzFyME5saHl4S2ljSy11UzlOM2NIUVFQRVZOaG1pQ2NlVnF3ZTRZbUNPaVRKLXg1NmZtcmpieThXWE9ObnNXU0VlSmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9FMjNNU1FpTGxMN1BiYUw4QmdwNFpjQ0taa2Q1YlZ1M1VObE56d2UzSU0zYnZ2ZHhDdnhOb3ZaSmhjOTRwZjA2U3lYZWR6V2trTVZ4OXp0bE8yV0JvYlE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261223052812Lpq",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261223052659pfA",
+    "https://www.yna.co.kr/view/AKR20261222163900002",
+    "https://www.chosun.com/international/us/2026/12/23/W6YGEPOOKFA4HBJUSGTZWM2MHE/",
+    "https://www.newsis.com/view/NISX20261222_0003920116",
+    "https://www.newsis.com/view/NISX20261222_0003919889",
+    "https://www.newsis.com/view/NISX20261222_0003919474",
+    "https://www.newsis.com/view/NISX20261223_0003920193",
+    "https://www.newsis.com/view/NISX20261223_0003920197",
+    "https://www.newsis.com/view/NISX20261223_0003920203",
+    "https://www.yonhapnewstv.co.kr/news/MYH202612230529418kp",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTFBfblI5ODRmam5LVDF3MzRJYW8ydVBlZnlEbmlHZUhSSVhuM01Sb1A5ZndEeFcyLVVvVkhVaHNxOTR6T08tYkVjdHZJVENDMmNVQVFsVGctVWplYklaYl9DUGVHMVdiaTBKOGJjVlhkelNSa2RfRG9uV9IBeEFVX3lxTFBxbm00TWRIQ0o4Qm4wS0M1dnlTLU5CSVZtdFZPRGxNUFpLQ1Vtb01HUktVSDdiRm5iaWVrclpmaHpOeFRXc1FRZ3doLU9WY0J6Vy1INXhKTVhxTHZFWWhHUHBfRmN1TjBkaEUycFMtdUtMZTNSUi1GSw?oc=5",
+    "https://www.yna.co.kr/view/AKR20261223006800072",
+    "https://www.newsis.com/view/NISX20261222_0003920137"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "ktampg9년만에수출기록경신9억불수출의탑수상",
-    "11월서울아파트상승거래비중절반아래로5개월연속감소",
-    "정책주택담보대출못갚는1등급차주3년새25배로빌린돈9늘때연체액은3배로늘어",
     "국제한반도포럼8일워싱턴개최북중회담이후한미협력논의",
     "유가환율쌍끌이하락하락장일제히급등한",
     "서울아파트상승거래비중4896개월만에절반아래로",
@@ -9031,7 +9028,10 @@
     "이화여대학생총회서대법원장탄핵소추규탄결의안가결",
     "서울대이어서강대경희대이화여대曺탄핵규탄결의안가결종합3보",
     "오늘대학생5천명모여대법원장탄핵규탄서강대교건너국회로",
-    "속보이화여대학생총회국회의대법원장탄핵소추규탄의결ytn"
+    "속보이화여대학생총회국회의대법원장탄핵소추규탄의결ytn",
+    "경희대단국대대법원장탄핵규탄가결",
+    "대중수출통제강화에美기술주휘청반도체지수장중6대",
+    "재정난에처리지연경기도42조원새해예산안확정"
   ],
   "opinion_date": "2026-12-22",
   "seen_opinion_links": [
@@ -9106,5 +9106,9 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TVGpFRmNkOGJyaG51SGhBVGZpRXNhb1pVZTY0OVE2bXVJdU9ySHZMcW8zSm5PX2RuZlllUVg1dTJ1SmFoS1E?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYVl9Jc3ZhN2Q5SE1nSDkxVE0wN01Kd0s0WVNpS3EtZlZMeVpLREp2RkdsMjhyblltcHF0WTBrcTRlODB6R1pjMnlaS1ZaakJJN1RXSDNpakQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "채널A": {
+      "failing_since": "2026-12-22T20:30+00:00"
+    }
+  }
 }
