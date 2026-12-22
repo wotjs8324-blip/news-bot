@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261222065300060",
-    "https://www.yna.co.kr/view/AKR20261222063000051",
-    "https://www.yna.co.kr/view/AKR20261222063900052",
-    "https://www.yna.co.kr/view/AKR20261222060100009",
-    "https://www.yna.co.kr/view/AKR20261222035700030",
-    "https://www.yna.co.kr/view/AKR20261222058300504",
-    "https://www.yna.co.kr/view/AKR20261222061300057",
-    "https://www.yna.co.kr/view/AKR20261222060000001",
-    "https://www.yna.co.kr/view/AKR20261222055500051",
-    "https://www.yna.co.kr/view/AKR20261222064500007",
-    "https://www.yna.co.kr/view/AKR20261222062500062",
-    "https://www.yna.co.kr/view/AKR20261222062300056",
     "https://www.yna.co.kr/view/AKR20261222059300053",
     "https://www.yna.co.kr/view/AKR20261222035000030",
     "https://www.yna.co.kr/view/AKR20261222063300075",
@@ -4999,7 +4987,19 @@
     "https://www.chosun.com/national/education/2026/12/23/44EOYIN2HNCIFNH4MCJAFJFEBU/",
     "https://www.chosun.com/economy/money/2026/12/23/VMZQPYGFYBEHBMLTBWYAKEUGUA/",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pWUkyNXhQWmVUT3hoV25MTGFkV0xaM1ZKNUxkZHlHcndOTzcyZF9pVlk0NXJTUUI2X01SZDRiSHVnaDdVMWhzRFRPc1NURWZldlhHQUNaX2VxX2J1VHc?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yMWdzdGVJLVVkbmFuSklhakpGZU5PMmZHTWhyeF9XNzRLeWxBaHBRRzJ0TlNEci1QTTNQT2ZNdk5SOTFibGRJdFFoZHh3NmNRaWlPakZhY2tVQWJvajBRMU1rVEtnZmpXVjNsR2NuQmptYVN2U1E?oc=5"
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9yMWdzdGVJLVVkbmFuSklhakpGZU5PMmZHTWhyeF9XNzRLeWxBaHBRRzJ0TlNEci1QTTNQT2ZNdk5SOTFibGRJdFFoZHh3NmNRaWlPakZhY2tVQWJvajBRMU1rVEtnZmpXVjNsR2NuQmptYVN2U1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Rd0dGVFFuR3ZEejRKX2Vnb280Vm1kbkN5TEZBMnN4SEp6SU1vNkUyWE9pbTN2ZDN3Wno0bDVQSUkyUWhtcFJac2U4b2RRLVV0Y2pOWUZkeG5pc1k?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBORUJEYVZseWYwYXh6ZTFsYk0zRTRXY2NaTEdIMGE0X0FLRGN4ZmotWUpDRGFXUjFqTmRDQ2pUV0ExVUw0NEh2NEVyaFVnQkQ4LXBCbF9LQnVBckpwd09iZkg2ckNZUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14MXJhdXFPd0lSelNNZl9FQWZBQUhDdE9GRjdESml2VHVpazFrYUx3MTZxd2JpVWNKN1hyaDRXMktuN3BHRXRCWFFXYWlzRHlhTFV3akhkMHJKQlB1RGF4NXlHcE5GQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE9QQmlyXzZ4Mm16cThvM3g3dzIxOGE3ZndzWnAzOVF0dEFtZFNMX1BXRW5EZVpZTThqUW1FeTFUV2dfNE8tYVVrYWFxYXlxbnJoNkVwT3I2eWJMR2c1NDQ4dWN6SUJaQXV1cFIzSFV2U3ZycXRkaXdMVHZn0gF6QVVfeXFMUFhEU3ZTa0p1QjhLbmNXR1paaUcxa25ybFlsOTMzWWI4Qmw0MEpMb05LVUlfd1NZQm9ST19Ua3NKWTgxQlp2bVJ5a0dSblV1UjJMbjJCYTlteTJkR0RGLW5icGxORE9RQmphZVhyUVppRWUwZERyOHY4OWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNX25hRGlhRUsxOHVQM2h0UWx0S2lwN2ZNWTMwNFFidF9SZHJiVXdSdTQ3bmxyRENaOGtaWXpMOEpIWUUwSlU2NXJSamxMSU8xNUx0dGRkVlM0dUZtaXRpSEp3TThOR2FCYWxCZEhoaWhSVzg1d1JRTGdR0gF6QVVfeXFMUEZHXzFjdkgzalJEemkzUVZOdXBWMUlPX25hdXBxTFJsNzliMlZtRzNWelpOTjFkNENWb1MyLWlxYUhLWmpPaGtUQUhFMGxrZTdiNllIb3RCaGhRbERuZFhkMzk2bjRiQXdwT243UVdUTVNfX29hQ1YzbUE?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wMHZYcG85VWlUVmFkbHlQdkdtM2Vwa09nQ3FsUGNJLUw3dEpTMDJmb2h3MzRuOEFtd25QUEFfWkxxVVRIalJTYWg0V1FDQzRUTk11UkEtaEVJbVAtMTl0SC1mQzJZMWtVSGwyVTVSdzZ2WmFXLVV5VWNn0gF6QVVfeXFMTzhTQjBqVWxhTEE4ZVU0QkVkcENPVXlSWUdTR2NtU0REVjYyMll3S0pOS0JfNE5WMlppVjM4YURBYXJ4THZHVm5vTXVqUzF3Z20zOGhDaldfNzN4VzR5Z1hINDFCX2MyU014UFVQbnVjVU1uZlFra0xDcUE?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9ZVnBuQnBuZEtIaDI5R0NJbnAteUNLWnE2MkdsUUJEUUtLbXpTU2s0N04zbnFOdG1sVU5zbHFaVkwzNjlrM3NuQVRhSkpUS3lCMlB0Smh1dC12azlIR0lEaDBXaklWLWRzVXVUcWxubw?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE8ySlpFcHQtaUI0OE9qZTFuZVJTcXlwYW85Q3RZSTlvOHJOV05Jb3pKSzVSbDI5aVVoSm5qN3huZlBYSmhwVktXbFp0S1VVRzRNVnlxVE4wVjF5UERod3ZfWkMzNnFzLVZKNGJwWUx6SQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QVDA4ME1sR0dvajI2QmZqRkJOc3QyZGxZV2N1VVBvc093WW1TZndua05sZkdLb0JBWWxZSGZjNUUzTnY3QWtZUi1LZUNsYm5hbktCbklPakEzdGpfcDdleUNmRHE5bnZrRmNFVHh3VQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nQm1jSV9CajNsbDZjQWdUZDloRE5GYXhjcUluQjZzN2lGVjVCS0t4WlRpM1FpTnJVbnZWQXJkeUlQbkVxd1JHMzl0WExxNng4SVA4Ql9CbE5saWx2Nnc?oc=5",
+    "https://www.newsis.com/view/NISX20261223_0003920215",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15YzM4cVhoWVFoSkdpdWFqX2pBYlJHRnFoVUNJdWdDNmdqWWswTklWZndyQ2xPZ24zOUI0ZElZRWtldDNkRjRpUEY1MXdyb1I3VzBuRUxyU0g4bTdrZ3c?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "일자리줄어든미국빅스텝멀어졌나증권가내년美금리인상폭주목",
     "보훈장관독립유공자후손美알래스카주지사당선인에축하서한",
     "연최고36500이자불법사금융일당9명검거ytn",
     "전기줄이면최고연800금리im뱅크e에너지적금",
@@ -9031,7 +9030,8 @@
     "서울대도조희대탄핵규탄가결헌재신속심리촉구안도통과종합",
     "경희대대법원장탄핵규탄가결찬성률997",
     "5시간만에정족수채운경희대曺탄핵규탄결의안가결종합2보",
-    "속보서강대학생총회서대법원장탄핵소추규탄결의안가결ytn"
+    "속보서강대학생총회서대법원장탄핵소추규탄결의안가결ytn",
+    "국회탄핵소추단입증계획헌재제출대법관증인신청ytn"
   ],
   "opinion_date": "2026-12-22",
   "seen_opinion_links": [
