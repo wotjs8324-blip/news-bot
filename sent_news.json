@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/202612224446i",
-    "https://www.mk.co.kr/news/stock/12240035",
-    "https://www.yna.co.kr/view/AKR20261221144100004",
-    "https://www.donga.com/news/Politics/article/all/20261222/135244722/1",
-    "https://www.donga.com/news/Politics/article/all/20261222/135244720/1",
-    "https://www.newsis.com/view/NISX20261222_0003918892",
-    "https://www.newsis.com/view/NISX20261222_0003918885",
-    "https://www.yonhapnewstv.co.kr/news/AKR202612221000497J0",
-    "https://www.yna.co.kr/view/AKR20261222040200003",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ZWmFQVW5pQW5uY3R6bkkzSUwtbm9vUUtUYU1IMzRXVjNZN05VTTU1Vk1ESUI2Vng3LVhKTWFVQWpNTXRySVVIZjZfOFZVZ2ZXek84Q1BoSHBiNHBJakl5Z3B3bGRhT21PRnFXZEVEUW9mNTFLT1ZKUFJB0gF6QVVfeXFMTzhEQ1JnOHVDY3pnLUtRckJoRWdZUVVOT2t4bWRoX1Fwc3J4QlFSZ3hRVlFDTTNUWjdKSVcyWEpyTF9ZRWhkanZOSDVvX1FXVVA3aFdmOVlHNUFFQ0dtdGUwTVJiS2xDTVZYOUlxR2xlcmlrVUxGcTltWlE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80WHRrNmc0T2I0MnZMRUVuTEFZc1dSeDg5VnhkWjlZVkJwSkQ5bGdrMWNLQXFvV09RQ1pVVDljTXBpUTlyZWdTZHZZYndCSFpxOVdLSFRTNnl4YVlZZkE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9uRERwUms5SjRHVWRYZW1OYU1pS3NxMW83RThnYkpZdHBLcTRvb3oxdWY4VUZsaDFfSmxBZVF0QS1MazlmVXhWWFRnbzdJREViZTFQNFVVcHFfTV81WVE?oc=5",
@@ -4999,7 +4990,16 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjUUxINlY1T1VqTUtzT1I0c0VVLXhacThQNjU0S1RZdmtZYWp1UDlyT2QwQlVaNmdwNDVQeFkyMVIzSWI3emtjLUlNTEVoYzBJTUtnNGF3?oc=5",
     "https://www.newsis.com/view/NISX20261223_0003920212",
     "https://www.yonhapnewstv.co.kr/news/AKR2026122302235848F",
-    "https://www.newsis.com/view/NISX20261223_0003920211"
+    "https://www.newsis.com/view/NISX20261223_0003920211",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE05TC1BblltR05DcV9kcG5iYXczaGFRZ1YyOVhtdHhWTGp2UXNmTE5zV1dQSzJFRTdRWEhZZ2ZxSW92Q29YalRtdF9wQnM3bXREX0hIbW1keXZKZnlQR1h3eE1PQXNlZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VZVF4dlZPTEYtWHpTeEw0RDNBWGJ6aER2c0VtZ2ViaXNJRG04UnB6Nzd0bHg4ZllwcEd3VDQ4d3BWQm1MZW9acDlLODZXZjk4MGUxQzdpN0MtT1VQTUJOeE9Vb3VRQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5XeDZvdUdEYUQ1cUhMakRaRm5hUEtfeVNJMzBhQUQwMUZzUS15azVNQzBUdTd6dzdPZGZ3OW9OZkFiWHdDVEo4UEFpS3FzRGcyRGx0aVgxWjZJT2YyblYwN1dQVG5EQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE0yS1hpYmtnYTRtMVUzQ0RmY2NrYzdIU2dEMmw1WHdNXzZTV3p6TWtLRVUzQXFSeFcxV25IQTFqNVdmMEJ2c1R6YUp5eHBRaHdnZFM0RDhBWkFMSUdhOGZWeHBnMWdDVmo5SXpIQi16NzFYSVNZbzhtakFR0gF6QVVfeXFMTXc1QngzV2Y4OEdhUnZJR09FVEZzdXNyYVFKU3hhN0pBazg4dGdxQkJ2X0thTi1jaGgwNTIyY3RHYjFWbVhuWkR3SFBOYVh5NUNwM0Vva01wczhBSHJ3LWxpb042bTZIcl9WQTBnVnlPbU8tT2FSeXJuSVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2NUpwZXd2dXk1cEltUVFyTm9aQm9OZ0I0TU9xWjZrb2F6UXlFZ2kydnd5RklxVU5Gam54SlVDbWxCa2pVQzVwV2puM0VtTjZpWFZJLWxqOVI0TklFd2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TRzNkZnJ1SzhUY2hTMFU4ck93dXpFQWQ2Nm03VmdhMWtYS2JjdldLalc1RWI1Q2t0YWVYbmktWnlsMks0RjJMVGQ4WFNGcDg4dmhYVm5iTmxla2M2OGfSAWNBVV95cUxPY2dPNlRqSklRQ1dDb0VVLVBZeG14ZExWTllxUWh2eVVkSlRxdjZSckVZRWt1ZnI5UkRpRTZ6STFOSlAyOTF5OWszQ0tlQlJXTWlCR1Jad0hXUWpiZk90RENkb0U?oc=5",
+    "https://www.yna.co.kr/view/AKR20261223002900079",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261223024119krM",
+    "https://www.newsis.com/view/NISX20261223_0003920213"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "시흥中덕주21년교류변화기업참여경제협력강화",
-    "일본은행기준금리연150로인상방침31년만에최고수준",
     "특검한덕수헌법재판관미임명1심징역3년불복해항소",
     "일자리줄어든미국빅스텝멀어졌나증권가내년美금리인상폭주목",
     "보훈장관독립유공자후손美알래스카주지사당선인에축하서한",
@@ -9031,7 +9029,9 @@
     "경희대단국대조희대탄핵규탄결의안가결",
     "서울대서강대학생총회대법원장탄핵규탄가결ytn",
     "단국대도대법원장탄핵규탄가결995찬성",
-    "서울대도조희대탄핵규탄가결헌재신속심리촉구안도통과종합"
+    "서울대도조희대탄핵규탄가결헌재신속심리촉구안도통과종합",
+    "경희대대법원장탄핵규탄가결찬성률997",
+    "5시간만에정족수채운경희대曺탄핵규탄결의안가결종합2보"
   ],
   "opinion_date": "2026-12-22",
   "seen_opinion_links": [
@@ -9106,15 +9106,5 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9TVGpFRmNkOGJyaG51SGhBVGZpRXNhb1pVZTY0OVE2bXVJdU9ySHZMcW8zSm5PX2RuZlllUVg1dTJ1SmFoS1E?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBYVl9Jc3ZhN2Q5SE1nSDkxVE0wN01Kd0s0WVNpS3EtZlZMeVpLREp2RkdsMjhyblltcHF0WTBrcTRlODB6R1pjMnlaS1ZaakJJN1RXSDNpakQ?oc=5"
   ],
-  "feed_health": {
-    "YTN": {
-      "failing_since": "2026-12-22T17:30+00:00"
-    },
-    "채널A": {
-      "failing_since": "2026-12-22T17:30+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2026-12-22T17:30+00:00"
-    }
-  }
+  "feed_health": {}
 }
