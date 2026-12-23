@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261223062500004",
-    "https://www.yna.co.kr/view/AKR20261223059500017",
-    "https://www.yna.co.kr/view/AKR20261223064600001",
-    "https://www.yna.co.kr/view/AKR20261223063100003",
     "https://www.yna.co.kr/view/AKR20261223061300005",
     "https://www.yna.co.kr/view/AKR20261223061400003",
     "https://www.yna.co.kr/view/AKR20261223063200060",
@@ -4999,7 +4995,11 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Fb2Q5VVhIUkIyTnZXLVVNUEtMS05WbEZwM1BhVlpEWW14dm9OZ3p6U1FaNm11SXFqMnM0WkJuZmthbnhEdjJqOWl2Y3VfQnJxaC1YcVRuX0U3QWg2c1cyXzhRTjBidw?oc=5",
     "https://www.yna.co.kr/view/AKR20261224002500087",
     "https://www.yna.co.kr/view/AKR20261224001900071",
-    "https://www.newsis.com/view/NISX20261224_0003922125"
+    "https://www.newsis.com/view/NISX20261224_0003922125",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaVFlSYWVmSEY3UnhGOW81ekMxVVJGcXc3b3gwRUZUWWtHODNUa0xjMFZzOG9oVE9FeFVXRm8zZENqRnZKUzAwZDc5YTQ2ZlNkNVVyNzkyMGdKUllkeFE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261224002800071",
+    "https://www.yna.co.kr/view/AKR20261224002600079",
+    "https://www.newsis.com/view/NISX20261223_0003920386"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9125,6 +9125,12 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-23T17:46+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-23T18:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-23T18:01+00:00"
     }
   }
 }
