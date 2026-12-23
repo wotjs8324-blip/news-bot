@@ -1,23 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261223_0003920838",
-    "https://www.newsis.com/view/NISX20261223_0003920884",
-    "https://www.newsis.com/view/NISX20261223_0003920812",
-    "https://www.newsis.com/view/NISX20261223_0003920867",
-    "https://www.newsis.com/view/NISX20261223_0003920846",
-    "https://www.newsis.com/view/NISX20261223_0003920878",
-    "https://www.newsis.com/view/NISX20261223_0003920792",
-    "https://www.newsis.com/view/NISX20261223_0003920852",
-    "https://www.newsis.com/view/NISX20261223_0003920720",
-    "https://www.newsis.com/view/NISX20261223_0003920653",
-    "https://www.newsis.com/view/NISX20261223_0003920856",
-    "https://www.newsis.com/view/NISX20261223_0003920797",
-    "https://www.newsis.com/view/NISX20261223_0003920782",
-    "https://www.newsis.com/view/NISX20261223_0003920805",
-    "https://www.newsis.com/view/NISX20261223_0003920745",
-    "https://www.newsis.com/view/NISX20261223_0003920674",
-    "https://www.newsis.com/view/NISX20261223_0003920859",
-    "https://www.newsis.com/view/NISX20261223_0003920834",
     "https://www.newsis.com/view/NISX20261223_0003920787",
     "https://www.newsis.com/view/NISX20261223_0003920843",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237848",
@@ -4999,7 +4981,25 @@
     "https://www.newsis.com/view/NISX20261223_0003921839",
     "https://www.newsis.com/view/NISX20261223_0003921951",
     "https://www.newsis.com/view/NISX20261223_0003921776",
-    "https://www.newsis.com/view/NISX20261224_0003922131"
+    "https://www.newsis.com/view/NISX20261224_0003922131",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyajI3QzJhTkpkbmpfR2FqdWNSQ2lqZTVTZERDaDZMZ3VhQ1dlSW5OSy1Hc0VRTldmbndldEphcVBzNmd1Y2dLU3Q0MlFhcW5hbGlhTEpxNktMV3RCUXNhTTY3NnlZUzRtMUVPeFJxSU5hQUlnaHc?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LOEg0empSU0laY3NnTTRBbUxDUGdnOER4MVVnYUVrMjdCRzBoM3pSZ1lwWVBjQ3NPNUg4QUZLWjJiN2xXVGo0WEl3SXFoa2RTZUs1R2VtWDFhbnh0NGZTLVF3QmJhUQ?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261224054301q9K",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261224053913ns3",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261224053155CXQ",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261224053018gsJ",
+    "https://www.yna.co.kr/view/AKR20261224005200034",
+    "https://www.chosun.com/sports/baseball/2026/12/24/GQZDIZJUHE3GIMDBGJRWKZBWME/",
+    "https://www.chosun.com/economy/money/2026/12/24/Y7TRFOZYZNBZHCAXJ2NNZYRNJY/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/24/GVSWKZBXMEZTGOBUGRRWIYTCGE/",
+    "https://www.chosun.com/economy/startup_story/2026/08/19/QYFCF4THKRFDLGRCKGD4XAPK2M/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/24/DYLBU467PFEG7IIYTT7D25EMYE/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/24/J3YCVDJBXVHCRF64LAVSCFSF2Y/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/24/PM7OGVGNUBD5FMUNZ6ZHYWV7V4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/24/EAAUKPCMZNAFTP2NW2AH7DDNLY/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5yZjhuVzJVQU5hZDZzTEhSSm9sRGo1UnJPWWFZcTFOTUhJdW5BejR6dk5iTVNxWlluS2ZXd19nR1lGTWJnUndBemloVFVpUUJOazUwX2JB?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261224054040nC9",
+    "https://www.yna.co.kr/view/AKR20261224003051081"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "머스크형만믿고있었는데스페이스x합병결렬에테슬라뚝",
-    "美기준금리인상수순ai반도체실적에주목",
     "한준호행안장관후보자지명후에도버스전용차로위반종합",
     "한준호행안부장관지명후에도교통법규위반총14건",
     "신현송ai거품론에실체있는발전2008년금융위기때와는다르다",
@@ -9031,7 +9029,9 @@
     "포스텍학생총회서대법원장탄핵소추규탄결의안가결종합",
     "한양대18년만의학생총회탄핵규탄가결kbs뉴스",
     "대학생들조희대탄핵소추규탄오후8시부터신촌서국회까지행진kbs뉴스",
-    "국힘충남공주서현장최고위曺탄핵기각청년행진도"
+    "국힘충남공주서현장최고위曺탄핵기각청년행진도",
+    "전남대도대법원장탄핵소추반대찬성률91가결",
+    "세르비아새총리에쇼슈키치전중앙은행총재지명종합"
   ],
   "opinion_date": "2026-12-23",
   "seen_opinion_links": [
