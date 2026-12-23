@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/stock-finance/2026/12/23/PQJXRG76WZGD7K5QGGKGXOAKZ4/",
-    "https://www.chosun.com/sports/sports_general/2026/12/23/GEZTMYJUGM4TQYJWGRSWIOLGGU/",
-    "https://www.chosun.com/entertainments/2026/12/23/VZEZMZZSVZELFHT7X56IOEBOT4/",
-    "https://www.chosun.com/economy/industry-company/2026/12/23/MFTDQNBWGE2WENJTMEZDCM3FMI/",
-    "https://www.chosun.com/entertainments/music/2026/12/23/GQ3WCNZYGE4TEZJTGNTDOMTCMM/",
-    "https://www.chosun.com/national/national_general/2026/12/21/EE7GSQRHW5HXJBI33ZLR622X7M/",
     "https://www.chosun.com/international/international_general/2026/12/23/ME4GCYRVGY2DONRUGUYDKYLEMU/",
     "https://www.chosun.com/economy/economy_general/2026/12/23/MVSGMMDFGI2DOZDGGY4GIMLCMI/",
     "https://www.chosun.com/economy/real_estate/2026/12/23/MY2DQMRVGZRDINZXHAZDOMZYME/",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VQjA2TnpLY0JJZm1TbUc0ZWtldUx3Ymc4MEdzR0JybnU1WnM0dmlaV3d3VUV1OVZoX21XUDF4MUpIRlZscExsRElzbDBJM2RUZUlkdnZPM01GYTlpNUlfbVhPRGlHQQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBrcTh2d1JYUFNIekVRU3dhNE92Szh4UF9EWnoxT2pHNGRNWk9Id0gzaUQ1bm9CazI2eGhQVUVHMklMVWhMUXd4SVpDTEV1SG9GV1gxdkdXaFVMMHBRMWfSAWNBVV95cUxNbzNKc1prRGxReDVZLUFsaUFwYUZHblhoMUJhcktCZ2tsZnpJVzY1Zy1YbWVzZ20xWGNHcnhkNVNPWGtlQUl0dkJSSGsxU1U3MV9YbVV2RXdPQUVCWkJmYVlhVVU?oc=5",
     "https://www.yna.co.kr/view/AKR20261224001751079",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iSFhIeDFMUnlaeTh0dnVVX015aU9DWGw2X0p0Vi1peXlaOG9rS0pCUXh1bDFzTDlZclJreFltWFJYOGF3djBnUGlFZ2FSUFpiSUFSQVh3?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1iSFhIeDFMUnlaeTh0dnVVX015aU9DWGw2X0p0Vi1peXlaOG9rS0pCUXh1bDFzTDlZclJreFltWFJYOGF3djBnUGlFZ2FSUFpiSUFSQVh3?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iakpDWS13R3k5QzRRcDl4VlJlb0pXZHFDODZ3bHl3MGgzbGtuam1FZGVGeDNqcFhtWUtRNnd3cDlfQk1OdlZvMWlGMkpCWUJnYlhEWlB5dVlGVmJqdlRKckRWamd2UQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1MQjRHMVExeDhRVlhUUXl5NDRzQ3RaTW1mZmhWMGlzSFFvdnNlNXFPM291SXF6NE9uYWVvX25IaTRrSjJSbkR1a19hTDJtdnUwNUF4cThNOHg3Q1MwWWfSAWNBVV95cUxPSkZ3Yi00enlBT2NZcnhuSTJFYVlpOW9hNjFhdWctNFN4OUZmQzVaam9nd3U2dzF5RUFRdXNkbjUzS2dmUGVnMGJJS1d6LVZCb19fQThGSm5QLVlIZEZoSWhHblE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261224003300109",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/24/C3WNSSZFM5DN3AO3B4QYB6F6FQ/",
+    "https://www.donga.com/news/Inter/article/all/20261224/135259731/1",
+    "https://www.hankyung.com/article/2026122391931"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "이대통령조작기소특검보7명임명검찰출신2명",
     "曺탄핵안공개대통령보다잣대엄격",
     "국내수출물류무인화가동구인난비용상승넘을돌파구로부상",
     "수능부정행위10년응시제한법안법사위통과ytn",
@@ -9031,7 +9030,8 @@
     "아주대경기대학생총회서조희대탄핵소추규탄결의안가결",
     "아주대경기대학생총회曺탄핵소추규탄결의안가결종합",
     "ai붐에아시아증시출렁이자월가ib역대급수익챙겨",
-    "서울아파트값89주째상승강남서초11주째하락kbs뉴스"
+    "서울아파트값89주째상승강남서초11주째하락kbs뉴스",
+    "대학생들曺탄핵규탄한강다리넘어국회로"
   ],
   "opinion_date": "2026-12-23",
   "seen_opinion_links": [
