@@ -1,13 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261224_0003922263",
-    "https://www.newsis.com/view/NISX20261224_0003922419",
-    "https://www.newsis.com/view/NISX20261224_0003922402",
-    "https://www.newsis.com/view/NISX20261224_0003922413",
-    "https://www.newsis.com/view/NISX20261224_0003922409",
-    "https://www.newsis.com/view/NISX20261224_0003922412",
-    "https://www.newsis.com/view/NISX20261224_0003922332",
-    "https://www.newsis.com/view/NISX20261224_0003922403",
     "https://www.newsis.com/view/NISX20261224_0003922410",
     "https://www.newsis.com/view/NISX20261224_0003922405",
     "https://www.newsis.com/view/NISX20261224_0003922355",
@@ -4999,7 +4991,15 @@
     "https://www.yna.co.kr/view/AKR20261225002200072",
     "https://www.chosun.com/jp/sports-jp/2026/12/25/XUCYMJ3XXBDVPPAV2B2Z7CJLWQ/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNTRDNjdrME81ZHQ2S3RIQUJNMHNPWDA5RWVqb0NZdWhXUWpEY0pSbDRVUHNJX05TUkZpV2RWVGNjd3djZkpSUkhNdUg3THBsYzBBSm9B?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IOWJmRHhWejRkczludlF5RVE4cFRqRXpRN1JnT1dNZHQzTy1rMkxmenBsalhGLXg4dm0tTUMyLVhTYzVUc2JVYXNKUVZGYVEtaEppZUxB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IOWJmRHhWejRkczludlF5RVE4cFRqRXpRN1JnT1dNZHQzTy1rMkxmenBsalhGLXg4dm0tTUMyLVhTYzVUc2JVYXNKUVZGYVEtaEppZUxB?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1XczRwQmw1LTA4T29DdmVZQ1o0ejFBSkpIc3V6LWFjYU96M2M4dDI4X2FLTFkyUm5tOEU0d1BNTXEwRVZXazgzZTlPamJCcUJRdTl2SFZJVjg5aHl0TF8yRWZOVWU4a1g4TFJEaDY2QQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtMkNHWFNPempuOGc1a2dhaHh0a2xFZ2JGWnN2Nm8wTUxzbmE0Yi1UM0JWejVNUmx4SjJCWEZNaXdkeXFnRXZXNmlsbTN2aVB6M2pLdHllTEhiNnVXSEtNazdhWl8xWGZFX2hPekdPSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5MOWFaR3lzOWZKLTBWNmhCdXN5RnNNMVJiQ3dqSDV1MGwwWnFaMU9hakQ5MnF0OGpPc0NfWHpKZldZaklWMzFKT2pfRnBzNG9fYjhXcm1MRDVwM1FCU3M3SDlfN0gtM0VwYTVWd3duUQ?oc=5",
+    "https://www.chosun.com/jp/sports-jp/2026/12/25/ED3WRODGDVDXRKWFXPJWU47LJU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907932&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.mk.co.kr/news/economy/12241943",
+    "https://www.mk.co.kr/news/economy/12241142",
+    "https://www.newsis.com/view/NISX20261225_0003923830"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "日북한탄도미사일가능성물체발사교도",
     "日방위성북한탄도미사일추정발사체발사",
     "조희대탄핵소추안국회본회의보고국힘필리버스터돌입",
     "오세훈민주당대법원장탄핵추진에건너지말아야할강건너",
@@ -9031,7 +9030,8 @@
     "서울아파트값4주째하락전셋값은98주연속상승",
     "시리아수도다마스쿠스서차량폭발3명사망7명부상",
     "대학생들외침에답없이민주당탄핵질주",
-    "여야조희대탄핵대치에예금자보호법지방세법등8개일몰법안연장불투명"
+    "여야조희대탄핵대치에예금자보호법지방세법등8개일몰법안연장불투명",
+    "아이젠코트죽이겠다이스라엘검찰신임총리협박범기소방침"
   ],
   "opinion_date": "2026-12-24",
   "seen_opinion_links": [
