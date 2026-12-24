@@ -1,33 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261224018200060",
-    "https://www.yna.co.kr/view/AKR20261224016600071",
-    "https://www.yna.co.kr/view/AKR20261224018000003",
-    "https://www.yna.co.kr/view/AKR20261224014600087",
-    "https://www.yna.co.kr/view/AKR20261224013400009",
-    "https://www.yna.co.kr/view/AKR20261224008151072",
-    "https://www.yna.co.kr/view/AKR20261224011600071",
-    "https://www.chosun.com/medical/2026/12/24/OYNHIEMKONGWFAOKDRMXCGNSDQ/",
-    "https://www.chosun.com/economy/economy_general/2026/12/24/APFMYQGRYFA7HJPP6R5TCDEVCU/",
-    "https://www.chosun.com/international/international_general/2026/12/24/JMLUH6RH6ZBH5JNXC46MFJXSZM/",
-    "https://www.chosun.com/medical/2026/12/24/6PLC7IAJI5EXFAFO2PUC33UCKQ/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/24/MYZGMNZXMVSGINZUMY3GIZRSHE/",
-    "https://www.chosun.com/medical/2026/12/24/SO3EDR6JYRHW3ARYITRTL6PP4Q/",
-    "https://www.chosun.com/sports/basketball/2026/12/24/GI2WKMLDGVQTEMZZMYZTENTGME/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/22/GZRTSZTDGVRGMY3CGRTDCZDDGQ/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/24/GBRTIYLEGE2DINJRMY4WINZSMY/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/24/HBTDSYRXGY3DKNBSMVRWKMJYGE/",
-    "https://www.chosun.com/economy/startup_story/2026/11/30/JYYMMHEIRZHELPJUHRUICZU5TA/",
-    "https://www.chosun.com/sports/baseball/2026/12/24/GZSDOMBUMJSDEMRXMRSGKYLEMM/",
-    "https://www.chosun.com/medical/2026/12/24/37WYMO4BWJFP5D7KIQPCEMVPTQ/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tQVl1ZHBSOThpLS05NjhoZHl1ZmFVd0p0LVhJVjFsMGg5TUhRYnNwUWhwc1BxZFVFNUhKVFJnTGdKbVBZeDRfMlNVaHNEM2tpYndYZ0x3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40UVdFaUNibnBZV1JlTkxaaHdvVWc4a19NT2xBUnNIMjVjTnNVM1RicnhfcnBHUHBvSGliX3pCRlFfM1FzVl9OWUp3eHJUcmMxaDFlQWZn?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE95cUlXM2x5VWxTU2c1eGE1aGRQVFhCeGNtR0hvbnllVmQ3cThUUWFXTEplRThWRGgtSExmMEVKNi1TZzhiMjRaQVJzZl94Yzlja0E2U0hB?oc=5",
-    "https://www.donga.com/news/Inter/article/all/20261224/135259860/1",
-    "https://www.donga.com/news/Society/article/all/20261224/135259856/1",
-    "https://www.donga.com/news/Inter/article/all/20261224/135259849/1",
-    "https://www.donga.com/news/Society/article/all/20261224/135259844/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907591&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907717&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907758&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907750&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4971,35 @@
     "https://www.donga.com/news/Society/article/all/20261224/135265024/2",
     "https://www.newsis.com/view/NISX20261224_0003923734",
     "https://www.hankyung.com/article/202612241570i",
-    "https://www.mk.co.kr/news/society/12241119"
+    "https://www.mk.co.kr/news/society/12241119",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16OXczdExKMnlleGJVNjhELWluYm5xQndIdEJQYTQ3OGJpM1pldzYzZU9GNzMtMU4zTDFwVDJXMUlUSUlYck9EYzMzZTlnUGVNX0FSbFB3WFdFSGZTdWhOUzB0Q0xHUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iMWtzUHZMemc4eDhHU1hzTEp6ZlNTMHRoS2NKMFlsM1dvQVYtdHBId1M0bGRvN01DY2tZYy1RWVkwWHhFSkptb3c3aEZRQ2I3RVlJMlRvSlJEdFBURS12NGtibGVva1lzMmZkUGJ3dzMwQ3U3akdzRTlB0gF6QVVfeXFMTjBZMF9hU2JUeUJWVlI0LXZ2SVI0Vmk0TnZZOXVPdW00QkhHU2pnSHppT1o3RUwyZVJzVnlCU0dQUUxzUjJSSkptQWtuOUU4Umw4dTc5RjVEN2pQTXNCeFBmZDlKeHd5b3NUV0h6WkRTQWZubm1fV0RGcFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByR1M2RU42QkxxT25JSjF1U1ZHYl9ueDNsMFprT29mUnlVVEhyVERxNnRTVmZmZU9TQm1PdnlJOU9LZXFGWThVYTlCSHFiWncxZ01QY3g2THFVbExnS2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jdC0waU5jMGVmMHZiVmZjMGNTQTl5cG1CTFZrdEUzRVZ6akxnNFZDZS1SYTVURk13LTEweEUwZWZxSGJTalduZkJjYlJVTnp1djREY0NDN3ZENzFQNUE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH202612242148067F3",
+    "https://www.yna.co.kr/view/AKR20261224173200030",
+    "https://www.yna.co.kr/view/AKR20261224162451109",
+    "https://www.yna.co.kr/view/AKR20261203196268007",
+    "https://www.yna.co.kr/view/AKR20261224173100007",
+    "https://www.yna.co.kr/view/AKR20261224173000001",
+    "https://www.chosun.com/national/regional/2026/12/24/TWF4UBGFEJCZZHBWXFFL5ZG4XE/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/24/G4ZGIMJQGMZWGZBXGY3WGYJTGQ/",
+    "https://www.chosun.com/sports/basketball/2026/12/24/U5YUE2BLEZAXFAOVNC4QCM4MQE/",
+    "https://www.chosun.com/sports/basketball/2026/12/24/MVSTOOBTMFRTQYRZG42DAM3BGE/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/24/MUZTMZDEMYYWEMZZGQ2WENRYG4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/24/BELCGF2POVE2XL2XKATBLBYWEI/",
+    "https://www.donga.com/news/Politics/article/all/20261224/135265040/2",
+    "https://www.donga.com/news/Economy/article/all/20261224/135265030/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907587&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261224_0003923807",
+    "https://www.newsis.com/view/NISX20261224_0003923805",
+    "https://www.newsis.com/view/NISX20261224_0003923800",
+    "https://www.newsis.com/view/NISX20261224_0003923798",
+    "https://www.newsis.com/view/NISX20261224_0003923795",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238230",
+    "https://www.hankyung.com/article/2026122494287",
+    "https://www.mk.co.kr/news/economy/12241894",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1VNWppang2YTdGSTNxVDVYRTVLazBLSkJ1bFFDb2g3YzJkSlUtelQyTlRmM3ZGMTV0ajQtbkduQ3czeTcxTHFZMnRKSVZ5UlI3c0c3VjBQTVV3YXJVeVVWUjB1dlVWdw?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "산업융합규제혁신내년엔병목조기진단등우선",
-    "41년만에대법원장탄핵안보고가결땐초유의직무정지",
     "초유의대법원장탄핵강행가결땐대법원장대행체제",
     "미국내일기준금리결정025p인상확률952kbs뉴스",
     "종부세양도세개편앞둔집주인들실거주는버티고은퇴자는매물내놓나",
@@ -9031,7 +9029,9 @@
     "남미덮친최악의엘니뇨산사태홍수에인명피해속출ytn",
     "페루폭우에60여명사망이웃나라브라질선가뭄",
     "중고등학생도27일국회앞탄핵규탄시위",
-    "출구못찾는민주당학생에겐손짓탄핵에는강경kbs뉴스"
+    "출구못찾는민주당학생에겐손짓탄핵에는강경kbs뉴스",
+    "이와중에설마아파트값더뛰겠어집값상승기대9개월만에최대폭하락",
+    "기름값다시동결최고가격제해제시물가괜찮나kbs뉴스"
   ],
   "opinion_date": "2026-12-24",
   "seen_opinion_links": [
@@ -9108,5 +9108,9 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmZtMUNvQUZxYVBKbTViSEhDc2dEa1JQSU5SUXhoQU1EakYzNWlKem1Zd1ZpSUYzM2dnLWdEaWphcEdZOVMzd3VpdWFmcWN1aFVkMS1R?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVzNVbVpybzB0TU5jckJaYzZHcVQ4Rm1OZElsVFhMTlVWY2EyZ3BsdUxFWFpVbUU5S0ZEQmlEMF9PaDBORjhRd29XazFtbi02cVR4eXh6NHM1bjF3V2VfT09SUFE3MjRtY0E?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "중앙일보 경제": {
+      "failing_since": "2026-12-24T13:00+00:00"
+    }
+  }
 }
