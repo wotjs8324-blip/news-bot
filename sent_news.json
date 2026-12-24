@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261224_0003922398",
-    "https://www.newsis.com/view/NISX20261224_0003922383",
-    "https://www.newsis.com/view/NISX20261217_0003913739",
-    "https://www.newsis.com/view/NISX20261224_0003922382",
-    "https://www.newsis.com/view/NISX20261224_0003922454",
-    "https://www.newsis.com/view/NISX20261224_0003922447",
-    "https://www.newsis.com/view/NISX20261224_0003922451",
-    "https://www.newsis.com/view/NISX20261224_0003922452",
-    "https://www.newsis.com/view/NISX20261224_0003922439",
-    "https://www.newsis.com/view/NISX20261224_0003922350",
-    "https://www.newsis.com/view/NISX20261224_0003922446",
-    "https://www.newsis.com/view/NISX20261224_0003922440",
     "https://www.newsis.com/view/NISX20261224_0003922216",
     "https://www.newsis.com/view/NISX20261224_0003922425",
     "https://www.newsis.com/view/NISX20261224_0003922246",
@@ -4999,7 +4987,19 @@
     "https://www.chosun.com/international/international_general/2026/12/25/RUXJ4N5RNBGMFODXNSAMRXHHFU/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41am1JQkVoVmlsaVFkY3FLekR1SFpvaENLbDdGOWRHTDdYVjZCeEl5YnR2cUgwdjBURnF1eWNOMl9vRHdMSDJaS2NidzNhQU5TaGpYN193?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PQl9LUVlMNURZdW9TUVRJbFFJbHhKY1FNVFNpaGFwTG1QYmhuX25sQmtQVkozdm9ZbS1mT25yV1gxSEFrbW1Lc3EwdkJCV3pBc2dVUjhB?oc=5",
-    "https://www.newsis.com/view/NISX20261224_0003923704"
+    "https://www.newsis.com/view/NISX20261224_0003923704",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9CMGpHamNSZWVjVWJNcWZUeVBHR09Xa0p6RElhVUt0NHAwaFhxWVFfOE5uSUZ0X2xUNGoyWTl0a1N4MkxEQkh1NUFvejhfSFd4ZnRWYkdrakRmMFlDRXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKUFhweVNGcEEwLU9va1BqRVNqY2hNRURhZnM4dlVCWHN5aFZYZ2xFSG0xeEtwS2RDMTctOGNfNS1YdUxYMjhhalBtZTNlVmFfSmx0eVl2Z2hsdlo1MGc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261225006100072",
+    "https://www.yna.co.kr/view/AKR20261225005600034",
+    "https://www.yna.co.kr/view/AKR20261225005500071",
+    "https://www.yna.co.kr/view/AKR20261225005900527",
+    "https://www.chosun.com/sports/world-baseball/2026/12/25/ME3WKZBRHAYWKN3BGVSDAZLDMQ/",
+    "https://www.chosun.com/economy/money/2026/12/25/2IKXCEAQL5HERKDC4M3WNCBHLI/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/25/OENQIXS3P5DPZB2C7HQKSHBOKM/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/MUX6JPSEOJGRROETUHF5MLX42U/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909380&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.chosun.com/international/us/2026/12/25/5HGOYXL24VDDNNQD4QUYZERHHY/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "국고채금리일제히하락3년물연3640",
     "빌라촌묶어중층아파트로도심블록형주택공급추진",
     "조작기소특검서울역근처빌딩에사무실21일현판식종합",
     "국고채금리하락fomc대기속한은직접매입등영향종합",
@@ -9031,7 +9030,8 @@
     "트럼프칩수출통제법안에서명거부권행사않을것",
     "트럼프대중국반도체수출통제강화법안에곧서명ytn",
     "에볼라확산민주콩고홍수로최소115명사망",
-    "남편은재판관아내는증인국회曺탄핵심판황당전략중앙일보"
+    "남편은재판관아내는증인국회曺탄핵심판황당전략중앙일보",
+    "트럼프반도체수출통제법안거부권행사안하고서명할것"
   ],
   "opinion_date": "2026-12-24",
   "seen_opinion_links": [
