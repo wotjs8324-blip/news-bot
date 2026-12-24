@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907932&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008906015&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12241943",
-    "https://www.mk.co.kr/news/economy/12241142",
-    "https://www.mk.co.kr/news/columnists/12241906",
     "https://www.newsis.com/view/NISX20261224_0003922263",
     "https://www.newsis.com/view/NISX20261224_0003922419",
     "https://www.newsis.com/view/NISX20261224_0003922402",
@@ -4999,7 +4994,12 @@
     "https://www.chosun.com/jp/sports-jp/2026/12/25/6NY4TH3WSZDL7MRGGNCUAFAIOY/",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/25/YSEDF7U745B5PMVXYZKBJKALUM/",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909306&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261224_0003923051"
+    "https://www.newsis.com/view/NISX20261224_0003923051",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8ya21RSXJOeXM0NWV1QlUzOEhiNEJvMW10OGVGV1J3MjlBSUN5RWpSVW42Y0VRV19tTjZGcnpvZm1ia3drZEljb283SkY2ZWdEWDE1U0dtbFByaGZvZ0E?oc=5",
+    "https://www.yna.co.kr/view/AKR20261225002200072",
+    "https://www.chosun.com/jp/sports-jp/2026/12/25/XUCYMJ3XXBDVPPAV2B2Z7CJLWQ/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZNTRDNjdrME81ZHQ2S3RIQUJNMHNPWDA5RWVqb0NZdWhXUWpEY0pSbDRVUHNJX05TUkZpV2RWVGNjd3djZkpSUkhNdUg3THBsYzBBSm9B?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5IOWJmRHhWejRkczludlF5RVE4cFRqRXpRN1JnT1dNZHQzTy1rMkxmenBsalhGLXg4dm0tTUMyLVhTYzVUc2JVYXNKUVZGYVEtaEppZUxB?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
