@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261224042900030",
-    "https://www.yna.co.kr/view/AKR20261224038300017",
-    "https://www.yna.co.kr/view/AKR20261224037300008",
-    "https://www.yna.co.kr/view/AKR20261224039151002",
-    "https://www.yna.co.kr/view/AKR20261224042600056",
-    "https://www.yna.co.kr/view/AKR20261224038100530",
-    "https://www.yna.co.kr/view/AKR20261224042300003",
-    "https://www.yna.co.kr/view/AKR20261224042400052",
-    "https://www.yna.co.kr/view/AKR20261224041900062",
-    "https://www.yna.co.kr/view/AKR20261224041600008",
-    "https://www.yna.co.kr/view/AKR20261224041800062",
-    "https://www.yna.co.kr/view/AKR20261224042200064",
     "https://www.yna.co.kr/view/AKR20261224039700001",
     "https://www.yna.co.kr/view/AKR20261224040900062",
     "https://www.yna.co.kr/view/AKR20261224039500065",
@@ -4999,7 +4987,19 @@
     "https://www.newsis.com/view/NISX20261225_0003923834",
     "https://www.hankyung.com/article/202612249670i",
     "https://www.hankyung.com/article/2026122495996",
-    "https://www.hankyung.com/article/202612249532H"
+    "https://www.hankyung.com/article/202612249532H",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WVHBOODlvTWNDOEl2TEQ3YUhrUmdnQmRXUzI2TnJrWTQ0X2FMeEExeEdYTzZyOWxQV0ttakQyRUEtVGZfOUg2X1JjOEcyN25QTHdmWkxPXzN2SVFJakE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE12cElwY0J6N0hDb0ZjVS1DckFqNjNrRThoYkN4cF9fVS12WTE5QnNKY2pUMzRVSW1zekg2dXV2UTJQb3B3SFpzR0NlaE03YURXazBDSW5JV1BQUHZ0U2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CV1VxR0JZb2lkR0ZUcmpLWkw4Zlk2QkR5REhqZkdJX0c1MF9uaVdUcG1zTDcta19lQ1hBd0JxcVFqakpQRS1EWnlha3FlMjNtdTFEVkJwQmg5dGtVS1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZQmU3ZG9zWWNyMjAtRXpVVHl5Q0NZM3ZjMXhnYVdtQmtHc0NMU0pxY3FiM2EtQ3dDajZuMXBUVTUwTk9GVTNrM0NRTDVoY3g4Z281ZHZkQjB2QzFvdnfSAWNBVV95cUxPUzhaS2Q3ejVtLTlaVUxvM1g0U293Vk9ZaVFEUk04MFNrMTZxdkRCN01WTzc5LWpaSDZ6M1oxQlBHTWRkZmstcDBRUldDWDR2alhELXlTTEZ4Y2lCTXZXUEl0VkE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261225040034Vzn",
+    "https://www.yna.co.kr/view/AKR20261224119800009",
+    "https://www.donga.com/news/Inter/article/all/20261225/135265458/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909317&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261224_0003923647",
+    "https://www.yna.co.kr/view/AKR20261225004400099",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909339&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtRVRwckJBRThYRG5odTNDSjZDRnFhcUF3ZUJGaG5NUVZVZWlCUXlaRm9KSnREYTE2SW5MR2F6ZUo3ME9CX2VFMkU4MkllcVRyTFZGQV9qMVVkRHlpLWc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,9 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "조희대대법원장탄핵소추안국회본회의보고野헌법살인항의종합",
-    "뉴욕증시반도체급락영향에코스피2하락출발mbc뉴스",
-    "일본북한탄도미사일가능성물체발사일본eez밖낙하",
     "오세훈민주당대법원장탄핵안철회해야국민이심판할것",
     "개혁신당이기인대법원장탄핵안국회보고에열흘만에단식중단",
     "국고채금리일제히하락3년물연3640",
@@ -9031,7 +9028,10 @@
     "아이젠코트죽이겠다이스라엘검찰신임총리협박범기소방침",
     "시리아다마스쿠스택시폭발3명사망7명부상ytn",
     "트럼프칩수출통제법안에거부권행사안하고서명할것",
-    "산타랠리기대감트럼프수출규제법안서명발언에반도체株발목"
+    "산타랠리기대감트럼프수출규제법안서명발언에반도체株발목",
+    "에볼라신음민주콩고수도에선홍수로115명사망",
+    "트럼프칩수출통제법안에서명거부권행사않을것",
+    "트럼프대중국반도체수출통제강화법안에곧서명ytn"
   ],
   "opinion_date": "2026-12-24",
   "seen_opinion_links": [
