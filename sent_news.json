@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261224_0003922359",
-    "https://www.newsis.com/view/NISX20261224_0003922404",
     "https://www.newsis.com/view/NISX20261224_0003922349",
     "https://www.newsis.com/view/NISX20261224_0003922368",
     "https://www.newsis.com/view/NISX20261223_0003921329",
@@ -4999,7 +4997,9 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jVDdLcUViRmxJMjV2emFSeWlpVEo0WVFpNzhJbzVEMkxFa2NWN2lUODFTT3o4eHJPUldYdzJWUzJ6NWd2RnBDUXpQcnU5QWdkWHIxTjE3VHRxb0k?oc=5",
     "https://www.yna.co.kr/view/AKR20261225003000099",
     "https://www.chosun.com/sports/world-football/2026/12/25/GJRDSYRRGFSTENZSGFQTQOLDGI/",
-    "https://www.donga.com/news/Society/article/all/20261225/135265436/1"
+    "https://www.donga.com/news/Society/article/all/20261225/135265436/1",
+    "https://www.newsis.com/view/NISX20261224_0003922449",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zR3dwNkhSZUZuWmJTa0JlYWpZZTNmbFJPS0FtOEZIU2lHakNNUFM3dDBrX3Jib043UE0zQW5SdkpNNHBmSlNTTzdIYkFueVhta0o4UDZnNEw1VlA0ZFE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "日방위성북한탄도미사일추정발사체발사",
     "조희대탄핵소추안국회본회의보고국힘필리버스터돌입",
     "오세훈민주당대법원장탄핵추진에건너지말아야할강건너",
     "조희대대법원장탄핵소추안국회본회의보고野헌법살인항의종합",
@@ -9031,7 +9030,8 @@
     "시리아수도다마스쿠스서차량폭발3명사망7명부상",
     "대학생들외침에답없이민주당탄핵질주",
     "여야조희대탄핵대치에예금자보호법지방세법등8개일몰법안연장불투명",
-    "아이젠코트죽이겠다이스라엘검찰신임총리협박범기소방침"
+    "아이젠코트죽이겠다이스라엘검찰신임총리협박범기소방침",
+    "시리아다마스쿠스택시폭발3명사망7명부상ytn"
   ],
   "opinion_date": "2026-12-24",
   "seen_opinion_links": [
@@ -9108,5 +9108,27 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmZtMUNvQUZxYVBKbTViSEhDc2dEa1JQSU5SUXhoQU1EakYzNWlKem1Zd1ZpSUYzM2dnLWdEaWphcEdZOVMzd3VpdWFmcWN1aFVkMS1R?oc=5",
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVzNVbVpybzB0TU5jckJaYzZHcVQ4Rm1OZElsVFhMTlVWY2EyZ3BsdUxFWFpVbUU5S0ZEQmlEMF9PaDBORjhRd29XazFtbi02cVR4eXh6NHM1bjF3V2VfT09SUFE3MjRtY0E?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "MBC": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-24T18:01+00:00"
+    }
+  }
 }
