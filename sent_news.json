@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261224_0003923609",
-    "https://www.newsis.com/view/NISX20261224_0003923601",
-    "https://www.newsis.com/view/NISX20261224_0003923608",
-    "https://www.newsis.com/view/NISX20261224_0003923547",
-    "https://www.newsis.com/view/NISX20261224_0003923615",
-    "https://www.newsis.com/view/NISX20261224_0003923529",
-    "https://www.newsis.com/view/NISX20261224_0003923587",
-    "https://www.newsis.com/view/NISX20261224_0003923591",
-    "https://www.newsis.com/view/NISX20261224_0003923603",
     "https://www.newsis.com/view/NISX20261224_0003923536",
     "https://www.newsis.com/view/NISX20261224_0003923597",
     "https://www.newsis.com/view/NISX20261224_0003923577",
@@ -4999,7 +4990,16 @@
     "https://www.hankyung.com/article/202612240727i",
     "https://www.hankyung.com/article/202612240605i",
     "https://www.newsis.com/view/NISX20261224_0003922436",
-    "https://www.hankyung.com/article/202612241082i"
+    "https://www.hankyung.com/article/202612241082i",
+    "https://www.yna.co.kr/view/AKR20261226006500056",
+    "https://www.chosun.com/national/weekend/2026/12/26/U5F2WO45VRFZJPX2PCKZV5343M/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/26/GI4DKZLFGRRTSZRVGVTGENZZGI/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/26/FMUKETMI3VBH7EIQPZ2KZJDSGE/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/26/MBNJTYOWERFLTCKXAIVTL4KSEE/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjODZDYkJZQm5rWnJSTE96N1BOVFk1bDM0aVdwSmpWT2JfZDdoWm5Gb1FWTnFRX0lueWVkZEEwNVZqanZGUDBYaEdFc1RWWW14YjA0UGJB?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910086&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910128&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.mk.co.kr/news/economy/12242457"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9109,9 +9109,5 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVzNVbVpybzB0TU5jckJaYzZHcVQ4Rm1OZElsVFhMTlVWY2EyZ3BsdUxFWFpVbUU5S0ZEQmlEMF9PaDBORjhRd29XazFtbi02cVR4eXh6NHM1bjF3V2VfT09SUFE3MjRtY0E?oc=5",
     "https://www.hankyung.com/article/2026122524441"
   ],
-  "feed_health": {
-    "중앙일보": {
-      "failing_since": "2026-12-25T21:15+00:00"
-    }
-  }
+  "feed_health": {}
 }
