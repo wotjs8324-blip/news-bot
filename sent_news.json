@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.mk.co.kr/news/society/12242421",
-    "https://www.mk.co.kr/news/society/12242417",
-    "https://www.mk.co.kr/news/society/12242415",
-    "https://www.newsis.com/view/NISX20261224_0003923580",
     "https://www.newsis.com/view/NISX20261224_0003923586",
     "https://www.newsis.com/view/NISX20261224_0003923572",
     "https://www.newsis.com/view/NISX20261224_0003923585",
@@ -4999,7 +4995,11 @@
     "https://www.newsis.com/view/NISX20261225_0003924087",
     "https://www.newsis.com/view/NISX20261225_0003924063",
     "https://www.mk.co.kr/news/business/12242913",
-    "https://www.mk.co.kr/news/world/12242904"
+    "https://www.mk.co.kr/news/world/12242904",
+    "https://www.chosun.com/international/international_general/2026/12/26/F2MYZJ56FZDHRHQVGWSZLCGHMY/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/26/HQIYR35KYFDY3N77ROQQMSYJJI/",
+    "https://www.newsis.com/view/NISX20261224_0003923559",
+    "https://www.newsis.com/view/NISX20261226_0003924162"
   ],
   "initialized_feeds": [
     "조선일보",
