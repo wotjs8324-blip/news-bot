@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/science/2026/12/24/MEYWCZBZMI2DEZLGMNTGEMJYGE/",
-    "https://www.chosun.com/economy/industry-company/2026/12/24/MRRDGMRUGMYDIYJSGMZGKODGGU/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MEQ3N2VfT1FwTnRYa20xSU1kc3E0Q3pHVndUb0RPMDFGY3ZjOWN4T1dLUERoVVhNZ0RlSFpuRWNTUTluS3FNbnhiOEtUcHJVVmlmT1l3?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA5UmZtMUNvQUZxYVBKbTViSEhDc2dEa1JQSU5SUXhoQU1EakYzNWlKem1Zd1ZpSUYzM2dnLWdEaWphcEdZOVMzd3VpdWFmcWN1aFVkMS1R?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYQlQ4REVkRnZEb0Y2SWlMLWNNbTNOcnVvVzRKS2NQLUgxQkNMUEtIX2tnYi1CemdpUFphaVBhNXpQS2lMakQzNjBUWS1yWVNpak16ZEJR?oc=5",
     "https://www.donga.com/news/Economy/article/all/20261224/135263046/1",
     "https://www.donga.com/news/Politics/article/all/20261224/135262872/1",
@@ -4999,7 +4995,11 @@
     "https://www.newsis.com/view/NISX20261226_0003924163",
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9FV005MEFudDV3RV9fWU16dkliNUdlY09oMklyQ3ZkMzhramNNS2ZhVEExaTRuWkM2dlVjR2V3S1ZlM1NrdHJZcVlNNEIwaUpTa3VZMU1zalZLdERiYTBkc2xONHJFZlRXT1hGb1d1Yw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfUnV6cDNZR2M3cUNjUG1iZlkySnk3bUZMVEliQ0stSk5iajJZQzdQMmdGSE1kNldQejlvem5xUmt3YkIwRWVadlNqdVBsTVV1WEwyY3NVREpxZUVWLWFhcmFmNVFjQQ?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910109&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910109&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910116&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910115&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910112&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910111&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9110,12 +9110,6 @@
     "https://www.hankyung.com/article/2026122524441"
   ],
   "feed_health": {
-    "YTN": {
-      "failing_since": "2026-12-25T18:45+00:00"
-    },
-    "중앙일보 경제": {
-      "failing_since": "2026-12-25T18:45+00:00"
-    },
     "한국경제 경제": {
       "failing_since": "2026-12-25T18:45+00:00"
     },
@@ -9127,6 +9121,9 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-25T18:45+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-25T19:01+00:00"
     }
   }
 }
