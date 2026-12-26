@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tck1uaGlERVB4SlE1Q3p1LWJCRlVfRmMxRXNWLV92VEFhbndkRUFnNVVscjAzeUtSOF8xbmwyMVNjMlY5b2dfNDB1NEdIclBSMDNfXzdILXdNdzZNV2pDVFZxRnBwNm5RY2VDMUhHUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE1WUVp3TkRVUGk0eTJrc3kwRFdFM0h3aXFRZFdNNXpMMXIxclZZSmNkTTBIUG5IUU9SSGJuOVJaSGl4c1BwaHpXelNnYjRlSVY2dmpJUnphbDliNFJOVVowWnFubkd6ckFNUkpfdnNuWQ?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225111535qi1",
-    "https://www.yna.co.kr/view/AKR20261225025700004",
-    "https://www.yna.co.kr/view/AKR20261225025500089",
-    "https://www.yna.co.kr/view/AKR20261225028500527",
-    "https://www.yna.co.kr/view/AKR20261225028200005",
-    "https://www.yna.co.kr/view/AKR20261225023500004",
-    "https://www.yna.co.kr/view/AKR20261225023600004",
     "https://www.yna.co.kr/view/AKR20261225023800004",
     "https://www.yna.co.kr/view/AKR20261225024100004",
     "https://www.yna.co.kr/view/AKR20261225020900009",
@@ -4999,7 +4990,16 @@
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE54OHlEZDVkUXM1QmsxZnVKRUZUbmdVR2FkZFJtbDRUZklnZ3FoNHd3WWhIOG1ZS2VLMHFoczBsaFdvejJrTUxmNFI4c1RCTDZBZF9odV9EMGMza204WHktMEJWX1R4QQ?oc=5",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910725&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261227_0003924524",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910723&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910723&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910729&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261226_0003924488",
+    "https://www.newsis.com/view/NISX20261226_0003924469",
+    "https://www.newsis.com/view/NISX20261226_0003924411",
+    "https://www.newsis.com/view/NISX20261226_0003924412",
+    "https://www.newsis.com/view/NISX20261224_0003923413",
+    "https://www.newsis.com/view/NISX20261221_0003917143",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910727&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910730&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "예상범위안의매파fed금리인상에도뉴욕증시안도한이유",
     "fed만장일치로금리인상내년추가인상예고",
     "북한단거리탄도미사일발사보도안해",
     "장동혁대법원장탄핵사법테러이자탄핵내란기각반나절이면충분",
@@ -9031,7 +9030,8 @@
     "슈퍼엘니뇨에남미폭우피해속출에콰도르서17명사망",
     "디지스트학생총회서대법원장탄핵소추규탄결의안가결",
     "브라질서성탄절노인요양시설화재14명사망",
-    "美기업들가격인상에거리낌없어져연준물가잡기새복병"
+    "美기업들가격인상에거리낌없어져연준물가잡기새복병",
+    "미기업들가격인상에거리낌없어져연준물가잡기새복병"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
@@ -9110,5 +9110,15 @@
     "https://www.hankyung.com/article/2026122524441",
     "https://www.hankyung.com/article/2026122523681"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "YTN": {
+      "failing_since": "2026-12-26T20:00+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-26T20:00+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-26T20:00+00:00"
+    }
+  }
 }
