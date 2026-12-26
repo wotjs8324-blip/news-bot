@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225110853Shh",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225110135JgN",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261225110018NDV",
-    "https://www.yna.co.kr/view/AKR20261225027500527",
     "https://www.yna.co.kr/view/AKR20261225027400527",
     "https://www.yna.co.kr/view/AKR20261225026800527",
     "https://www.yna.co.kr/view/AKR20261225027300527",
@@ -4999,7 +4995,11 @@
     "https://www.yna.co.kr/view/AKR20261227002000005",
     "https://www.yna.co.kr/view/AKR20261227002100071",
     "https://www.chosun.com/jp/sports-jp/2026/12/27/S2X4SLYSJRFBNOVM4NDZJOOOPA/",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238259"
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238259",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RFMxeldURm5ITWhlZV9qSy1id1pGeTBmemZ3OGZrRk1aNjFwR05aLS1mYng0VWhKT2JTUjJCelBBZzJfbDlPNkRoRDNJVjVzZUd0bnJ2Tm1iTTg?oc=5",
+    "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/",
+    "https://www.newsis.com/view/NISX20261224_0003923049",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNzdzb0ozRWR5ZlpCU2MzSWlFTUlxelRlRkV3LTJpMXdPS2c4eXltOGt6YVJGMEgzdEI5WXg5NTB2X1RWZDFlSHY0OVpjVVhoM0N1eS1hdkdfMlVuY3c?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "금리올린fed의장의시장달래기코스피3대급등출발",
     "미기준금리인상에도반도체주반등오늘증시는ytn",
     "유승민李대통령대법원장탄핵과행안부장관후보자엔입꾹닫",
     "알몸사진징계日판사까지소환민주당꺼낸조희대탄핵근거중앙일보",
@@ -9031,7 +9030,8 @@
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망ytn",
     "성탄절참변브라질요양원화재로최소14명사망",
     "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스",
-    "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스"
+    "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스",
+    "브라질요양원화재로최소14명사망성탄절참변ytn"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
