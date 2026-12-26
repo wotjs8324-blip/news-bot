@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBYZWFOb05Tam1pTzdaN1JNNllOTDh1djZvVzRkcWludEIyMHdYM082NUVsaUg5UnFrYkNjcDVrMGhySnFBQkVNUl9nSVFubEZxTHVKNmMzc3VYNDRWWEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE44WVc4SVl4WHdDZGs4djh4QTlSVXlEVThjZkU1LXFHVktBM3VTd2ljdUo1clVkN240d0gzM0pDQmUzR1ROaGdQZmZnRWhSRmJuRWY2cUhoYmRMS0J4T1E?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1iN2trblM0eXJscHdxQ29EVjVuN3pGS1pCc0VDY3p6SEt5U21jYnQzYWRRQVZmOFA4bzMwZlJwc0RyOUlJT3RJNExhUjhlZG96Smk4VlYzZkdUSmxEUUE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91MjJQVzNBVlU1cWZnaEJkME1tbk52eFktQ0pJRHNfOThaRGhGMVpBM29tVVlrTGpKSk9sbHVNN1VqNnFrajlYUDdyNGRsN18ySnRGenBqOVV5ZEdEVnc?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261225111440IUK",
-    "https://www.yonhapnewstv.co.kr/news/AKR202612251112590Cc",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225110957ysg",
     "https://www.yonhapnewstv.co.kr/news/MYH20261225110853Shh",
     "https://www.yonhapnewstv.co.kr/news/MYH20261225110135JgN",
     "https://www.yonhapnewstv.co.kr/news/AKR20261225110018NDV",
@@ -4999,7 +4992,14 @@
     "https://news.google.com/rss/articles/CBMib0FVX3lxTE9sOXhuc0lYZ0REVkxIT3pGb21JR3YzTlNBcEx4Wk5KWEpsVWRGUFkwVDFPRllnVjhndmZXRlgwRXpGWXpUbi1reUVLZEd6ZlB6R3dOV2FKd2ZZdTdyMC1jblNYa3FPaGhMVjh3WHlrUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5zQTItQkxxOWRkaWFaWHdMYnlRVVpGVGpTcGtvRng1aDhZOExzWDk4Y09nbEJCQlkxTVNkaDNScWU1eXRMOTJTQnpJZ08tMlpjNEYzR0ZvbHV6VVBHaWc?oc=5",
     "https://www.chosun.com/jp/sports-jp/2026/12/27/65XMGHPGSNHWPEKZ7VJ46OPJPQ/",
-    "https://www.newsis.com/view/NISX20261227_0003924518"
+    "https://www.newsis.com/view/NISX20261227_0003924518",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRUVh3ZmpDaFRJMlNIMHFkX2oxaXV2Q1pKS1kyT2F1TDdGR3EteDZfa2JjOXN3LWRuTmpGa19UZ2dsSEhSbHZBdXRMSU5feVRQOFdCWFJZbjBSYlE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvT2dxLUdWblpSeXdZTmJnSUlKSW9sNEhlSEVhME9aRHZDbzN1SDc1aFJiZ1NHdVNrT3A2VzFDQ3FRWkx3cXJvYXNBejdRX2NoOWJoU0lhdTdyREYtWnc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUTlDMmVhcEQ5VjNxN2xPeXNvbTZ2cG95RV8xcC1WNGlSbnZnWkQtQi05NkVsUThoSVI0SVMwTlZoeWhMZTBtcW5Ja2J1VUVjTHlCVDVKZGw0eW9odnc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227002000005",
+    "https://www.yna.co.kr/view/AKR20261227002100071",
+    "https://www.chosun.com/jp/sports-jp/2026/12/27/S2X4SLYSJRFBNOVM4NDZJOOOPA/",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238259"
   ],
   "initialized_feeds": [
     "조선일보",
