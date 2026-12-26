@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/music/2026/12/25/GU4DINTEGBSTOMRYGQYTQNDDMY/",
-    "https://www.chosun.com/sports/world-baseball/2026/12/25/GY3TQOBQHE4DMNLCMVTGCNLCGU/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/25/HE4TCZJXMVSDINRSMIYTCZJRGY/",
-    "https://www.chosun.com/sports/world-football/2026/12/25/MVSTMOJRMEYDKMTFHBRDGMRQMI/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/25/HAYGKYZRMZSGIYTBGYZWENZQGA/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/25/XYWIVXNRVJA25GXCP2CM3U7JXU/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/O6UQUBYQ75AJZDFW57N5BW3RR4/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/25/TMYCVEQ2IJH55AU5JMITVZINQM/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/25/3UX5F7MJDBBQBJ6WMRE7OXKKTA/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1MaEJ3MzNWTVhrbE0zRU9hRmt2N3ZnQjZYd2ppc19uLURTM2lVRERnRmxGSzVfSWNmRFFXdlpiVXMxcG8zeHBKN01pT1I4WEU5YXBZRVpB?oc=5",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909604&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909609&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20261225_0003923940",
     "https://www.newsis.com/view/NISX20261225_0003923943",
     "https://www.newsis.com/view/NISX20261225_0003923938",
     "https://www.hankyung.com/article/202612251946i",
@@ -4999,7 +4986,20 @@
     "https://www.chosun.com/jp/culture-life-jp/2026/12/27/VBOJUI4R35GUHBFE5M34OK5TBY/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xSmJYTnVuQnNTZWJiRlJFNlROX0VtRmxaQUR1NDhJa283OXp3N1oxd3FBODhvWkE2NGxSM3l5OHh4cVJHQld2bHZOR1BlX29uQ01ZTUp3?oc=5",
     "https://www.hankyung.com/article/2026122519137",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261227012729mXV"
+    "https://www.yonhapnewstv.co.kr/news/AKR20261227012729mXV",
+    "https://www.yna.co.kr/view/AKR20261227001700527",
+    "https://www.yna.co.kr/view/AKR20261227001600527",
+    "https://www.yna.co.kr/view/AKR20261227001300098",
+    "https://www.chosun.com/sports/volleyball/2026/12/27/MQ4GMNBUME4DSMDEMMZDEMTDGA/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/MYYTKNJQGBRDCMZSMMZTOM3GGU/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/GVRDOOJXMFQWGZBUMIYTAM3CGM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/27/7ZNS4UDXMBEJNMZ5KKS535NGB4/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/27/HNZTNDVIYJEE7NEIWQGIBZCLOA/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/27/OHVQ3SYUWJFD3CLPXACEDDZHYM/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/27/O3BJ4DA7LJC6RGKHPPP5L7IGXI/",
+    "https://www.newsis.com/view/NISX20261227_0003924519",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261227014432lsx",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqeEloV2dlSVQ2M0YtY042eEVaQWRjQlB2dGRtWkdDb0M4MURtRFhxeHl6UFlmS3FLSmcyX2Z4SGVtNVY5aFhLSGlQOW45TjRCclNvZDBkMVdNVjd6SjIwcVdraHMtQQ?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "코스피3안팎오르며5400대안착시도코스닥도2대상승",
-    "코스피31상승5424출발코스닥도23",
     "중국올해자동차수출첫1천만대돌파지난해보다49급증",
     "금리올린fed의장의시장달래기코스피3대급등출발",
     "미기준금리인상에도반도체주반등오늘증시는ytn",
@@ -9031,7 +9029,9 @@
     "속보동국대학생총회대법원장탄핵소추규탄안가결ytn",
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망",
     "동국대학생총회대법원장탄핵소추규탄안가결ytn",
-    "엘니뇨폭우강타한에콰도르산사태로최소17명사망ytn"
+    "엘니뇨폭우강타한에콰도르산사태로최소17명사망ytn",
+    "성탄절참변브라질요양원화재로최소14명사망",
+    "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
@@ -9110,5 +9110,21 @@
     "https://www.hankyung.com/article/2026122524441",
     "https://www.hankyung.com/article/2026122523681"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-26T16:45+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-26T16:45+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-26T16:45+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-26T16:45+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-26T16:45+00:00"
+    }
+  }
 }
