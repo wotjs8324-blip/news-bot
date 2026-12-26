@@ -1,14 +1,5 @@
 {
   "seen_links": [
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225133942JcT",
-    "https://www.yonhapnewstv.co.kr/news/MYH202612251338123Y7",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261225133454yjr",
-    "https://www.yna.co.kr/view/AKR20261225034600065",
-    "https://www.yna.co.kr/view/AKR20261225034300060",
-    "https://www.chosun.com/sports/world-baseball/2026/12/25/GRRWMMJQHBTDEYTCMJQTQNBTHA/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/25/MY3DEOJTGYYTGZBTMVQWENRSMY/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/25/26D2TPSUEBESBCMNBEERLLNTNQ/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/25/XJHAZTY6IVHHJKUJ6UB4MCZ7IA/",
     "https://www.chosun.com/jp/economy-jp/2026/12/25/Q4XXRYKPPVH4XHUYN6KMTKANM4/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/25/NX5G4UT4G5DR7KPH7BN2GIJKSA/",
     "https://www.chosun.com/jp/international-jp/2026/12/25/Z63VDBWX6NB6RHNAAAS44XQPKE/",
@@ -4999,7 +4990,16 @@
     "https://www.newsis.com/view/NISX20261227_0003924544",
     "https://www.newsis.com/view/NISX20261227_0003924536",
     "https://www.newsis.com/view/NISX20261227_0003924534",
-    "https://www.newsis.com/view/NISX20261224_0003923121"
+    "https://www.newsis.com/view/NISX20261224_0003923121",
+    "https://www.yna.co.kr/view/AKR20261227007700054",
+    "https://www.yna.co.kr/view/AKR20261227007300504",
+    "https://www.yna.co.kr/view/AKR20261227002151071",
+    "https://www.yna.co.kr/view/AKR20261227007500007",
+    "https://www.chosun.com/jp/economy-jp/2026/12/27/FBEAE2EAJFCZZOLZI5NR2VOTUI/",
+    "https://www.chosun.com/economy/industry-company/2026/12/27/GQ4WCOBYGQZDCNBRGVSGCN3GMI/",
+    "https://www.mk.co.kr/news/economy/12242780",
+    "https://www.newsis.com/view/NISX20261227_0003924541",
+    "https://www.mk.co.kr/news/stock/12242782"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9125,6 +9125,24 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-26T22:45+00:00"
+    },
+    "KBS": {
+      "failing_since": "2026-12-26T22:52+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-26T22:52+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-26T22:52+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-26T22:52+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-26T22:52+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-26T22:52+00:00"
     }
   }
 }
