@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261225_0003923943",
-    "https://www.newsis.com/view/NISX20261225_0003923938",
-    "https://www.hankyung.com/article/202612251946i",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BX1E4T0ZwcTduanNuQU9WR1ZOZkhkY2pudk9pUkdtSURZYjhfUjdGc01pWHlzX1JPQ3BsT0JHTUhwa3RhRUxyM2NndmdBQllMNkQxbXRjbnduNWJNQzZEOGk4T1EyUC10MUVRTlFYSQ?oc=5",
-    "https://www.yna.co.kr/view/AKR20261225026100005",
-    "https://www.yna.co.kr/view/AKR20261225025200009",
-    "https://www.chosun.com/economy/stock-finance/2026/12/25/QIUQ56YOPZCR7KCQDKN6PENXIM/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/25/GI3GIMJUHE2TCOLDGQ2WCYJXMQ/",
-    "https://www.chosun.com/economy/economy_general/2026/12/25/GI3GEOLDGA4GGNLDMUYDSNZWME/",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909610&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20261225_0003923865",
     "https://www.newsis.com/view/NISX20261224_0003923069",
     "https://www.newsis.com/view/NISX20261224_0003923360",
@@ -4999,7 +4989,17 @@
     "https://www.chosun.com/jp/sports-jp/2026/12/27/O3BJ4DA7LJC6RGKHPPP5L7IGXI/",
     "https://www.newsis.com/view/NISX20261227_0003924519",
     "https://www.yonhapnewstv.co.kr/news/AKR20261227014432lsx",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqeEloV2dlSVQ2M0YtY042eEVaQWRjQlB2dGRtWkdDb0M4MURtRFhxeHl6UFlmS3FLSmcyX2Z4SGVtNVY5aFhLSGlQOW45TjRCclNvZDBkMVdNVjd6SjIwcVdraHMtQQ?oc=5"
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqeEloV2dlSVQ2M0YtY042eEVaQWRjQlB2dGRtWkdDb0M4MURtRFhxeHl6UFlmS3FLSmcyX2Z4SGVtNVY5aFhLSGlQOW45TjRCclNvZDBkMVdNVjd6SjIwcVdraHMtQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WenhmYTB5alIzN2NRTmVYcVVxMTNsMFNXTlVTWkVJXzlnYUEwZnFIWVBPUl9aZHFRYldWVUxHT1BrbVpocXdIYno5cFNVYlV3UWQ1Zjh1MkNJXzRDVVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfN21DYjY2bTJFYUlWLWhqMDhhd0U5R09fU1RzWDZmT1NfcXYtRGpNN0p4azhNRTBOZVVrVDhzODhzYnBRSzYtMlloQVpnTWh2RVNtQVotUm80UkJ3aFHSAWNBVV95cUxQTVlyY0YtWGppSGZlNGNRQ3k3SG9uaEwza3plVWI1cGpuUHIyZkFmMTNfWEZTNEZvc3dhbjQ4eHdwSzgtbXRsYXNCYjNBNTl1WWcyVTJNQXE2QXlRQ2ZoTGpDVkk?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80MmFCVldqdmhZdWxhek5Cb3drS3pQLWtTUVJPY3N4cVhKNTc0SEg0TFkzNERnWW1NRV9md0UwaEY4a3AwV0N3cDdRalRiN2ptLUZaV2JlUE9PZms1X3fSAWNBVV95cUxNdVNHLXdYSXVNdDl1bE1xXzgwU212Y0FjcVl1UENrUDh0R0lNYUF0QjJXNDFXenJWdFIzejBXUGVQNHVFQm13UUoxOHRqMFNmMXlsbzZjSUxRSXRVeTVvVGxPQjA?oc=5",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/4II5DSMQIJGSVEBWJKUCJ2WX6I/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/RWQXBDU53VERBCSZIB5IZYMWV4/",
+    "https://www.newsis.com/view/NISX20261227_0003924521",
+    "https://www.newsis.com/view/NISX20261224_0003923128",
+    "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mOHREb0ZaSW90SF9vTm15UjlJbHR3LVR5SDdFdm1UWkVZaFBLaEVwWUxSTXZUUktnMjVhZVk0LUtwbkhFVUhqalg4bkRTdEZZREdSMkRydlNyVmgwV1ZObXlwQVlVdl9VNWVzNEN1MS01MVVaV1E?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227001400087",
+    "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUNEZHbUYxa0R2LVNjSkloOW04LWpKWXgwWXJlVUl3eUY5YllwNjltZ1hEYmhxUzBQLU42dE1RMmVYcHVkQVUxUlBCOUtVd2NfRXlOMDVkV0JTQ3RfRXN5X0hrQmZRTXY5Nnl3UXBR?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "중국올해자동차수출첫1천만대돌파지난해보다49급증",
     "금리올린fed의장의시장달래기코스피3대급등출발",
     "미기준금리인상에도반도체주반등오늘증시는ytn",
     "유승민李대통령대법원장탄핵과행안부장관후보자엔입꾹닫",
@@ -9031,7 +9030,8 @@
     "동국대학생총회대법원장탄핵소추규탄안가결ytn",
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망ytn",
     "성탄절참변브라질요양원화재로최소14명사망",
-    "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스"
+    "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스",
+    "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
@@ -9110,21 +9110,5 @@
     "https://www.hankyung.com/article/2026122524441",
     "https://www.hankyung.com/article/2026122523681"
   ],
-  "feed_health": {
-    "동아일보": {
-      "failing_since": "2026-12-26T16:45+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2026-12-26T16:45+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2026-12-26T16:45+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2026-12-26T16:45+00:00"
-    },
-    "한국경제 정치": {
-      "failing_since": "2026-12-26T16:45+00:00"
-    }
-  }
+  "feed_health": {}
 }
