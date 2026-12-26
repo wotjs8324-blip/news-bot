@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261225_0003923901",
-    "https://www.newsis.com/view/NISX20261224_0003923232",
-    "https://www.hankyung.com/article/202612241216i",
-    "https://www.mk.co.kr/news/stock/12241249",
-    "https://www.mk.co.kr/news/stock/12241246",
-    "https://www.newsis.com/view/NISX20261225_0003923945",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sZWRvNmFSUHIxZTloWGZQbjFyQmMtLXc0VzloSDM2MUtHcUp1UDhrZExVSDhoaEQtYWdHWFRlc3V6LTc3TzJEb1Vvd3lobmphQ2UzSE9ONnJOcnFCTmozUEx0Y3p2Zw?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEOWVXb2NyZlk0TzllS2dnYjd5VWM0NlQ2eDB1cHo2OWV3eWpwQUhpUzlHZ2NIcEo5QVFlZklxQjV2cTJBUy1VS3ZfUlFiUGJVb3lESDVyX09CUmhiRkdpN1JUMlJwUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTE02VUF0UWNRZGRKUFQtcmpzVzFKTTNpZC1qd0ZQbFROaXkxVV9yRlNjTnN2cXJVYzFvUlJPWGgyQmRDY1otQ2N6VkRHdFNUZXZzMWZCWFdXQkRRaUVYUDFCZ1lqenZZZw?oc=5",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnbDZVMU5pdmlMd1l5M1ZNNDVEUzZLR2g2YlVaS2NrMUc4YmV1MDdVWTZHQlEzeTRua3ZkSTJMRXBwTDNabjZZVjIzcnI4S1R3MGVmeE1jSWZoc2daZGc?oc=5",
     "https://www.yna.co.kr/view/AKR20261227002900527",
     "https://www.newsis.com/view/NISX20261227_0003924523",
-    "https://www.yna.co.kr/view/AKR20261227002700072"
+    "https://www.yna.co.kr/view/AKR20261227002700072",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE03Mml1aXhXMTlxOXlRb04wNzhORmlHRmNXSmMyUFlMSldRVHQwZExIYml4WUk4OVZOVmFGWjV2VDd4X2ZxUHRBQldBMGlVTnI1TUw4WG90NkVBLUxDTWc?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227002800075",
+    "https://www.yna.co.kr/view/AKR20261227003000087",
+    "https://www.chosun.com/sports/baseball/2026/12/27/GQ4WCYLGHFRDMMZZME4DONTCMU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910720&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910718&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
