@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/25/7NBLTFNNLND3DB4GP42IVUN2JQ/",
-    "https://www.chosun.com/jp/international-jp/2026/12/25/QLQHRRZCGRBEBJXEXHIMMVP54Q/",
-    "https://www.donga.com/news/Culture/article/all/20261224/135253558/2",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909619&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909613&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909611&plink=RSSLINK&cooper=RSSREADER",
@@ -4999,7 +4996,10 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Qb2hlS2xQbGNKMFYxcEgwZTZpdFQ4RTVfS2ZzVjF4dms0N1RaYTlleUtKWkVtZkVQdmxiUF9lQ2FCemc4OWVjRW1rcjFieDdaWWNFRDJ2ZWppeF9wOFE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1OVTBCWFdKekYxenNhenVZeHB4bHViNkxTTzBpbWdwQTBNLTZCbVZBc2tnNkY2RjRtNVdFMVRQZ1V1Q1ZicnFsVXBEbnZfRDNCZXhGcDFldGs2ZS1PY3c?oc=5",
     "https://www.chosun.com/sports/basketball/2026/12/27/MU2TGMZSMYYTAMRSMI3DQODCME/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZmlGbUdXZzJka3RBaFM1XzdWM0RuejZhdDVqYzNUd3hvWnZiMUx3dVd0d0QxOTlRa0Rod09FczZJdmZQb1BOY0lSa09MWHdEbVRfUFRn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBnZmlGbUdXZzJka3RBaFM1XzdWM0RuejZhdDVqYzNUd3hvWnZiMUx3dVd0d0QxOTlRa0Rod09FczZJdmZQb1BOY0lSa09MWHdEbVRfUFRn?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261227035756lbk",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wY1hXMXA2dXF4WWRKOFRxeTJ1QzJ2cEVKajVDUUFHOEI0WmdhUTEzSTZmUk51T0dxSWJEdmJlbHlOcTVJRk5MZ0ZKSW9jRm1uUDRUMU1n?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227002600053"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "유승민李대통령대법원장탄핵과행안부장관후보자엔입꾹닫",
     "알몸사진징계日판사까지소환민주당꺼낸조희대탄핵근거중앙일보",
     "美연준내년2회추가인상시사증권가1월연속인상vs동결전망분분",
     "예상범위안의매파fed금리인상에도뉴욕증시안도한이유",
@@ -9031,7 +9030,8 @@
     "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스",
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스",
     "브라질요양원화재로최소14명사망성탄절참변ytn",
-    "슈퍼엘니뇨에남미폭우피해속출에콰도르서17명사망"
+    "슈퍼엘니뇨에남미폭우피해속출에콰도르서17명사망",
+    "디지스트학생총회서대법원장탄핵소추규탄결의안가결"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
