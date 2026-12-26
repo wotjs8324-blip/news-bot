@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261225027400527",
-    "https://www.yna.co.kr/view/AKR20261225026800527",
-    "https://www.yna.co.kr/view/AKR20261225027300527",
-    "https://www.yna.co.kr/view/AKR20261225027100527",
-    "https://www.yna.co.kr/view/AKR20261225027200527",
-    "https://www.yna.co.kr/view/AKR20261225027000527",
     "https://www.yna.co.kr/view/AKR20261225026900527",
     "https://www.yna.co.kr/view/AKR20261225026700527",
     "https://www.yna.co.kr/view/AKR20261225026600527",
@@ -4999,7 +4993,13 @@
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RFMxeldURm5ITWhlZV9qSy1id1pGeTBmemZ3OGZrRk1aNjFwR05aLS1mYng0VWhKT2JTUjJCelBBZzJfbDlPNkRoRDNJVjVzZUd0bnJ2Tm1iTTg?oc=5",
     "https://www.chosun.com/sports/world-football/2026/12/27/MQ2DSZTGHA2DOODFHEYDAYZXMY/",
     "https://www.newsis.com/view/NISX20261224_0003923049",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNzdzb0ozRWR5ZlpCU2MzSWlFTUlxelRlRkV3LTJpMXdPS2c4eXltOGt6YVJGMEgzdEI5WXg5NTB2X1RWZDFlSHY0OVpjVVhoM0N1eS1hdkdfMlVuY3c?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qNzdzb0ozRWR5ZlpCU2MzSWlFTUlxelRlRkV3LTJpMXdPS2c4eXltOGt6YVJGMEgzdEI5WXg5NTB2X1RWZDFlSHY0OVpjVVhoM0N1eS1hdkdfMlVuY3c?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyMzM5TkFTbU14VTYxOGNsdnBUcjNXdHd0bXVtdktYb3FZOF9KMWZlWFdnb3AxYldtdWtMT2gyUF9wUERsMEowV2lROHRnS01WSkg4MFhrQWdCemt1bU52a3dneHFIUXppSFM2ZllzYw?oc=5",
+    "https://www.chosun.com/national/2026/12/27/HOTNSVH5AFC4PN7WMNFVZDMXCE/",
+    "https://www.chosun.com/culture-life/book/2026/12/27/AWOO5MG47BFORN6RXUP3K5K5CA/",
+    "https://www.chosun.com/national/people/2026/12/27/HK4BGHMDHNCFRBNWBRNPBZY64U/",
+    "https://www.chosun.com/politics/politics_general/2026/12/27/D3LN5L36OVF7TGAULDT2UGMXBU/",
+    "https://www.chosun.com/culture-life/music_concert/2026/12/27/QLIRQLBPPZDTZOPTU2T42Y6HEI/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9110,5 +9110,18 @@
     "https://www.hankyung.com/article/2026122524441",
     "https://www.hankyung.com/article/2026122523681"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "한국경제 경제": {
+      "failing_since": "2026-12-26T18:15+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-26T18:15+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-26T18:15+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-26T18:15+00:00"
+    }
+  }
 }
