@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/25/PE5BW5VIARAXPMZHVWMWKWTQLI/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/25/LEOQG33OLBG45MLMUJ3MDEEF4M/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/J3F7YAI5G5BSZKLGHW7HC2FGBY/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/25/6FS5XIE3AFBMJL4IA62OISU2WU/",
-    "https://www.chosun.com/jp/international-jp/2026/12/25/ANDO4H2DXJF7NBKA43GX77CDKQ/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/DJN4KF2BMBHZVJE3E34JY46SLM/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/DP5K7ZUH2FA7FBO4RSF47EZG4M/",
-    "https://www.chosun.com/jp/special-jp/2026/12/25/XVBQUAMVLZBV3AH5OMUW7PKKJ4/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/SHIC4TPRZJDZFCF4IQZFVAS4XY/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/HIBWJY65IFFJVIVJC4Y2DPBIWA/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/KKI72GCDWNAURMA3UHEESAFWJQ/",
-    "https://www.chosun.com/jp/economy-jp/2026/12/25/KH6DUQQ5GRGAFKE25S2SRNDQBA/",
-    "https://www.chosun.com/jp/politics-national-jp/2026/12/25/A6TLC43WBNELPPE47KBVQ7POYM/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/25/BCDYTZUZQNF7PCVJWN3B426QII/",
     "https://www.chosun.com/jp/economy-jp/2026/12/25/UNF236XFMJCBNJYKQFU7CXTREQ/",
     "https://www.chosun.com/jp/culture-life-jp/2026/12/25/QKLGIN6CNZDNDPEXXADB3ZXHIU/",
@@ -4999,7 +4986,20 @@
     "https://www.newsis.com/view/NISX20261226_0003924378",
     "https://www.chosun.com/politics/assembly/2026/12/26/P5BED3EXXRHZHGDF6GOGHJGRTQ/",
     "https://www.yna.co.kr/view/AKR20261226041100001",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZ0VTcmVKQWlIUVVEZUpURWk2RF9vZzRyUmEyVUlUc0lEb3NkbGc0STI3WENiamkwWjR4OEE4eTZCRExOZ2l1dVlVSEdZZlV6OFBwN25WeVMzbGpBZFE?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwZ0VTcmVKQWlIUVVEZUpURWk2RF9vZzRyUmEyVUlUc0lEb3NkbGc0STI3WENiamkwWjR4OEE4eTZCRExOZ2l1dVlVSEdZZlV6OFBwN25WeVMzbGpBZFE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBtYm5wb2xZOWFieGVwZVlFaFNlSHB5ejhCZV9xMHZuc2tNWUU1aVdnY005LXEtcG5QWUZkMzVySVpfQnd3bVI4a1lxX3owZVNMLVAxLW5BdF9lNV9HekE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE02M2U1LV9ETkx5aE1KbXRBMmpRTjVNRTRCLVA0cWc3S3paS0FNVGlJS0VSTy1vR09qbERKTExqNWY5YUpBbmhOOE5UY3ZZMk01V0NDanNUQnRENjFrQ2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hdlRaOENhZ3I0a3RHektwekdjRmFabExzdG9NSUlwZ1NsSVhqYVVPenhicHVNWW1MWkVMMFk5akNCcnhVWnZ1UTFvXzhNQXdTWUpUOHJtbmxmeFJtS2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmZFUyTzhSOG9UZDVZY0YzU25QR2RuNmtpRS10UVBrLVlaZktaN2lic0I0LXl6UkxqR3o5SkliLUdXUEo4dktPMzBJVXJDN1p4QmN5MVNlWkpBbDdrRkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZclNtbTN0cHFUa1BObnhDRldIM2tnODJOU3dmTVFqVnBLdHFNb0ZpOV8xSUNva3ZjdkE0Tk10Zmc2ZlVFX1ktU2dqeFpJa3JhTW5JQWJJaktySmNWTWfSAWNBVV95cUxNMkcweGxVOURVZzR4X2lVMnFRMG1UZEU3ajJMbWJxd05QcldVbldEMXE5R3MtWUNCcGk2bHEwSUQ4eFA4d1dONkpLRTBOby1jOU9JYVdtaC02bFk4ZzdVcUpfR0E?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBHSEtJaXhkRWxIaWtQdXNpUHR0RVgza09aRldHMGxUMWVIUWRoYjNPR2JiTGlVTl9JcEVPVTBneng5amJ6U2xQd0NZcDZvMmlkdUhkcHFCZDh4bzBmQkHSAWNBVV95cUxQdzRjR3F0WDI0eGs4SU95TU1sa19tZ3pDYmtPbG5oUFdjSW1WMXB0WXBBeGlBY09WV09PbFdCTzJwZmlzbndDZWVoNng5UkFVUUFXYS1RQkpzVTJJQnNoVmlmbFE?oc=5",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910475&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261226_0003924332",
+    "https://www.newsis.com/view/NISX20261226_0003924406",
+    "https://www.newsis.com/view/NISX20261226_0003924391",
+    "https://www.hankyung.com/article/202612176794i",
+    "https://www.newsis.com/view/NISX20261226_0003924407",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261226165723QpR"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "워시트럼프금리인하압박이메일나는안받아",
-    "미국금리또올려한미금리차1p한은도내년추가인상하나",
     "트럼프연준美경제강하다고죽이려한다금리인상맹비난",
     "탄핵안통과즉시조희대직무정지헌법재판소판단기준은",
     "워시물가여전히높아인플레상황악화했다보진않아종합",
@@ -9031,7 +9029,9 @@
     "국회탄핵소추단찾아가는대학생시국대화추진ytn",
     "한동훈李대통령이탄핵취소말해야이리가면끌려내려올것",
     "韓李대통령이탄핵취소말해야이리가면끌려내려올것",
-    "코스피외인비중4월이후최저반도체투심영향ytn"
+    "코스피외인비중4월이후최저반도체투심영향ytn",
+    "한동훈이대통령끌려내려오기싫으면탄핵취소하라",
+    "탄핵역풍에흔들리는여야출구는어디에"
   ],
   "opinion_date": "2026-12-25",
   "seen_opinion_links": [
@@ -9109,5 +9109,9 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE1CVzNVbVpybzB0TU5jckJaYzZHcVQ4Rm1OZElsVFhMTlVWY2EyZ3BsdUxFWFpVbUU5S0ZEQmlEMF9PaDBORjhRd29XazFtbi02cVR4eXh6NHM1bjF3V2VfT09SUFE3MjRtY0E?oc=5",
     "https://www.hankyung.com/article/2026122524441"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-26T08:00+00:00"
+    }
+  }
 }
