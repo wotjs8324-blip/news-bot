@@ -1,7 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261225_0003923947",
-    "https://www.newsis.com/view/NISX20261225_0003923932",
     "https://www.newsis.com/view/NISX20261225_0003923901",
     "https://www.newsis.com/view/NISX20261224_0003923232",
     "https://www.hankyung.com/article/202612241216i",
@@ -4999,7 +4997,9 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zSVdBSEpoZnkzV1hPakhJLVRnb2FFbXZ6dG9nLU1vYkI0OFJJN1F4ZmtkNGxMLVVQV3hDRTdlbzNSNGNZN000c0prTFVpYU9WZkpsWG1Rb0JsM2FZWVE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00WFl5ZlVEWlVRMEFYcG5vN3ZkbW5SV3ZOS0Q1YkFMYUMzbHMzWDBVX2JfNkZKRDd2anAyZ2dtMklVOHRVSDQtV0d1VjVZZ3RDaFlaTloxWmV3NGtoYnc?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnbDZVMU5pdmlMd1l5M1ZNNDVEUzZLR2g2YlVaS2NrMUc4YmV1MDdVWTZHQlEzeTRua3ZkSTJMRXBwTDNabjZZVjIzcnI4S1R3MGVmeE1jSWZoc2daZGc?oc=5",
-    "https://www.yna.co.kr/view/AKR20261227002900527"
+    "https://www.yna.co.kr/view/AKR20261227002900527",
+    "https://www.newsis.com/view/NISX20261227_0003924523",
+    "https://www.yna.co.kr/view/AKR20261227002700072"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "알몸사진징계日판사까지소환민주당꺼낸조희대탄핵근거중앙일보",
-    "美연준내년2회추가인상시사증권가1월연속인상vs동결전망분분",
     "예상범위안의매파fed금리인상에도뉴욕증시안도한이유",
     "fed만장일치로금리인상내년추가인상예고",
     "북한단거리탄도미사일발사보도안해",
@@ -9031,7 +9029,9 @@
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스",
     "브라질요양원화재로최소14명사망성탄절참변ytn",
     "슈퍼엘니뇨에남미폭우피해속출에콰도르서17명사망",
-    "디지스트학생총회서대법원장탄핵소추규탄결의안가결"
+    "디지스트학생총회서대법원장탄핵소추규탄결의안가결",
+    "브라질서성탄절노인요양시설화재14명사망",
+    "美기업들가격인상에거리낌없어져연준물가잡기새복병"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
@@ -9110,5 +9110,21 @@
     "https://www.hankyung.com/article/2026122524441",
     "https://www.hankyung.com/article/2026122523681"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "동아일보": {
+      "failing_since": "2026-12-26T19:15+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-26T19:15+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-26T19:15+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-26T19:15+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-26T19:15+00:00"
+    }
+  }
 }
