@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909141&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909140&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909139&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909138&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909137&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907645&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907644&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12241839",
-    "https://www.mk.co.kr/news/society/12242658",
-    "https://www.newsis.com/view/NISX20261224_0003923792",
-    "https://www.newsis.com/view/NISX20261224_0003923788",
-    "https://www.newsis.com/view/NISX20261224_0003923793",
-    "https://www.newsis.com/view/NISX20261224_0003923791",
-    "https://www.newsis.com/view/NISX20261224_0003923733",
-    "https://www.newsis.com/view/NISX20261224_0003923779",
-    "https://www.newsis.com/view/NISX20261224_0003923786",
     "https://www.newsis.com/view/NISX20261224_0003923787",
     "https://www.mk.co.kr/news/realestate/12241853",
     "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wTm1aY2poLWJianFQN1dwYzNnZ3IzbEZITWhWcGs5WWpEYUdzd2otLUJpWTFPclJHZHFPcmFvQXF1MG1Wd2hhZGtKbGFLd180Qm5aYTVLTXRWMlk?oc=5",
@@ -4999,7 +4983,23 @@
     "https://www.newsis.com/view/NISX20261226_0003924310",
     "https://www.hankyung.com/article/2026122630477",
     "https://www.hankyung.com/article/2026122630287",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TU95QlhORUFLdnZVU2hVT09hcmNaQWpFQk5yUWpNaTh1LVlQZnlnbXItdm1PdmVRNGN1THluTjdxRjhVUFlWcjI5WWZ6c05VWnNHYnZn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TU95QlhORUFLdnZVU2hVT09hcmNaQWpFQk5yUWpNaTh1LVlQZnlnbXItdm1PdmVRNGN1THluTjdxRjhVUFlWcjI5WWZ6c05VWnNHYnZn?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBWOS1jQVVlUk1vMmdkXzhLT3N0TUh5N0oweDRqMHBSaENqRXQ4UmNmYzBBeXBoQklGQllfRjFueDZabjZ6ekR6Z3FKYXNQUi0tZHZiUzFUWWFxb21iODY2UWQxZk9MQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE44bi1BUHJQY3VsdlhrT3VpQlEwMjNtcW1FYWZLZV8xY2NmekpZc0VoSXY0QmJtMXlXcENmVXJnWm01MkdGbnJrYUFmeFZQNXh3TEt1RHd3TGZtX0hmSVJ6dTFHdnd1Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0yUXdwazJNSUF5cTZCTnZuTE5rN1FZNW40WlpDNFdfMWluSGN2Y0RGS2ZCaU45YnR4MHdQdmxLYVI4bmZKc0lLQlFEaklIRkgtbloyVGswOHh4M1hOVmc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1WUxaV3ZYVGdIcTdiZmlkVDUxQkRtQXM0SXFqNGtXS1E5LW1DNm0wSmUwbHVJUk9FbGJDZjRIWjVsRnZ0OE9TNjg5U08yUjdwVnhXRmhvYjRjUmp2Znc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261226125516JTL",
+    "https://www.yonhapnewstv.co.kr/news/MYH202612261252077jM",
+    "https://www.yonhapnewstv.co.kr/news/MYH20261226125021DGX",
+    "https://www.yna.co.kr/view/AKR20261226032300062",
+    "https://www.yna.co.kr/view/AKR20261226032100053",
+    "https://www.chosun.com/jp/economy-jp/2026/12/26/BTKDFRUROZCPVDON4EZQSNB6LE/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FdGluTFRLaDRhRVFVbUZKX085V193NFVUeURBaC1HRk1XU3QtYnBmUHhGN1c1YW05bUVmVGxmeks5LXN2d3N6eDhSanNHMUFBMTdfUElB?oc=5",
+    "https://www.donga.com/news/Society/article/all/20261226/135269046/2",
+    "https://www.mk.co.kr/news/society/12243156",
+    "https://www.newsis.com/view/NISX20261226_0003924320",
+    "https://www.newsis.com/view/NISX20261226_0003924289",
+    "https://www.hankyung.com/article/202612240831i"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "뉴욕증시연준금리인상에혼조마감다우001",
     "특검서무혐의나왔는데한덕수선고회피안해서위법",
     "美연준트럼프압박에도기준금리또인상",
     "당대표이후가장잘한일조희대탄핵양부남법률위원단장칭찬한김민석채널a",
@@ -9031,7 +9030,8 @@
     "코스피외국인비중37지난8개월만에최저ytn",
     "與박주민조희대탄핵각하기각될일없을것탄핵형사처벌아닌징계",
     "브라질노인요양시설서화재사망13명부상7명",
-    "금리23회인상전망최고4갈수도중앙일보"
+    "금리23회인상전망최고4갈수도중앙일보",
+    "외신이본올한해대한한국ai열풍속코스피는반년새43하락"
   ],
   "opinion_date": "2026-12-25",
   "seen_opinion_links": [
