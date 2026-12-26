@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261225026900527",
-    "https://www.yna.co.kr/view/AKR20261225026700527",
-    "https://www.yna.co.kr/view/AKR20261225026600527",
-    "https://www.yna.co.kr/view/AKR20261225026500527",
     "https://www.yna.co.kr/view/AKR20261225026400527",
     "https://www.yna.co.kr/view/AKR20261225026200005",
     "https://www.yna.co.kr/view/AKR20261225024451060",
@@ -4999,7 +4995,11 @@
     "https://www.chosun.com/culture-life/book/2026/12/27/AWOO5MG47BFORN6RXUP3K5K5CA/",
     "https://www.chosun.com/national/people/2026/12/27/HK4BGHMDHNCFRBNWBRNPBZY64U/",
     "https://www.chosun.com/politics/politics_general/2026/12/27/D3LN5L36OVF7TGAULDT2UGMXBU/",
-    "https://www.chosun.com/culture-life/music_concert/2026/12/27/QLIRQLBPPZDTZOPTU2T42Y6HEI/"
+    "https://www.chosun.com/culture-life/music_concert/2026/12/27/QLIRQLBPPZDTZOPTU2T42Y6HEI/",
+    "https://www.yna.co.kr/view/AKR20261227001800009",
+    "https://www.yna.co.kr/view/AKR20261227002300527",
+    "https://www.yna.co.kr/view/AKR20261227002200527",
+    "https://www.newsis.com/view/NISX20261227_0003924520"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "미기준금리인상에도반도체주반등오늘증시는ytn",
     "유승민李대통령대법원장탄핵과행안부장관후보자엔입꾹닫",
     "알몸사진징계日판사까지소환민주당꺼낸조희대탄핵근거중앙일보",
     "美연준내년2회추가인상시사증권가1월연속인상vs동결전망분분",
@@ -9031,7 +9030,8 @@
     "성탄절참변브라질요양원화재로최소14명사망",
     "동국대학생총회대법원장탄핵소추규탄안가결찬성975kbs뉴스",
     "엘니뇨폭우강타한에콰도르산사태로최소17명사망kbs뉴스",
-    "브라질요양원화재로최소14명사망성탄절참변ytn"
+    "브라질요양원화재로최소14명사망성탄절참변ytn",
+    "슈퍼엘니뇨에남미폭우피해속출에콰도르서17명사망"
   ],
   "opinion_date": "2026-12-26",
   "seen_opinion_links": [
@@ -9122,6 +9122,27 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-26T18:15+00:00"
+    },
+    "KBS": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-26T18:31+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-26T18:31+00:00"
     }
   }
 }
