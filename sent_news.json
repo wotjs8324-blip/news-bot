@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237850",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5237831",
-    "https://www.hankyung.com/article/2026122413461",
-    "https://www.hankyung.com/article/2026122629577",
-    "https://www.chosun.com/politics/assembly/2026/12/26/LLDFZFACQRDVJJZW3UZTQ34U5I/",
-    "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0NlhXT3Z0NWJDNHloalpzU2xZSmVCWHZPeGNnbG5OTVhVeVktRFAwenl1TmxET2pDU3VNak1rSldTV0pvYklzZFdweHM4NUlxM053TEJzLXVxbGRuRjFONmpaU3IxYVEtZUNfU1o0Z2ZfSmYyT2xtTkJR0gF6QVVfeXFMTVE2elRraktRVEthQ09NSkhDXzFuUFlJcHlYMElYVGdYbEktclE1NzdHRTQ5bmt4V3NLbmFLYkEzTE5yME9lak0tX2trd3BDakxfaHBZY0g4MXpkOVYzVm5vWlptcGszTmNrbzlGbGlMTVFpWGVoWWxUREE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9feXlvUHZmTTNqam1iSDVEd1pVOXJhOE51TWpocnJiTDNJdmFUc0Ywd1Jha3JaQUtPN19WRTdCOXlCLVpkTzhoUXdqSXNjNGNVZFpqcU1TUjRiRm1zVEE?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vbl9GUjZQTlpWS0VQaVBvc1IySmlSSlpYOVNxLUxmMzFIRmNFLVp2bE9pVktCYWpvQm1rRHB3RnFBU28wQ1E3NzJIbjhoWk9aakFRcTFOdjZmMHFkZ2c?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226102249ZY0",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226102027boX",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226101835N3Q",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226101802vdg",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226101617jpb",
     "https://www.yna.co.kr/view/AKR20261226021100005",
     "https://www.yna.co.kr/view/AKR20261226022300009",
     "https://www.yna.co.kr/view/AKR20261226022400009",
@@ -4999,7 +4986,20 @@
     "https://www.newsis.com/view/NISX20261227_0003925008",
     "https://www.donga.com/news/Society/article/all/20261227/135273416/1",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9OcXVBQjdoNnJrOWNiQk4tajJoZnVHMXVjRGotRG1tVHQxVjl0c19lQWRqTmlGQW1FUU1RWU95Yk5BbHo1NnVtZTNWR3F2blNLTXZuc0RNWW9VTFZwUHc?oc=5",
-    "https://www.yna.co.kr/view/AKR20261227061851053"
+    "https://www.yna.co.kr/view/AKR20261227061851053",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9QaDl2VGRJZ3k5YW9KNUE0am1McmlXVlhlS2FKZENJV2ItSmJoMC1iQjlHa2kwLXdxZVRtbkZJMHJVeVdoQkNaNlFNY1VUM1ZycDdtblZjbUNyRGZLLXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5Cck9iazFma19tMkttYjZJTmpsei1uOS1GNGt3QzBxZFM1Ukc1c29TX3dkZUJBWkcyT0IwUUZ4bk9aNlQzc3Y1dVkwRWFKdV9NUTBqZlUzQnZCX3FCcVJ6Sy1WONIBY0FVX3lxTE5Cck9iazFma19tMkttYjZJTmpsei1uOS1GNGt3QzBxZFM1Ukc1c29TX3dkZUJBWkcyT0IwUUZ4bk9aNlQzc3Y1dVkwRWFKdV9NUTBqZlUzQnZCX3FCcVJ6Sy1WOA?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227063200108",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/GE3WKMBYGZTDOOJVGY3TKMJXGI/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/TFELRE7JIFBGXHHUWZV56IPM2A/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/DVZOQOCAGZBVDARXHFBCDOUUEI/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911551&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911548&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261227_0003925012",
+    "https://www.donga.com/news/Society/article/all/20261227/135273431/1",
+    "https://www.newsis.com/view/NISX20261227_0003925011",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBfWTlCM0JncnhEcER3bVBUa25BRWg3MHhOb21Bd0NheXlmYzJfclU1bmJ4TEp0WjJzNTJKWXFUZG9PN0FqUlIzV19sWERhVFhRQTlPb2phUGpxbUdWVGc?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IU05nQURiZXcwczVvU0R6LTBHUDU0MWhjM0FJd05DTkEtaHJ4RlEtekdvQzFUbXZvQnk4U1N0bWtrZFhrSU5FWHRaZFAtN0FLZXN1SXlZdnZUdG84bjdBdzBHUdIBY0FVX3lxTE5IU05nQURiZXcwczVvU0R6LTBHUDU0MWhjM0FJd05DTkEtaHJ4RlEtekdvQzFUbXZvQnk4U1N0bWtrZFhrSU5FWHRaZFAtN0FLZXN1SXlZdnZUdG84bjdBdzBHUQ?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,10 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "尹탄핵국회측대리인도조희대대법원장탄핵반대",
-    "코스피2대상승지속기관매수세확대",
-    "이형일美금리인상전망에부합변동성대비",
-    "k9자주포나토소프트웨어탑재청신호수출경쟁력강화",
     "서울아파트값005낙폭키우며2주째하락",
     "한준호사퇴의향질문에청문회열심히임하겠다",
     "미연준기준금리025p인상내년인상2회전망kbs뉴스",
@@ -9031,7 +9027,11 @@
     "국민의힘탄핵반대여론전도주도권다툼kbs뉴스",
     "17분만에정족수충족한동대도대법원장탄핵규탄가결933",
     "속보동아대학생총회에서대법원장탄핵소추규탄결의안가결ytn",
-    "한동대학생총회서대법원장탄핵소추규탄결의안가결종합"
+    "한동대학생총회서대법원장탄핵소추규탄결의안가결종합",
+    "동아대학생총회조희대탄핵소추규탄결의가결1695명992찬성",
+    "한동대도曺탄핵소추규탄가결찬성률933",
+    "속보고려대세종캠학생총회대법원장탄핵소추규탄결의안가결ytn",
+    "동국대탄핵규탄975가결탄핵은도구아니다채널a"
   ],
   "opinion_date": "2026-12-27",
   "seen_opinion_links": [
