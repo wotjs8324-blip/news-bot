@@ -1,18 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/national/incident/2026/12/26/TS6DXVYUBZAAPHTIGLZ3TUPYAE/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/26/JIYDZDEACZG4HMIKZ2YPBRQBC4/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/26/TH7Z3S4WEBGH3K6BUFI7FQ7YIM/",
-    "https://www.donga.com/news/Culture/article/all/20261226/135268801/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910284&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910280&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910276&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12243121",
-    "https://www.newsis.com/view/NISX20261226_0003924228",
-    "https://www.newsis.com/view/NISX20261226_0003924217",
-    "https://www.newsis.com/view/NISX20261226_0003924232",
-    "https://www.newsis.com/view/NISX20261226_0003924226",
-    "https://www.newsis.com/view/NISX20261226_0003924221",
     "https://www.hankyung.com/article/202612252257i",
     "https://www.hankyung.com/article/202612252526i",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1QVp0bGd5R0xfc2pVUDBmaElwQ3R3S2xVNGRyLW82OXJrUUNrYTNLMVF1M2lZNDBobmhCWWw4RHdfWjl2anJ3TEgyUmRMVUNPUjItMlJwLTM1LTJRQnJzNEo2UkNFUQ?oc=5",
@@ -4999,7 +4986,20 @@
     "https://www.newsis.com/view/NISX20261227_0003924985",
     "https://www.hankyung.com/article/2026122742841",
     "https://www.mk.co.kr/news/realestate/12243111",
-    "https://www.mk.co.kr/news/economy/12243112"
+    "https://www.mk.co.kr/news/economy/12243112",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BUlpEYVFWVjhhTGptYWliSmJGcVg2RU9KSHpGSTdmbHpHLTZVVTBPSFY3aXF6YlJ4eG9QellyOEhHSEV5RWdfaktBaERiaGlhUGhjYW9OZ2hOZXhGaW02a2FEaVduQQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1TQmI4cEw0UzBXYXhZUUM2aXhPV3lGRzBCM2dHbFh6Smp2U200RjRTejJFQUszdnJRZDFmb1dtQ3JXSFRnb0xNMzBleWJUZW9xanV2cUdBR3BHeGNYWVE?oc=5",
+    "https://www.yna.co.kr/view/AKR20261227055951083",
+    "https://www.yna.co.kr/view/AKR20261227061500527",
+    "https://www.chosun.com/economy/economy_general/2026/12/27/MUZTMNRWGI3TSZBVMFQWCZRXMI/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/GJSWINBUMEYTGZDEMRRTAODDGY/",
+    "https://www.chosun.com/national/national_general/2026/12/27/ZI7EV3OBONBS7CEZQF7HWON23Y/",
+    "https://www.chosun.com/sports/world-football/2026/12/27/GZRWCNZQGVSTINRUGY3DEMTCGY/",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/GE4WKYTFGIZDMYTCGY3DMZTDG4/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/IAULL52PCNEXXCONJ2GT6MYMIE/",
+    "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
+    "https://www.donga.com/news/Entertainment/article/all/20261227/135273346/1",
+    "https://www.newsis.com/view/NISX20261227_0003924986"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "부산시의회국민의힘대법원장탄핵안철회하라",
     "한준호행안부장관지명한대통령뜻있을거라생각",
     "전자금융온투업해킹47건60억원탈취금융당국경찰신고전계좌동결24시간무료보안관제지원",
     "gdp증가율47년만에최고국민살림은되레팍팍해져",
@@ -9031,7 +9030,8 @@
     "네팔산악지대서헬기추락수력발전소공사장직원등4명사망",
     "세계집값최장기간하락세16분기연속전년동월대비떨어져",
     "헌재조희대탄핵모레첫재판내일재판관회의",
-    "이번주헌법재판소탄핵심판본격화교복입은중고생들학생총회언제까지이어질까"
+    "이번주헌법재판소탄핵심판본격화교복입은중고생들학생총회언제까지이어질까",
+    "與이언주한은이전강제할수없어자율적으로결정할수있도록해야"
   ],
   "opinion_date": "2026-12-27",
   "seen_opinion_links": [
