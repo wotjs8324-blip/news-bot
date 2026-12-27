@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/202612241589i",
-    "https://www.mk.co.kr/news/stock/12241829",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MQ1psZkQtaHNYbkpqWTRzeVZSYmctbWRJSFktNEpPYkNrM043RDluNGo0SWtsYjJnNFdWUjNzWlQ4UHhBNVFZdW1rS09FblNwMzlGQlRyZkdBaHFlOGRLZVFMeW1FLVRmb01VQTRvbw?oc=5",
-    "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxbXR2UGMtckktLW11SER0aEhROVM0NHN3V1Qwai1JaWRKYkZrVDZUaFdfdVE2bEd4VGYtY3dCYlpVTWNQNGVIcnh2M2pvaE4yZjJpUEJNWlp3MDFvcnRFNDRZWHNtVHFMQkF5MGxGY0w0Q0VzaHfSAXZBVV95cUxNemxOQUEyNlhQMGd0V0dtOFdOMXc0c0Y0M1NGOEFpVWUzSEtPaUhRdVRIYXRnenVscGdKSnB4R05faXNzZEpET2NGVkgtRVdsdm5tcDdUcHNleGVsYkxBOW04Tm1wcF9sb29EUkdWS2xTMGdxWGpR?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9DbDRSUnlSMlJ0a2pVamphLUE3NHJNV1NVdnlMS3RONi1IakdKcUQ2U2dwcXpyTnhxN2t1MFNyM2NmbVRNY1RwYkVlYUZFcEZBSnZTdzVPU2FxSVJEUmc?oc=5",
     "https://www.yna.co.kr/view/AKR20261226031400009",
     "https://www.yna.co.kr/view/AKR20261226031700063",
     "https://www.chosun.com/jp/economy-jp/2026/12/26/B2L5QKFGZJA3DNUBYGFS2FE4DQ/",
@@ -4999,7 +4994,12 @@
     "https://www.yonhapnewstv.co.kr/news/AKR20261228021154a5J",
     "https://www.yna.co.kr/view/AKR20261228001200527",
     "https://www.yna.co.kr/view/AKR20261227060051108",
-    "https://www.chosun.com/jp/sports-jp/2026/12/28/6WTQCKLBWBEK7EWKVUOONAYGVY/"
+    "https://www.chosun.com/jp/sports-jp/2026/12/28/6WTQCKLBWBEK7EWKVUOONAYGVY/",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE95aVVtV1hLVnJlUjVOYVRXRGxZanZzSGkxOHdQakRHa1ktRDFSbl96SGRhY1Etc1psR3l6ZTVNUkJJR1kwMmtlTnhsUm4yX29sTnZDNWIyNlFmcUhoZjJLcUV0Q0prZmdNbnhJWHNPVQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ZaWFZXzJYTnhvOEZmaGhidTZ0R2pQMmJlSmxmWnBJMkhMRGoxOXdZUjJYdDRSWTB6SXg5RzlPVFlfcHFqLUFxSmZQQ0RjUmJpSlpPOGpLU0F2NFNVeVHSAWNBVV95cUxOMHJ0RTF2TDhHb254Tmx0ZkRwQmE2b0luZnFoRWRIa3FuTUJBX25tbzhqYVp5Q2ptb0xqZmkxRERjdnQ3aU1JOV9PYjJyMGhtNXhlSnhBNjZmaEVnWDJacHd3NDQ?oc=5",
+    "https://www.chosun.com/jp/international-jp/2026/12/28/7BYURBEPFZBAJDORMVKAR6F53E/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McUxoX1ZDb2FPdmdycGllaWZqWnBGYUVpZkZ5Z25pMmoxYmw5NkRpYmx5RTZqN1pQVHlCUktaX2hxWTVwWGkzUjV5WGdZUEl4UmxMS1pR?oc=5",
+    "https://www.newsis.com/view/NISX20261228_0003925040"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "신한은행필리핀특급센터케이시델라로사영입亞쿼터로골밑강화한다12월말합류목표",
     "미국금리025p인상연준의장트럼프와소통즐거워ytn",
     "李대통령17일韓페루정상회담靑방산협력강화",
     "美금리인상에단기채주목4개월만기에年377",
@@ -9031,7 +9030,8 @@
     "교통대학생총회서대법원장탄핵소추규탄결의가결반대0표",
     "한국교통대학생총회충북권첫曺탄핵규탄가결찬성946종합",
     "18일자a5면韓페루정상회담방산조선자원협력기사에서외",
-    "카메룬서프랑스래퍼공연에관객몰려압사사고21명사망종합"
+    "카메룬서프랑스래퍼공연에관객몰려압사사고21명사망종합",
+    "프랑스래퍼공연앞두고카메룬서압사사고21명사망"
   ],
   "opinion_date": "2026-12-27",
   "seen_opinion_links": [
