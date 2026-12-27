@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/economy-jp/2026/12/26/B2L5QKFGZJA3DNUBYGFS2FE4DQ/",
-    "https://www.newsis.com/view/NISX20261226_0003924316",
-    "https://www.newsis.com/view/NISX20261226_0003924314",
-    "https://www.newsis.com/view/NISX20261226_0003924315",
     "https://www.newsis.com/view/NISX20261226_0003924237",
     "https://www.newsis.com/view/NISX20261226_0003924291",
     "https://www.newsis.com/view/NISX20261226_0003924310",
@@ -4999,7 +4995,11 @@
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9McUxoX1ZDb2FPdmdycGllaWZqWnBGYUVpZkZ5Z25pMmoxYmw5NkRpYmx5RTZqN1pQVHlCUktaX2hxWTVwWGkzUjV5WGdZUEl4UmxMS1pR?oc=5",
     "https://www.newsis.com/view/NISX20261228_0003925040",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxbXR2UGMtckktLW11SER0aEhROVM0NHN3V1Qwai1JaWRKYkZrVDZUaFdfdVE2bEd4VGYtY3dCYlpVTWNQNGVIcnh2M2pvaE4yZjJpUEJNWlp3MDFvcnRFNDRZWHNtVHFMQkF5MGxGY0w0Q0VzaHfSAXZBVV95cUxNemxOQUEyNlhQMGd0V0dtOFdOMXc0c0Y0M1NGOEFpVWUzSEtPaUhRdVRIYXRnenVscGdKSnB4R05faXNzZEpET2NGVkgtRVdsdm5tcDdUcHNleGVsYkxBOW04Tm1wcF9sb29EUkdWS2xTMGdxWGpR?oc=5",
-    "https://www.donga.com/news/Inter/article/all/20261228/135273715/1"
+    "https://www.donga.com/news/Inter/article/all/20261228/135273715/1",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjY2hmTUxuNGhNalhkT01wUkdfdnJTME8yT1NNNTRDTEhUdjAwUldLS0RNTWxpSjJnTmotU24zR3N3V2hLcnFpeU11UmdTMWw5ZUhZN2V4M3lpLW82X1E?oc=5",
+    "https://www.yna.co.kr/view/AKR20261228001600085",
+    "https://www.yna.co.kr/view/AKR20261228001400527",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xV1hYY3JXcG1oNWI2Nm5BMV9fbnFUNDloamptczRpVzJCZWNwTkNMTExvMnJzb2F3VHJIYlFkQjRpbUJMVzVlSm1acDVBazdqYy1hakxn?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "미국금리025p인상연준의장트럼프와소통즐거워ytn",
     "李대통령17일韓페루정상회담靑방산협력강화",
     "美금리인상에단기채주목4개월만기에年377",
     "조희대탄핵소추가결시직무정지대행체제임박ytn",
@@ -9031,7 +9030,8 @@
     "한국교통대학생총회충북권첫曺탄핵규탄가결찬성946종합",
     "18일자a5면韓페루정상회담방산조선자원협력기사에서외",
     "카메룬서프랑스래퍼공연에관객몰려압사사고21명사망종합",
-    "프랑스래퍼공연앞두고카메룬서압사사고21명사망"
+    "프랑스래퍼공연앞두고카메룬서압사사고21명사망",
+    "국회측탄핵대리인단주23회집중심리요청이르면3월선고가능중앙일보"
   ],
   "opinion_date": "2026-12-27",
   "seen_opinion_links": [
