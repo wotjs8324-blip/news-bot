@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261226_0003924289",
-    "https://www.hankyung.com/article/202612240831i",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBOOTh2cjRaaWUwZU1NaXBCX2dfTDhZWFJEeF93c3ZObWpneF9PdEFQS1Y0N3dNeUhVRU5GSDEzRHlvQ3BObUNIUVVmbnpubUt3MU1GNnRwU2QtaEZ6Z01fT0JoakhTRlF0WGd2aEhDWQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE9xNWI5UG95Rld6dG5ObGhybG5YMHRVR3hIOFNGLS1iLWRrYkhYQ2VDNGMxYml5SGdTcE5KZ1VRVjZrXzNKd01iZHBBaDhnTTdIcnkyc0JpSlV0Ql9TLUd4bUNtV1lTNWZRZ2ZWcnRGUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMib0FVX3lxTE5paW9UX1R5MXY5endILTJueEZmRnNWY1V2TXNyS2dKQTNweFA3WXp1dXlhRmk4bk10ZFJjalIwZEozNkVRMjN3VV9PR2xrQ2x1UFJGT0lRYlRNOUZFdUhjX05MeTlUOW9GQmplN0xmOA?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KR2luX0NlV3Vjbnl1WTBta1dQdUNQbzNVNWxxekFPMnlUQXZWaTZhcUpqMmw2MTZjdU1LMHd5b0tUR1JQSEZITzlmdGlfTmZjZGVyRExGYzNsVDkzUkE?oc=5",
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nZ1lVUG9ibkhMYW8zcFF5YUNhVTNvS0k5TDZpWHFGTzVmN1JwSVZFWUVSaVRWb1l6RmVoZm1UTUQyRGxtWlR1cUhYUmdKeHNEQnMxa2dGTEdmbzZoUlE?oc=5",
     "https://www.yonhapnewstv.co.kr/news/MYH20261226130421Jxk",
@@ -4999,7 +4994,12 @@
     "https://www.chosun.com/sports/world-football/2026/12/28/GI2WKNJUMY4DEMLGMY4WGMRVGM/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lcWR4TGxJTjFUOXVIWkpCaWxOLVRLN21uWEwyWGpDTnUxTG53M25JVER0NVZjRmFCeTRTVjhzd0NkTGxfaGNVSHhicVhlSGJrQ2NJc1Jn?oc=5",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911621&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TU95QlhORUFLdnZVU2hVT09hcmNaQWpFQk5yUWpNaTh1LVlQZnlnbXItdm1PdmVRNGN1THluTjdxRjhVUFlWcjI5WWZ6c05VWnNHYnZn?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TU95QlhORUFLdnZVU2hVT09hcmNaQWpFQk5yUWpNaTh1LVlQZnlnbXItdm1PdmVRNGN1THluTjdxRjhVUFlWcjI5WWZ6c05VWnNHYnZn?oc=5",
+    "https://www.yna.co.kr/view/AKR20261228001800071",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/28/BQRKRRS7IBC7FEGGEZNUAI3LFU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911624&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911623&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911622&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9129,6 +9129,21 @@
     },
     "한국경제 정치": {
       "failing_since": "2026-12-27T18:31+00:00"
+    },
+    "KBS": {
+      "failing_since": "2026-12-27T18:45+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-27T18:45+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-27T18:45+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-27T18:45+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-27T18:45+00:00"
     }
   }
 }
