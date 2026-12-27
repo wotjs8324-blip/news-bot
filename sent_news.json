@@ -1,19 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/202612252257i",
-    "https://www.hankyung.com/article/202612252526i",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1QVp0bGd5R0xfc2pVUDBmaElwQ3R3S2xVNGRyLW82OXJrUUNrYTNLMVF1M2lZNDBobmhCWWw4RHdfWjl2anJ3TEgyUmRMVUNPUjItMlJwLTM1LTJRQnJzNEo2UkNFUQ?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4xYnJaN3g2b21oWUNMYkx6WDd2TEgtdjBpOG43ZUlRRXlxWGkxRGNBQVJodUMwZWlnSjU1SGJqMXAtR2MwTjJkUnk0UUNlYkFnSjNoOUJFTVdUTUxCNUE?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261226095936eVR",
-    "https://www.yonhapnewstv.co.kr/news/MYH20261226095921Z5S",
-    "https://www.yna.co.kr/view/AKR20261226017900504",
-    "https://www.yna.co.kr/view/AKR20261226020900053",
-    "https://www.yna.co.kr/view/AKR20261226020200005",
-    "https://www.yna.co.kr/view/AKR20261226017800005",
-    "https://www.yna.co.kr/view/AKR20261226019700063",
-    "https://www.chosun.com/politics/assembly/2026/12/26/QWOHWSBPZJFRJL7HZVXHGOV3W4/",
-    "https://www.chosun.com/entertainments/music/2026/12/26/MJQTKYTCMI3GCM3GGFQTSOJQHE/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/26/MY4TEZBUMNSTINRWHA4TGODBMM/",
     "https://www.chosun.com/jp/sports-jp/2026/12/26/66QTU5U75NDCZDVSRLKUAUHMEY/",
     "https://www.chosun.com/jp/sports-jp/2026/12/26/WPWDBZF5J5EBVIW6BJL2RN5WLA/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxd3lwcW45d2NOME5GYlNfd2tDQ05DS1U3b21SclotZzQydm9Dd043Z18zUkRMWE1iU29kSHBfX1FYVGpSbF94NmZNNndTaTdyaS1qeUR3?oc=5",
@@ -4999,7 +4985,21 @@
     "https://www.chosun.com/jp/culture-life-jp/2026/12/27/IAULL52PCNEXXCONJ2GT6MYMIE/",
     "https://www.donga.com/news/Entertainment/article/all/20261227/135273349/1",
     "https://www.donga.com/news/Entertainment/article/all/20261227/135273346/1",
-    "https://www.newsis.com/view/NISX20261227_0003924986"
+    "https://www.newsis.com/view/NISX20261227_0003924986",
+    "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBpU2RQLU5CODhMakhxLXA1alhSV0k5UFJic1ZqX1ZjRkNGS0hMeVBMLUdKR2o1anIxOWw0RlB4SnlGZ2VVeDdUUXZTbmthUWM0dGhpTFJHbWZ2QUxoeEN3QjRsM2k?oc=5",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/27/GVSGMZTGMZSDQNBUHEYDIYZZGY/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/2OG5HUBZX5EO7PQXXVMX5VCVIE/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/WKTU7W5QBFHQXELWH3U7HRVKNM/",
+    "https://www.chosun.com/jp/culture-life-jp/2026/12/27/XWQZVNLMUJDBJD5A3RXRO2E34E/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/27/275KXOAI2BEUJER33KIRFRLPXY/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911527&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008911525&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20261227_0003924619",
+    "https://www.newsis.com/view/NISX20261227_0003924575",
+    "https://www.hankyung.com/article/202612239146g",
+    "https://www.hankyung.com/article/2026122742861",
+    "https://www.hankyung.com/article/2026122743727",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvbkwwZ09SdF9Td2oxS0t2MmpwN244SUNFR3g3Q3B3YVRFdFZBdkdwSzNNQ1hmdnBrNUw3VnZWdEFGZ21fR0Z1dzQzX3RDbmVMVlBqTHQzXzI2UGs?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "한준호행안부장관지명한대통령뜻있을거라생각",
     "전자금융온투업해킹47건60억원탈취금융당국경찰신고전계좌동결24시간무료보안관제지원",
     "gdp증가율47년만에최고국민살림은되레팍팍해져",
     "브라질기준금리1375동결인플레압력에긴축기조유지",
@@ -9031,7 +9030,8 @@
     "세계집값최장기간하락세16분기연속전년동월대비떨어져",
     "헌재조희대탄핵모레첫재판내일재판관회의",
     "이번주헌법재판소탄핵심판본격화교복입은중고생들학생총회언제까지이어질까",
-    "與이언주한은이전강제할수없어자율적으로결정할수있도록해야"
+    "與이언주한은이전강제할수없어자율적으로결정할수있도록해야",
+    "이대통령필리버스터철회해야야탄핵취소부터kbs뉴스"
   ],
   "opinion_date": "2026-12-27",
   "seen_opinion_links": [
