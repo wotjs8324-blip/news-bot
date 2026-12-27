@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/26/Y7LY6HUDA5B3DJNE33SMZOR2A4/",
-    "https://www.chosun.com/jp/culture-life-jp/2026/12/26/ENNFHGONEJCOBCJMDCLUXQPN4Q/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/26/FTWDQHUFORDTTGSNPNUNMUIHDU/",
-    "https://www.donga.com/news/Culture/article/all/20261226/135264416/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910434&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910433&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910431&plink=RSSLINK&cooper=RSSREADER",
     "https://www.mk.co.kr/news/society/12243178",
     "https://www.newsis.com/view/NISX20261226_0003924355",
     "https://www.newsis.com/view/NISX20261226_0003924356",
@@ -4999,7 +4992,14 @@
     "https://www.newsis.com/view/NISX20261228_0003925046",
     "https://www.newsis.com/view/NISX20261224_0003923550",
     "https://www.yna.co.kr/view/AKR20261228004800085",
-    "https://www.newsis.com/view/NISX20261224_0003923100"
+    "https://www.newsis.com/view/NISX20261224_0003923100",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1JS19hNURXOGx0V3I0VDFBT1cwaXpUbVhTQmlzOGVuaXZoYVpwbUdaRzhESjdiVkFWYVRlbU1Mc3Y3UWdwTWlHcDF6M0hRS3BHbFJiMUNkNnlyZjBzMTBhNXhIV2NGZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9IWkNodnhHZG1ndV9NWHpFeUIyTTI0dE81XzNfanJ5QUs5MHp1UjNPV0NKY2t6em92cmt2Y2ZhN2NCRVIyR19kWUJCaFlvQ0taNEhLa3JxR3VuVkh1d2c?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE50aXhZR0dMS0tuZl9yRmtkakZ3ZjE2S0E4M0haanB6OFRyUnB3d2swYW01dW9KSGxKVUV1V05mWDJaMERrRmVLRVZ1MVVHYTJfTmFWNjRvRTNtNk1FVVE?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE96WWRrSjE1MU5aV0hEODdfckFKUnduMnFKT3dFQW5QeWZTTGFsUk45eFJjUVk0TVdLSmJIMjgtbTNZVUhqMDNjT1JnSmR6cnV6cVdkZmJyc0JuSXVuVGc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261224143030rYG",
+    "https://www.yna.co.kr/view/AKR20261228005200527",
+    "https://www.mk.co.kr/news/stock/12243168"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9112,9 +9112,6 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bHAzNG5RUkdKZWxlTEhXOEpRWU1JQXV6WjFveDFHVXQzaktwZ1BkVmpVVENOUHJvdGFhZ0hTREQ3NlpFY3VEdDF3QlBybW9xQU94Y2pkWEVURF9NaVJlZFd6ZUZ5cjhfUWc?oc=5"
   ],
   "feed_health": {
-    "YTN": {
-      "failing_since": "2026-12-27T21:01+00:00"
-    },
     "동아일보": {
       "failing_since": "2026-12-27T21:01+00:00"
     },
