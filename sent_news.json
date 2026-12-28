@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261228037100003",
-    "https://www.yna.co.kr/view/AKR20261228056300062",
-    "https://www.yna.co.kr/view/AKR20261228053700053",
-    "https://www.yna.co.kr/view/AKR20261228055700062",
-    "https://www.yna.co.kr/view/AKR20261228055100030",
     "https://www.yna.co.kr/view/AKR20261228052500053",
     "https://www.yna.co.kr/view/AKR20261228053000003",
     "https://www.yna.co.kr/view/AKR20261228055000064",
@@ -4999,7 +4994,12 @@
     "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5qcFVBd3hIYjFKWWpRaGNxYzdDZEJDVFlMNnFteHAwYkdRd1ZnaGx0RHh5TDdoVmlySmlrOFczYnRLTnBiWDI5bm1ObkxuS1NVQkNXZkFabUtXbEpXX3c?oc=5",
     "https://www.yna.co.kr/view/AKR20261229005100071",
     "https://www.yna.co.kr/view/AKR20261229004800087",
-    "https://www.newsis.com/view/NISX20261229_0003926743"
+    "https://www.newsis.com/view/NISX20261229_0003926743",
+    "https://www.yna.co.kr/view/AKR20261229005600085",
+    "https://www.yna.co.kr/view/AKR20261229005500075",
+    "https://www.yna.co.kr/view/AKR20261229005300072",
+    "https://www.chosun.com/sports/world-football/2026/12/29/GEYTAZTFGU3GIYRZG4ZDSMRSGI/",
+    "https://www.chosun.com/jp/politics-national-jp/2026/12/29/YBRNSJIPHBGE5MY2RQV2KMFZII/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9112,5 +9112,39 @@
     "https://news.google.com/rss/articles/CBMiakFVX3lxTE45bHAzNG5RUkdKZWxlTEhXOEpRWU1JQXV6WjFveDFHVXQzaktwZ1BkVmpVVENOUHJvdGFhZ0hTREQ3NlpFY3VEdDF3QlBybW9xQU94Y2pkWEVURF9NaVJlZFd6ZUZ5cjhfUWc?oc=5",
     "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5rVGxkZV9xME05SDQ1Ql9ESmhSZ0VxbGtnWnBISHM0SWlxa3Y2azh3bjUyMjNrQXVfR1l0REppd3lrWlJNUHdOOGFZT2ZXZkE2dkp3UXF1NDk?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "MBC": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "YTN": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "채널A": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-28T18:45+00:00"
+    }
+  }
 }
