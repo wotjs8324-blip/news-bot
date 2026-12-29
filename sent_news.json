@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/economy/startup_story/2025/12/15/3OM4JDI2ZRCPZC6K4MHM7KN2RI/",
-    "https://www.chosun.com/economy/startup_story/2025/12/13/U6YFMK4RRRF3VNGSGXGGXZYOGY/",
-    "https://www.chosun.com/economy/startup_story/2025/12/13/44FJ3BHNPFE4NPFATEV2SDVFTQ/",
-    "https://www.chosun.com/economy/startup_story/2025/12/12/3EDZOVFOV5CSNA46EI2B3YX6HM/",
-    "https://www.chosun.com/economy/startup_story/2025/12/11/ZAH6O7DDRVAXNHJKI5ONYJ6PLM/",
-    "https://www.chosun.com/sports/world-football/2026/12/29/GM4DQMBUHE2TMNRSMFSGIM3BMI/",
-    "https://www.chosun.com/economy/startup_story/2025/12/11/SAPFWFG445E43CX3XXMM3GZ4TY/",
     "https://www.chosun.com/economy/startup_story/2025/12/11/HFMLLUTEQFGXBNPNYCUGQRWJI4/",
     "https://www.chosun.com/entertainments/movie/2026/12/29/MY3DKNZXGEZDIMZRMUYWEMTBMQ/",
     "https://www.chosun.com/economy/startup_story/2025/12/11/5D2SZNFA3NFRXFNLDEJF7LC4J4/",
@@ -4999,7 +4992,14 @@
     "https://www.chosun.com/jp/international-jp/2026/12/30/X2MTSADNVJGYFB2HHYMDWTUWLQ/",
     "https://www.chosun.com/jp/international-jp/2026/12/30/BQF6IA7K7VB4RPPSY4TBKE4XVY/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DRFo2eVB3b2NTeGtqVTFsRmpWUVdpVmNXUjB4MmMzVVZPcEZWeHo2c2pDUjFCa0JKR0tMTXFvczE2cVJUY0IyZXR1bGR2a09GcnZjaDBB?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NdFFjNzB6MUVacVhqVi1zYy14VWJ6bE9nR2xFNXRfYlVBT0V0WGxMekdiNjdRUTF4akRvSk54VldpWWJjTXJZaC1BWTVsY2JoZjRHY0VZWUUtR05wV1E?oc=5"
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1NdFFjNzB6MUVacVhqVi1zYy14VWJ6bE9nR2xFNXRfYlVBT0V0WGxMekdiNjdRUTF4akRvSk54VldpWWJjTXJZaC1BWTVsY2JoZjRHY0VZWUUtR05wV1E?oc=5",
+    "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0OGhDcGZDUTVMaEVSa0VOcmNzQzNRQzZMZlBjU3ZlR2JXLUVyS0pXdFZGZEZYRDhkeU11MHFmWU9aU0lyOTdwVHdxUEljUC1aRHUzalB5R3dUZEJRYWJWbE1aRQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20261230003500071",
+    "https://www.yna.co.kr/view/AKR20261230003700081",
+    "https://www.yna.co.kr/view/AKR20261229163251109",
+    "https://www.newsis.com/view/NISX20261229_0003926929",
+    "https://www.newsis.com/view/NISX20261230_0003928483",
+    "https://www.newsis.com/view/NISX20261230_0003928480"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,8 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "헌재조희대탄핵심판주심배당신속공정하게심리",
-    "매일경제부동산자산관리최고경영자과정18기수료식성료",
     "최태원금리인상질문에신현송집무실에호미뒀다종합",
     "中저장성서공장화재3명사망33명부상",
     "대한적십자사32대회장에이재정전통일부장관선출",
@@ -9031,7 +9029,9 @@
     "헌재국회측에曺탄핵6개사유모두보완하라",
     "김민석탄핵반대의원엔징계앞장선의원엔공천가점",
     "충북대학생들도대법원장탄핵소추규탄결의안가결",
-    "충청권도한목소리탄핵소추규탄잇따라가결ytn"
+    "충청권도한목소리탄핵소추규탄잇따라가결ytn",
+    "충북대조희대탄핵소추안규탄결의안가결찬성률976",
+    "인하대曺탄핵소추규탄결의안가결찬성6335표"
   ],
   "opinion_date": "2026-12-29",
   "seen_opinion_links": [
