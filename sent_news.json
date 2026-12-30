@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261230062700064",
-    "https://www.yna.co.kr/view/AKR20261230060900057",
-    "https://www.yna.co.kr/view/AKR20261230064700065",
-    "https://www.yna.co.kr/view/AKR20261230056400527",
-    "https://www.yna.co.kr/view/AKR20261230062400007",
-    "https://www.yna.co.kr/view/AKR20261229162900530",
     "https://www.yna.co.kr/view/AKR20261230060700004",
     "https://www.yna.co.kr/view/AKR20261230063900530",
     "https://www.yna.co.kr/view/AKR20261230063100065",
@@ -4999,7 +4993,13 @@
     "https://www.yna.co.kr/view/AKR20261231002400071",
     "https://www.chosun.com/sports/baseball/2026/12/31/GJSWINJRGAZGCOJVG5SDAZJSGA/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LWnZpd3FPbDZOMmtJdlUzUjRfQXZsWUQ2UDJYbnZyTXJtX01PWWgwaHlwV1RMM1JXcDRtOERBeXR1V2t1b1pMcVY4aXNwdl9EcEFQRGh3?oc=5",
-    "https://www.newsis.com/view/NISX20261231_0003930346"
+    "https://www.newsis.com/view/NISX20261231_0003930346",
+    "https://www.yna.co.kr/view/AKR20261231002600072",
+    "https://www.yna.co.kr/view/AKR20261231002800099",
+    "https://www.chosun.com/entertainments/broadcast/2026/12/31/GZSTGODGMNSDMYZRGRRWKNRTGU/",
+    "https://www.chosun.com/jp/sports-jp/2026/12/31/FRZV2PYNTZFUHN237USC7RUAYY/",
+    "https://www.chosun.com/jp-entame/entame-topics/2026/12/31/AZL2H4PZ65D23BIGM2IOENS26I/",
+    "https://www.newsis.com/view/NISX20261231_0003930347"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9114,5 +9114,30 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80dUNKdmNaOG5FdnQ0bHBBMGRiQzZhQnNlR3NfUXpmMU02Y0pLaUJzazNUT3BGOVFvN3lyZ1pIdFY3TF9QTUE?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3emUwTnNvRGdndHVCRHFuZ0txRmxDX0hSS1Q0Tll0TTZIM3lEcnVKSkRSUWp1X0VVcy1xekxoeGlzbmd4Q1BNUDBuRVFJb2RNU2QyNkh4UQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "채널A": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-30T17:31+00:00"
+    }
+  }
 }
