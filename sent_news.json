@@ -1,9 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/sports/baseball/2026/12/30/MZRDEOLBGYZGGNJVMMZTAZJVMI/",
-    "https://www.chosun.com/economy/tech_it/2026/12/30/GVTGGMBSGRRDCY3GG5QTCZRQGY/",
-    "https://www.chosun.com/sports/football/2026/12/30/MYYTONJQGIZTCZLBHEZTAOJYGQ/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQcHVkSlZDRVVUVmVYNzVYU05SdFZ6NWhfQUFObkw5NVpBTUM0TVQwa3VWcEFoMTJod2lmQVFqNVFMNHQ0LXR5cEowZEZPX3RadmpyakxR?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Nd2c4VUg0Y2Y5QUZpbXJ4VHhmLVV4UzA5UmJodTJxd0R3SS1WX3N0YkR2RE1mWE9yaEJCQVRaSXQ3R1FVRlBCZFhaVmdZa2V0MksyU2d3?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84X1ZJMWFIaFBybkFCSGFyc0tyU3llcU1xRUNXQS12ek9LYUhObWpZOHRvX2U5Y3VObUFNRHRPMUh5RnM1V01kY3BoSENIWERNR19hdHBB?oc=5",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8xdmhyTjh1UHo5TnRtMDR3ZFZtcmhkQWd1emdaOWRyX2dwVmJqaFIwRDdnNk5mY28tMVdkVUJ1TW1iakltamVneW5SVkpzc2NlTlpwbEpn?oc=5",
@@ -4999,7 +4995,11 @@
     "https://www.yna.co.kr/view/AKR20261231003700091",
     "https://www.chosun.com/entertainments/broadcast/2026/12/31/HBQTMN3EHAYGIMJXGM2TOODEGQ/",
     "https://www.chosun.com/jp/politics-national-jp/2026/12/31/Y3XPRNWZPNHR3AVYMPHWMDXTEU/",
-    "https://www.chosun.com/jp/sports-jp/2026/12/31/UCZB5FYZLVGDPJPWROOQFLAJVU/"
+    "https://www.chosun.com/jp/sports-jp/2026/12/31/UCZB5FYZLVGDPJPWROOQFLAJVU/",
+    "https://www.yna.co.kr/view/AKR20261231004200087",
+    "https://www.newsis.com/view/NISX20261230_0003928910",
+    "https://www.newsis.com/view/NISX20261231_0003930348",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yVEYxRjlnUHNZVndGcFcxVzBrdmdDdkZjM1kzTkIxbWRfOVdheFVGdlNfdmlDSGNlUDhNNDh5SzYtRzFjMlFTMW5xMUU4SDlOXzRieXVTNWZva09QSWc?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "예비법조인들도조희대탄핵소추가결에사법권독립존중하라",
     "범여5당탄핵안하면국회책무방기조희대탄핵여론전",
     "오세훈서울시장대법원장탄핵반대1인시위대통령위한나라아냐",
     "국민의힘조희대탄핵반박기자간담회",
@@ -9031,7 +9030,8 @@
     "고물가고금리에11월소매판매두달연속감소6년9개월만",
     "탄핵인용자신없다밝힌김의겸강경파공격에소추단사임",
     "30년새달라진결혼관성격1위지만경제력직업비중역대급",
-    "정족수만4675명경상국립대도대법원장탄핵규탄결의안가결"
+    "정족수만4675명경상국립대도대법원장탄핵규탄결의안가결",
+    "소매판매두달째감소고물가고금리소비심리위축ytn"
   ],
   "opinion_date": "2026-12-30",
   "seen_opinion_links": [
@@ -9114,5 +9114,24 @@
     "https://news.google.com/rss/articles/CBMiRkFVX3lxTE80dUNKdmNaOG5FdnQ0bHBBMGRiQzZhQnNlR3NfUXpmMU02Y0pLaUJzazNUT3BGOVFvN3lyZ1pIdFY3TF9QTUE?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3emUwTnNvRGdndHVCRHFuZ0txRmxDX0hSS1Q0Tll0TTZIM3lEcnVKSkRSUWp1X0VVcy1xekxoeGlzbmd4Q1BNUDBuRVFJb2RNU2QyNkh4UQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "MBC": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2026-12-30T19:01+00:00"
+    }
+  }
 }
