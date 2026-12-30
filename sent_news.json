@@ -1,23 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/entertainments/music/2026/12/30/HFQTIZBVGAZDGYZVMNTDOMJVGI/",
-    "https://www.chosun.com/economy/economy_general/2026/12/30/GQ2TQYZYMEYDQMZZGMYWEMRWMI/",
-    "https://www.chosun.com/entertainments/enter_general/2026/12/30/MQZDEMRTGE2GMY3CHA2DSOLEGU/",
-    "https://www.chosun.com/economy/tech_it/2026/12/30/MM2WMMBXMU4TEN3CHBTDGMBWMM/",
-    "https://www.chosun.com/economy/smb-venture/2026/12/30/GNSWIZTDMU4WENRZGNRTMOBWGY/",
-    "https://www.chosun.com/economy/economy_general/2026/12/30/GUYTGOBSGIZDCMZYMRSDIZRYGA/",
-    "https://www.chosun.com/economy/stock-finance/2026/12/30/GNSTMNZSHBSGKYTCGVRTSOLEMQ/",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB4M1BTbm83UTZXdWI5ekVrQWNyVmM3ZmZxMlViMjh3Nl9tNGRJaktrNEVTQW9fSXRxdjNPNHhZN3lJWllMQ2F6OEVRbVN3RHhONVlWZTd3?oc=5",
-    "https://www.donga.com/news/Inter/article/all/20261230/135289110/1",
-    "https://www.donga.com/news/Politics/article/all/20261230/135289067/1",
-    "https://www.donga.com/news/Society/article/all/20261230/135288916/2",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915843&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/economy/12244977",
-    "https://www.mk.co.kr/news/society/12244966",
-    "https://www.mk.co.kr/news/politics/12244965",
-    "https://www.mk.co.kr/news/society/12245808",
-    "https://www.newsis.com/view/NISX20261229_0003928449",
-    "https://www.newsis.com/view/NISX20261230_0003928873",
     "https://www.newsis.com/view/NISX20261230_0003928812",
     "https://www.newsis.com/view/NISX20261230_0003928847",
     "https://www.newsis.com/view/NISX20261229_0003928277",
@@ -4999,7 +4981,25 @@
     "https://www.newsis.com/view/NISX20261231_0003930332",
     "https://www.hankyung.com/article/202612302293i",
     "https://www.hankyung.com/article/202612300220i",
-    "https://www.hankyung.com/article/2026123099196"
+    "https://www.hankyung.com/article/2026123099196",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ZcldvY0dma25RVEV6WFBwRnZpTFBJUTJWTDAyWmIxS3BPbTRoaVZ3bHdoNnZiY0RWTG15SFhud3dWX3pnYzNFVXg3c1EzN0UwRUs4eEVwMG5YNjNmVU5fX3YzUnFod3BiTkZ0Nl9jTDhSSVBIM2h4SVVB0gF6QVVfeXFMTXQ2Ukl4YmpGeHA0TU1qMjE3blJWQkU3Mk1FWnZrMk9yclZfVjY3TG5OMjhKVDhvWHRlMGR4WkZaYnJwUXJHenp0ejNzUHM4YndpTmJadnZiT3AybTl4VllMWnhEQl90QUxWNFktcmhJZHAxQ1ZWOHdxOXc?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE05ZDBOMUhJcXk1azNxR1pyVUp0VkpJY0dsaDUtcml2VzJZV21iUWxaZGVoY2JHZldOTDdXWWNmZVZlcUpDdGZkaWlvSTFySUdCSDE1TXI5b08wZUVSVHFEMmhac0g4U0o1czF3TV9qWHV2aFAxcUF1LURn0gF6QVVfeXFMTVB5eG5uVldDUnVNcWhCMWdzWXo5NHRRTW5fdmY5dk0zSkIxTnB5UGFOcG9NblRCMVJfSTZiVHl0dXo2U19nUy1VM0R0ekxTV0dDODUyc3U5YzJUb2kyQ3VHSkQtMFJ1eU5ob3NrMG5RSnRtUmVUaDV2V0E?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20261231001502AYS",
+    "https://www.yna.co.kr/view/AKR20261231000500071",
+    "https://www.yna.co.kr/view/AKR20261231000400071",
+    "https://www.chosun.com/sports/world-baseball/2026/12/31/GE4DQYZWMQ3DGNBZMY4TINDBHA/",
+    "https://www.chosun.com/opinion/palmyeonbong/2026/12/31/XQXUZJWZI5B7VNQLEQSPKTMERY/",
+    "https://www.chosun.com/jp-entame/entame-topics/2026/12/30/P6ZB3HALFJC2XNWDDJPAMSPE34/",
+    "https://www.chosun.com/jp-entame/entame-topics/2026/12/30/CZPYKHNSK5A3DEAROKH3IUXQOI/",
+    "https://www.chosun.com/jp-entame/entame-topics/2026/12/30/CLA57JZKLZFFHK4FO3NVKEOFJU/",
+    "https://www.chosun.com/jp-entame/entame-topics/2026/12/30/3GDHVFA4JBEB7LXL3CXEQDOQ2A/",
+    "https://www.chosun.com/jp/opinion-jp/2026/12/30/T2YGZ2LFQBDDPHKJYNXKLZ7IHE/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81UUFCNk8xRnZLSGhLb243RHFXTkx6UjhpSC1kdDdDZ2FPMjlrc3BPM0gzRzU2WEsyZnBESkgybGVzNDRqNXNQQXE5bmFsNThQLWdJTVR3?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Dem4yX0lrRFFfSUFINVZDbUliZWJuM2tSWEExWXZvUFo0NmV0VTlxWDRzdlQtNUpNZmJNZnBlU1VjclRfUVJjckhUZW5NYXBRSHlva3h3?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wSE0zNEwyQi1BSS1wdU9fMENKZFpTa216enNDTjVibzB4N2VQOHBGVElubWFUTERvTHUyM1A2Z0dqakxDV3NwZXRkcnE2MnN2T1I5OVZR?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1KMEl2cmlrbTBlc0VkOFZDbDczbDZldGNVUm1XRUFSRHpBT3gtS0xOTkdXWVBkOXZoQm1FLUVCbWN2SVQ1Q3YydWp3T3FYckxQWlNNSWNR?oc=5",
+    "https://www.newsis.com/view/NISX20261230_0003929546",
+    "https://www.chosun.com/opinion/editorial/2026/12/31/625JATJPSFG4DJ6IFWHT3GB6H4/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "조희대탄핵통과후폭풍대학성명잇따르자난감한민주당",
     "대출한도보고집고르면후회2027년대출규제속부동산전망",
     "국민의힘조희대탄핵반대여론전에당력집중범국민서명운동돌입",
     "오세훈대법원장탄핵반대1인시위대통령을위한나라아냐",
@@ -9031,7 +9030,8 @@
     "김민석헌재심리진행될수록탄핵공감국민더많아질것mbc뉴스",
     "탄핵자신없다당연히인용소추사유추가도불명확한국회중앙일보",
     "우송대도조희대탄핵규탄결의안가결947찬성률",
-    "외국인263조폭탄버텼다역대급변동성뚫은코스피내년반등열쇠는"
+    "외국인263조폭탄버텼다역대급변동성뚫은코스피내년반등열쇠는",
+    "죽었다깨어나도기각못한다던탄핵안헌재는모두보완하라"
   ],
   "opinion_date": "2026-12-30",
   "seen_opinion_links": [
