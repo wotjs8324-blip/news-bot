@@ -1,21 +1,5 @@
 {
   "seen_links": [
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmcVV4ZTgxcHdfTWQyNlR3NXRYdHBTVjNnMjZqMGN0aGxkMEZDeFpUcThaMUlDTFJ5MF96RFBKMkxwVXdZbzdScVBHcmk4eVMtNVk0dTkzWGp6SXBWdlHSAWNBVV95cUxNLUh0elRyMEx0SFdlTTd1SmRvMUpnMDhuajdxdDB6Rmdubi12MGUwUkNmVEFUdnV3OGJrYkxZVldKYWpnck9Rd0tUbVhTZGo1dUdOdHdtaFk0SWI5VVViYjJ6Q2s?oc=5",
-    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fREdzMjlRemk1YUdvSEJWSk45UWllMXJPeXViZEVjc1BqLTRRT1c3Z0lSX2VmNWFzX0VTOUlhbC1KYXBFNUlURHJJUUV6cVFfN3ZDdEhpVFRNbC1RZ1HSAWNBVV95cUxQeTVwOU5tMVdleE01aW9Ram9iYTg0SHZuQjE2Umt4eEMtV1lxVzN1SC1VMEhOZmhLQUhNR3dqWFZYdVQzbWtOMjFsbmxfUTY2Vm1OdHp1ZlJJUmloc2VTUjUwZlU?oc=5",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261231082617GQ3",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261231082314Eai",
-    "https://www.yonhapnewstv.co.kr/news/AKR202612310822227NQ",
-    "https://www.yna.co.kr/view/AKR20261231018651007",
-    "https://www.yna.co.kr/view/AKR20261231019000003",
-    "https://www.yna.co.kr/view/AKR20261231023000504",
-    "https://www.yna.co.kr/view/AKR20261231020500051",
-    "https://www.yna.co.kr/view/AKR20261231021000001",
-    "https://www.yna.co.kr/view/AKR20261231020800091",
-    "https://www.yna.co.kr/view/AKR20261231020400051",
-    "https://www.yna.co.kr/view/AKR20261231023400030",
-    "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
-    "https://www.chosun.com/economy/real_estate/2026/12/31/MZSDKMJWGM2DEY3FMU3DENDFHE/",
-    "https://www.chosun.com/entertainments/broadcast/2026/12/31/MVQTCZBYHEYTCNRUMQ2WMY3EGY/",
     "https://www.chosun.com/economy/economy_general/2026/12/31/HBSTMNTEGFTGKOJXGVTGGOJZGY/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/31/MQZDQNTGMQ2TMOJTMNRDON3DGQ/",
     "https://www.chosun.com/entertainments/broadcast/2026/12/31/MYYWKZDFGE4WIOBUMY2WCZJQGA/",
@@ -4999,7 +4983,23 @@
     "https://www.hankyung.com/article/202612252290i",
     "https://www.chosun.com/economy/real_estate/2027/01/01/IPT7RRWZTNDF3PSWPPF43EBDVM/",
     "https://www.chosun.com/economy/economy_general/2027/01/01/PGIMZZ7AQZH3RD3ZVS7IYSSM4M/",
-    "https://www.hankyung.com/article/202701014463i"
+    "https://www.hankyung.com/article/202701014463i",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE81aEFaaGt3bE1tUjhPVVI0cXBnR1BKOTFSYnRwR3Q0QkpwNWtsaHBZTkNheTBFQWIySW5BNWRFY01Kc3paemJfRlo5QmEtY01EVU1IME0yV1Q1MVNya3cxaU9zQTRpdw?oc=5",
+    "https://www.yna.co.kr/view/AKR20270101001500004",
+    "https://www.yna.co.kr/view/AKR20270101001300071",
+    "https://www.yna.co.kr/view/AKR20270101001400109",
+    "https://www.yna.co.kr/view/AKR20270101001000004",
+    "https://www.yna.co.kr/view/AKR20261230128400009",
+    "https://www.yna.co.kr/view/AKR20270101001200087",
+    "https://www.chosun.com/entertainments/broadcast/2027/01/01/MFSDKODDGA2DSMJVMM3DQNRYMY/",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ldkJWOGt2azVVZnJiRkhvNWxEMFhBQm5tdTVBb09ycFJoblFsRkFiS2p5OWNIdjRsQUZpTzdTUTBDV1NrUGxYYlRKQk5IUzZnSHdzMUl3?oc=5",
+    "https://www.newsis.com/view/NISX20270101_0003932035",
+    "https://www.newsis.com/view/NISX20270101_0003932031",
+    "https://www.newsis.com/view/NISX20261231_0003930985",
+    "https://www.newsis.com/view/NISX20261230_0003929742",
+    "https://www.hankyung.com/article/202701014475i",
+    "https://www.hankyung.com/article/2026123127681",
+    "https://www.mk.co.kr/news/economy/12246658"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9115,18 +9115,5 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA3emUwTnNvRGdndHVCRHFuZ0txRmxDX0hSS1Q0Tll0TTZIM3lEcnVKSkRSUWp1X0VVcy1xekxoeGlzbmd4Q1BNUDBuRVFJb2RNU2QyNkh4UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Hd0FSR2xBRHBmNGgxb2E4V2VmUTY1UkFnQ2dEMF8yMjctV1dnMDNvYWlLMW5pUVRYR1dFV25OOXVLTjBwamtsZGxpZE5FbVktOElRdUpPMA?oc=5"
   ],
-  "feed_health": {
-    "KBS": {
-      "failing_since": "2026-12-31T16:00+00:00"
-    },
-    "MBC": {
-      "failing_since": "2026-12-31T16:00+00:00"
-    },
-    "채널A": {
-      "failing_since": "2026-12-31T16:00+00:00"
-    },
-    "중앙일보 경제": {
-      "failing_since": "2026-12-31T16:00+00:00"
-    }
-  }
+  "feed_health": {}
 }
