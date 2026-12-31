@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20261231030000052",
-    "https://www.yna.co.kr/view/AKR20261231030800504",
-    "https://www.yna.co.kr/view/AKR20261231025100030",
-    "https://www.yna.co.kr/view/AKR20261231026200057",
-    "https://www.yna.co.kr/view/AKR20261231026000057",
-    "https://www.yna.co.kr/view/AKR20261231030400004",
-    "https://www.yna.co.kr/view/AKR20261231031100009",
     "https://www.yna.co.kr/view/AKR20261231030900007",
     "https://www.yna.co.kr/view/AKR20261230118600064",
     "https://www.yna.co.kr/view/AKR20261230137600530",
@@ -4999,7 +4992,14 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919053&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919051&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20270101_0003932057",
-    "https://www.hankyung.com/article/202612300791i"
+    "https://www.hankyung.com/article/202612300791i",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE10azE1c1YzMTNTSEVaOFBqYXJwUEkzOEt3WTUyUnBDRWk5cS1hRGk5alo1ZGcxdlBqWGJKdEp5S2VpRlhvM0VNeVNHSFVPSHpzUTBHTVZEbU9fcjljWXNUOWhkbmdjVk94VzZFbVlIODV2eU95SDBtV3RR0gF6QVVfeXFMUDBsdXdTV3FTN3Z5RnlYZENubWZJdHVHbGVQRWVkZVV0VWlmeTQ0QXdFWmRFcTZ5T2FacnM3YXIyY1c2aV84X1hVMUkyakcyZm9fX3ItWEhVOU1xeDZxM1U5c2lId2oxcWJCUTNKdHIwS1JTYkRnVmU2aWc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20270101043722Ulw",
+    "https://www.yna.co.kr/view/AKR20270101007000527",
+    "https://www.yna.co.kr/view/AKR20270101006900527",
+    "https://www.yna.co.kr/view/AKR20270101006500071",
+    "https://www.newsis.com/view/NISX20270101_0003932058",
+    "https://www.mk.co.kr/news/stock/12246977"
   ],
   "initialized_feeds": [
     "조선일보",
