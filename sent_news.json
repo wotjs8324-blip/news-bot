@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.donga.com/news/Society/article/all/20261231/135296232/1",
-    "https://www.donga.com/news/Inter/article/all/20261231/135296229/1",
-    "https://www.donga.com/news/Sports/article/all/20261231/135296226/1",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917595&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917592&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12246673",
     "https://www.newsis.com/view/NISX20261231_0003930577",
     "https://www.newsis.com/view/NISX20261231_0003930553",
     "https://www.newsis.com/view/NISX20261231_0003930582",
@@ -4999,7 +4993,13 @@
     "https://www.donga.com/news/Entertainment/article/all/20270101/135301159/1",
     "https://www.donga.com/news/Entertainment/article/all/20270101/135301156/1",
     "https://www.newsis.com/view/NISX20270101_0003932044",
-    "https://www.newsis.com/view/NISX20270101_0003932040"
+    "https://www.newsis.com/view/NISX20270101_0003932040",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10dVlLcE9vbmNIdWpyVmhTWUM4NENqNUE2cURON0JKUjY4dTg1STN4LTZjM21JQ2lQQmVtY1VyYkVnRzQ2dExlZ1lWUUlNMHFOdGE3WGh2UFpucDNxLWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NTXdoSFhrTGVLUmhMdHF4T1BjSWdocW5HQXJuRkxHcUVFMDU4M1h4RjBCMktJOUtyWXVod2VFS2N0bUJVdFlZX1ZhN0FOZUdyeXRibVRn?oc=5",
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lREdxSHhrWUd3UzhEd25aZXkxdkl6blBJRER4OFdVQ2Uxa2VJTDJ2Wk9oYTVSTXNoSVdfcVp0ekZ0akVDdml1MHVBRDhSOWVmcG8xMVlR?oc=5",
+    "https://www.newsis.com/view/NISX20270101_0003932042",
+    "https://www.newsis.com/view/NISX20270101_0003932043",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5vRUE2YlJEQVhBZ0RPTFAzMnZxWHozUjBBaGxKQ3JONm9iQ2ktMGg5aS1CVzJhMUkxZENIVXZNNXBIRFUta1pvYzF4X1JZd2wyS1ZRQ0JMNi1WMk5hV1E?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "외국인매도세에도코스피1대상승코스닥3대급등",
     "이대통령한준호강유정장관임명안재가",
     "이대통령한준호행안장관후보자임명",
     "한은정년65세연장소비재정개선청년고용영향은빠져",
@@ -9031,7 +9030,8 @@
     "작년물가상승률3년만에최고수준",
     "트럼프이란재공습검토에유가6급등뉴욕증시하락세",
     "트럼프예상밖관세에구릿값급등광산주도강세",
-    "청년고용촉진법일몰3시간전국무회의통과"
+    "청년고용촉진법일몰3시간전국무회의통과",
+    "총선전초전에탄핵특검까지2027년도격전예고ytn"
   ],
   "opinion_date": "2026-12-31",
   "seen_opinion_links": [
