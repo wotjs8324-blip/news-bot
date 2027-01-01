@@ -1,10 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261231_0003931860",
-    "https://www.yonhapnewstv.co.kr/news/AKR20261231182855gXp",
-    "https://www.yna.co.kr/view/AKR20261231150000108",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918672&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmWEV2bmpqQ0FCNTVNZzE4Q01xTDJnTGwxUEJWTG1HbkFmdW9SMHRFOFM1QVJZZVpOZ0E3SDlDTFd4dDJ2R1RsUGowYk5CZkRLenRGWEhYY21jdDBsbjQ2ZWZzSGtlUQ?oc=5",
     "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZZWtwV2FMRHN3dDR3TWs4VXFNYUpST3VJeU4tNTFVdzc4TWNpNXZlN1Y0OWdBaU9VWkxvY0MzdFlmeGs2TzhzMEZmRDJmTG9JbmdlV1VkSXowd1BHeVBkTUFHeGY1UQ?oc=5",
     "https://news.google.com/rss/articles/CBMiekFVX3lxTE51NzJNa2dTSnNmS2thUjFrVVdrRXk1Mk5NVWkxRm1hUXhhMWFlRGV1TzVtdEFROGhBekdpZ00tMzB1ZHM5bHdYd1NzNzVZX2d6anVFS2pwZ1Z2dWVKRVV2M2dBOEVveFc0WjE0a3VXR2dVdTBsM1QwaGl30gF6QVVfeXFMT004MW55TjlVbkdWa01IWlRVbGMwbktXdTQteTFHdjRpanZVaWp6T1VpVkQ4Ym1uMko0SngyMkRIUmZFaDlnWHdSU3RxY2JNX0kyUFM4ZUtDN1hlRGwycEZmWFhiT1JlNDBBWUtMa19lNXBEN0ltd1U3TGc?oc=5",
     "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yVFV0anFPaVVJZFNJd0hMUWxvZXdpb2otcUdtQ0Y1SUU5ZTVGQXBKci1vYjBzazFBRmoxWm9yOGpQUlNLOEk1bVo0NFRIWXJ2cGxuRjB5eDUtQ2hIb2w2ejFaMkpRLVV6Ym5ZakRGTEJrM3V2Znc?oc=5",
@@ -4999,7 +4994,12 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918667&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20270102_0003932475",
     "https://www.mk.co.kr/news/realestate/12247325",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919855&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919855&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919862&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20270102_0003932476",
+    "https://www.newsis.com/view/NISX20270102_0003932477",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239303",
+    "https://www.mk.co.kr/news/realestate/12247733"
   ],
   "initialized_feeds": [
     "조선일보",
