@@ -1,17 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261231_0003931868",
-    "https://www.newsis.com/view/NISX20261231_0003931859",
-    "https://www.newsis.com/view/NISX20261231_0003931858",
-    "https://www.newsis.com/view/NISX20261231_0003931865",
-    "https://www.newsis.com/view/NISX20261231_0003931847",
-    "https://www.newsis.com/view/NISX20261231_0003931864",
-    "https://www.newsis.com/view/NISX20261231_0003931861",
-    "https://www.newsis.com/view/NISX20261231_0003931835",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239303",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5238983",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239322",
-    "https://www.newsis.com/view/NISX20261231_0003931870",
     "https://www.newsis.com/view/NISX20261231_0003931860",
     "https://www.yonhapnewstv.co.kr/news/AKR20261231182855gXp",
     "https://www.yna.co.kr/view/AKR20261231150000108",
@@ -4999,7 +4987,19 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919848&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918675&plink=RSSLINK&cooper=RSSREADER",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918676&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918674&plink=RSSLINK&cooper=RSSREADER"
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918674&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xeWxmTzZmRzA4MnVJVXJMcmpZVlFwcnZRY0VZaEF1dks3bktEM1lLak53ZG1tbmcwd2dUMlpYVHZESENDdFhyZ202anZjNllGZXNGcWVuZzAwYTdoNEYtcmJWQzctQVd5VVNzZ0hFSllqUWdFY1FGStIBeEFVX3lxTFBJLVQtcEpmdHF2ZDhiUEQzYUFuZkZ1LU0xUjZjNEVuQzdmZmVLVGxxTjJja2lxVjJ5WGRlUkU4SUNNS2Q0UVZTUDFMOGktR2RuSWFxTHkwNjhldjVudXZ4ZGYyQThHTDFaR2NodFRRZnA5UkduVS1MRg?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HM29BQnpSd1FfeEpwbGkyd0pVN0RaRVVjTk1vVTdsc1dERXNyTTF5blYzd2JpWXZvd3Z2MlZMVkZpMHpjN2N6aUJiMkNxZ2J6VEZ0RE50OGxLeXdUMWc?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/AKR20270102042738CfR",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919860&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919856&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919853&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919851&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918671&plink=RSSLINK&cooper=RSSREADER",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008918667&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20270102_0003932475",
+    "https://www.mk.co.kr/news/realestate/12247325",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919855&plink=RSSLINK&cooper=RSSREADER"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "국힘외통위원들한준호임명규탄해홍익표청문회보이콧",
     "트럼프와각세운캐나다카니무역협상주목",
     "금리오르는데주가빠지는은행주수익성개선지연vs주주환원율8저평가과도",
     "미국ai기업빚내서투자금리인상에비용압박수익불투명mbc뉴스",
@@ -9031,7 +9030,8 @@
     "韓작년수출역대최대1조1931억달러세계4위",
     "양극화완화앞세운李금융의료에도기본사회정책예고",
     "월가ai발금융위기유가폭락이새해돌발변수ytn",
-    "연준내년에도금리인상물가안잡히면빅스텝가능kbs뉴스"
+    "연준내년에도금리인상물가안잡히면빅스텝가능kbs뉴스",
+    "글로벌금융위기도화선ai사이버사고월가새해비상시나리오"
   ],
   "opinion_date": "2027-01-01",
   "seen_opinion_links": [
