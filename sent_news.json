@@ -1,11 +1,5 @@
 {
   "seen_links": [
-    "https://www.hankyung.com/article/2026123139781",
-    "https://www.hankyung.com/article/2026123139801",
-    "https://www.hankyung.com/article/2026123139791",
-    "https://www.hankyung.com/article/2026123139641",
-    "https://www.hankyung.com/article/2026123139661",
-    "https://www.hankyung.com/article/2026123139651",
     "https://www.hankyung.com/article/202612313818i",
     "https://www.hankyung.com/article/2026123139821",
     "https://www.hankyung.com/article/2026123140851",
@@ -4999,7 +4993,13 @@
     "https://www.mk.co.kr/news/business/12247213",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lUVlGTEhCUmZhYjgwOXVyRExRMnBLYzlpdFZEM0VUb2xKNk9VUU5uWXpldV9OR3lRS2lzNjZ3S2NRdUVKUDcwLWNrSGRlM05CVWtqalpR?oc=5",
     "https://www.hankyung.com/article/2026123021011",
-    "https://www.chosun.com/national/court_law/2027/01/02/Y5NTMQWQCVHV7HTVKAD5VWGWXI/"
+    "https://www.chosun.com/national/court_law/2027/01/02/Y5NTMQWQCVHV7HTVKAD5VWGWXI/",
+    "https://www.yna.co.kr/view/AKR20270101059552009",
+    "https://www.chosun.com/entertainments/broadcast/2027/01/02/GFSDCYJYGM3GKZJSMI2WGY3DGA/",
+    "https://www.chosun.com/sports/sports_general/2027/01/02/MNSDSOBVGUYDGODEMQ2TIZRXGQ/",
+    "https://www.mk.co.kr/news/economy/12247257",
+    "https://www.newsis.com/view/NISX20270102_0003932466",
+    "https://www.newsis.com/view/NISX20261231_0003931402"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9116,5 +9116,24 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Hd0FSR2xBRHBmNGgxb2E4V2VmUTY1UkFnQ2dEMF8yMjctV1dnMDNvYWlLMW5pUVRYR1dFV25OOXVLTjBwamtsZGxpZE5FbVktOElRdUpPMA?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMms1RVdiempjeEtIZG1jNDNTSm5ZOURZSXFpVlBSbXltVFZzYWpqN0VIYXNmV0p1eTJpT3IydEI1MmJVeTlFWjJVRTM3aWZnNHN3ZUJORQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "채널A": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2027-01-01T16:15+00:00"
+    }
+  }
 }
