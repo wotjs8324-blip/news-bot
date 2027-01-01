@@ -1,8 +1,5 @@
 {
   "seen_links": [
-    "https://www.newsis.com/view/NISX20261231_0003931627",
-    "https://www.newsis.com/view/NISX20261231_0003931831",
-    "https://www.newsis.com/view/NISX20261231_0003931848",
     "https://www.newsis.com/view/NISX20261231_0003931846",
     "https://www.newsis.com/view/NISX20261231_0003931839",
     "https://www.newsis.com/view/NISX20261231_0003931841",
@@ -4999,7 +4996,10 @@
     "https://www.chosun.com/international/international_general/2027/01/02/MY2TSN3FGIZDANJRGAZGGZRWGQ/",
     "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/XC6I4AD5CFHARF7JNGPMOF6FWA/",
     "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tSUJqRW9QSjRyOTFkWHlNdmR4dFBxNTFDckUzakJOOGpleFVjNmpGTm1vdGp6SGt6YjlaZnR1T3V4WnpGRWpOaTFCaV9JOWlWcFVEd3JB?oc=5",
-    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTWp0T1d1aWVmVzFucFB2b3FTSE82RUJqb1hoMXA3NjdkSzFTcnlBSkZWSW0xVnVYaEZibi1PYVoxMUdNS19lMTB2TU5HbHBjakdrYXhB?oc=5"
+    "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pTWp0T1d1aWVmVzFucFB2b3FTSE82RUJqb1hoMXA3NjdkSzFTcnlBSkZWSW0xVnVYaEZibi1PYVoxMUdNS19lMTB2TU5HbHBjakdrYXhB?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0zdUVDbE1tOVJ5Vmw3TVhCYlNWMjVyNE4tY2YxdWlsYVE3Mjk4ZVo2VEdCVmI0SVJpdmgyWlZNTnAyOWJZRUh3SFY3SWM4ZjA0MTlLb3RVT2h4T2piVGNra1hTWnNwQQ?oc=5",
+    "https://www.yna.co.kr/view/AKR20270102002100071",
+    "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/57OMXIIEWVENXB6MPWVCFH2L7M/"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9116,5 +9116,30 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Hd0FSR2xBRHBmNGgxb2E4V2VmUTY1UkFnQ2dEMF8yMjctV1dnMDNvYWlLMW5pUVRYR1dFV25OOXVLTjBwamtsZGxpZE5FbVktOElRdUpPMA?oc=5",
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMms1RVdiempjeEtIZG1jNDNTSm5ZOURZSXFpVlBSbXltVFZzYWpqN0VIYXNmV0p1eTJpT3IydEI1MmJVeTlFWjJVRTM3aWZnNHN3ZUJORQ?oc=5"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "YTN": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "동아일보": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2027-01-01T17:31+00:00"
+    }
+  }
 }
