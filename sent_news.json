@@ -1,12 +1,5 @@
 {
   "seen_links": [
-    "https://www.yna.co.kr/view/AKR20270101030200527",
-    "https://www.yna.co.kr/view/AKR20261231052700051",
-    "https://www.yna.co.kr/view/AKR20261231140900003",
-    "https://www.yna.co.kr/view/AKR20261231168700004",
-    "https://www.yna.co.kr/view/AKR20270101030100527",
-    "https://www.yna.co.kr/view/AKR20270101030000527",
-    "https://www.yna.co.kr/view/AKR20270101029900527",
     "https://www.yna.co.kr/view/AKR20270101029800527",
     "https://www.yna.co.kr/view/AKR20270101029700527",
     "https://www.yna.co.kr/view/AKR20270101029600527",
@@ -4999,7 +4992,14 @@
     "https://www.newsis.com/view/NISX20270102_0003932836",
     "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239193",
     "https://www.mk.co.kr/news/stock/12246771",
-    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239040"
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5239040",
+    "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/HUEJTZ6EHZBMTFMMUD6GM6S3BE/",
+    "https://www.chosun.com/jp/sports-jp/2027/01/02/6HDKEEL4C5BRRDPGQGR6FVXJJ4/",
+    "https://www.donga.com/news/Society/article/all/20270102/135305618/1",
+    "https://www.mk.co.kr/news/society/12248076",
+    "https://www.newsis.com/view/NISX20261229_0003926890",
+    "https://www.newsis.com/view/NISX20270102_0003932837",
+    "https://www.newsis.com/view/NISX20270102_0003932839"
   ],
   "initialized_feeds": [
     "조선일보",
