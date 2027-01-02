@@ -1,31 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919419&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.mk.co.kr/news/society/12247650",
-    "https://www.mk.co.kr/news/society/12247649",
-    "https://www.newsis.com/view/NISX20270101_0003932210",
-    "https://www.newsis.com/view/NISX20270101_0003932212",
-    "https://www.newsis.com/view/NISX20270101_0003932208",
-    "https://www.newsis.com/view/NISX20270101_0003932207",
-    "https://www.newsis.com/view/NISX20270101_0003932202",
-    "https://www.newsis.com/view/NISX20270101_0003932204",
-    "https://www.newsis.com/view/NISX20270101_0003932176",
-    "https://www.newsis.com/view/NISX20270101_0003932193",
-    "https://www.newsis.com/view/NISX20270101_0003932199",
-    "https://www.newsis.com/view/NISX20270101_0003932196",
-    "https://www.newsis.com/view/NISX20270101_0003932179",
-    "https://www.hankyung.com/article/202612313653i",
-    "https://www.hankyung.com/article/202612313642i",
-    "https://www.hankyung.com/article/202701014810i",
-    "https://www.hankyung.com/article/202612313521i",
-    "https://www.yna.co.kr/view/AKR20270101023952003",
-    "https://www.yonhapnewstv.co.kr/news/MYH20270101104005mrf",
-    "https://www.chosun.com/sports/sports_general/2027/01/01/HE3DAOBUGBSGGYTCMNSWIZDCGI/",
-    "https://www.yna.co.kr/view/AKR20270101028600083",
-    "https://www.yonhapnewstv.co.kr/news/AKR20270101104741j4l",
-    "https://www.yonhapnewstv.co.kr/news/MYH20270101104636wIG",
-    "https://www.yonhapnewstv.co.kr/news/MYH202701011046023RM",
-    "https://www.yna.co.kr/view/AKR20270101033900056",
     "https://www.yna.co.kr/view/AKR20270101033500009",
     "https://www.yna.co.kr/view/AKR20270101033200009",
     "https://www.yna.co.kr/view/AKR20270101032700001",
@@ -4999,7 +4973,33 @@
     "https://www.newsis.com/view/NISX20270102_0003932848",
     "https://www.newsis.com/view/NISX20270102_0003932818",
     "https://www.newsis.com/view/NISX20270102_0003932548",
-    "https://www.newsis.com/view/NISX20270103_0003932853"
+    "https://www.newsis.com/view/NISX20270103_0003932853",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKU2o3TFo3QlJXUHdOTW1lU0JvcTZ6R2xHblByenBOZFpsNS1RY3BMcUlsSnpRdUgzUDBUdVBXNEUzQzdtVHcya29zZnJ6MzJlOHVSMUdLTUdQaEt4YjRMT0VLSTBBUQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fRVVJVXhvVktmeWRhWEFycmFRRUtOU1dOMzBTR2wwRGI3eVp6MDViUVpCMERyX1Z3NGVrZWxyZ0dodUhDSm8wLUtsbWM5aGF2OUFqNWR3b1ZUTjA?oc=5",
+    "https://news.google.com/rss/articles/CBMiekFVX3lxTE5zT0FXR3d0Mmoydzk1OTNMOGdQZDZndEtpZi1BYldYb1BtamxldzRORjlCV0pvM1ZSNm5UQldJR1lvUGo5OTZqSU9xTVZlSnZ5R1N4RDc3T1g5cVk4X0RlYU1TOU1tYkp3QTR3NmhEa2RZT2d5VjhHSGZR0gF6QVVfeXFMT21IS2JiWVRqWGQxakhEdnQ1QXNtb0tIRU5uaWlNakNJUjc3SjRvT216N2JJUDR3UUp5c2F2Y2dJZGV4NE53NUo4ZFRWU0x0ZjRVT0txbnlxUGRLS2JGc0FGWGxVaDBvMmJDcmY2bFU3dTc5aURSY1lieUE?oc=5",
+    "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NME42RGFPVjlTNVdiZGc1RWlVb0xna1RjU1JtTnlxVUh0QXFkRVRRRm5UVkJuUHRsc0JIYzd4UElnUTN3UEJ3am9Fd0dNd3ZKSVNMQUt0QWdKMzVzUUZrSXQzUkwySl9fMndHamNQZTl1RzU0a1dGWjFLSQ?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BUGlzeUY3cDE3V1l5Yk44NF9Db2Z4RFJRTWlPWUlxX1ZMLTFpY24wN2lvWV8xYlhocHNCMjBwUm5SSGhGUjdWeWgyRm0zdjRlZjNoNG9RN2JPQUNhaWc?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5KR0JxYm9PNENNanZtTmx3VjMwdS0ySTM4bFBCR3NpTEYtUHBGVjlQUGFRTmdxVWdnTEFZQmNPRS1jdDNkNVkwYmRYTFpmSUJwT0ZLR0t4azM3c0M5ZkE?oc=5",
+    "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAxVk9mamtTZjZfcGtPRUJzVzd4SUxRUV9NTzlTakE0Vl9KWDY1dUNBT094LW9aeWNEcmVmRkFUWF9ZT3JHTXBnZ1d6eHdQeXM?oc=5",
+    "https://news.google.com/rss/articles/CBMiOkFVX3lxTE5oQy1ubXpQa2hIY3p3djFZc0ZkcTBsVGNiWEE4aVUwa1ZjUWR3cXVUenhGRHNNUklUckE?oc=5",
+    "https://www.yonhapnewstv.co.kr/news/MYH202701030028064Nw",
+    "https://www.yna.co.kr/view/AKR20270103000700071",
+    "https://www.yna.co.kr/view/AKR20270103000600071",
+    "https://www.yna.co.kr/view/AKR20270103000400071",
+    "https://www.yna.co.kr/view/AKR20270103000500071",
+    "https://www.yna.co.kr/view/AKR20270102063551082",
+    "https://www.chosun.com/entertainments/broadcast/2027/01/03/HE4TCYJXGYZGCZLFHE2TQNTBGM/",
+    "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/YFKU7H3M75HWXA6VFH6DUOPPPQ/",
+    "https://www.chosun.com/jp-entame/entame-topics/2027/01/02/UZVGCI3MHNEG3BKQLNNG6PO6UU/",
+    "https://www.donga.com/news/Inter/article/all/20270103/135305671/1",
+    "https://www.donga.com/news/Inter/article/all/20270102/135305647/1",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920557&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20270102_0003932735",
+    "https://www.newsis.com/view/NISX20270102_0003932578",
+    "https://www.newsis.com/view/NISX20270102_0003932554",
+    "https://www.newsis.com/view/NISX20270103_0003932857",
+    "https://www.mbn.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5239530",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvbFBqa1NNaG01V2Z3ck9TUDYxbk9vY0w2ZlZ1TUhmNXFab0llWFA2YzU1MzhOakJRRWlzRlVTX1Z6MXJyWC1tM0oxRUc2aUtMaHp6dXNuT2R3c01NclE?oc=5"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "조희대탄핵이유국회가설명해야대학가시국선언이어져kbs뉴스",
     "lh사장빚내서집살상황아냐주택공급속도",
     "이대통령한준호임명강행여야극한대치",
     "한준호임명에홍익표청문회불똥국민의힘전면보이콧kbs뉴스",
@@ -9031,7 +9030,8 @@
     "與보수野가상李대통령탄핵안에매우부적절비판",
     "코스피8000다시갈까2분기삼성전자하이닉스실적에달렸다",
     "지난해수도권아파트값상승률톱10중9곳이경기동탄25껑충",
-    "올해코스피상고전망7000선돌파열쇠는1월실적"
+    "올해코스피상고전망7000선돌파열쇠는1월실적",
+    "국회탄핵소추단대리인단과함께기자간담회ytn"
   ],
   "opinion_date": "2027-01-02",
   "seen_opinion_links": [
@@ -9118,37 +9118,7 @@
     "https://www.hankyung.com/article/2027010152421"
   ],
   "feed_health": {
-    "KBS": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "MBC": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "YTN": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "채널A": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "중앙일보": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
     "중앙일보 경제": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "동아일보": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "한국경제 경제": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "한국경제 증권": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "한국경제 부동산": {
-      "failing_since": "2027-01-02T15:15+00:00"
-    },
-    "한국경제 정치": {
       "failing_since": "2027-01-02T15:15+00:00"
     }
   }
