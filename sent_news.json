@@ -1,22 +1,5 @@
 {
   "seen_links": [
-    "https://www.chosun.com/politics/assembly/2027/01/01/FH3SMXFRZ5GUPM7ZU4ZVWHJCYU/",
-    "https://www.chosun.com/national/court_law/2027/01/01/MKHDDNQCYNBBNPWR3XCA4VZCRM/",
-    "https://www.chosun.com/economy/industry-company/2027/01/01/INVGRRPGL5HKXG53HPD5WV7WGM/",
-    "https://www.chosun.com/economy/tech_it/2027/01/01/PIK55YC5KNDEJHYZJQFPVQXR24/",
-    "https://www.chosun.com/culture-life/culture_general/2027/01/01/2QRRT7WBZFBLDLQSVIPQHLRJ5Q/",
-    "https://www.chosun.com/national/transport-environment/2027/01/01/MYT7U27GBZGPXF5H5AUYWKPBFM/",
-    "https://www.chosun.com/national/court_law/2027/01/01/43E5ALFDHVG2LCT7WOHRRWBE2Q/",
-    "https://www.chosun.com/politics/diplomacy-defense/2027/01/01/XOHSEJVC2FDQTFZUUWVW7NRHIM/",
-    "https://www.chosun.com/national/regional/2027/01/01/2OWDJ5RPKVF4XESOXGIRXJQKYU/",
-    "https://www.chosun.com/national/national_general/2027/01/01/E4GYXA6NCZFXZNMR3JQNUUH3W4/",
-    "https://www.chosun.com/national/national_general/2027/01/01/YBOTHLTFEREGRBNX5LVH32OBLU/",
-    "https://www.chosun.com/international/international_general/2027/01/01/TEX7IN4XZ5F4XAYI2E5HG2EVDM/",
-    "https://www.chosun.com/entertainments/music/2027/01/01/MJRTKNBRMQ2DKOJZGQ2WGZJVME/",
-    "https://www.chosun.com/international/international_general/2027/01/01/ITPUPJXHERASHISFPZ2N433HKU/",
-    "https://www.chosun.com/economy/2027/01/01/UB2OJ4ZZCBF3NHDIHKOGQ3WT7M/",
-    "https://www.chosun.com/national/education/2027/01/01/UPYYD3IKGZDBXGWXM2PZHJ642M/",
-    "https://www.chosun.com/national/people/2027/01/01/P4N2FDRHSZHZLNL4E3EYNABEFQ/",
     "https://www.chosun.com/national/welfare-medical/2027/01/01/DAGYV6UZHVE6RLVLPKF3WGELCM/",
     "https://www.chosun.com/culture-life/culture_general/2027/01/01/BZFNRSLJUNGSJLHUB3776PXSEU/",
     "https://www.chosun.com/economy/science/2027/01/01/PBMK6IITUNEO3PYBBXMXNIIXWM/",
@@ -4999,7 +4982,24 @@
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920227&plink=RSSLINK&cooper=RSSREADER",
     "https://www.newsis.com/view/NISX20270102_0003932643",
     "https://www.newsis.com/view/NISX20270102_0003932646",
-    "https://www.newsis.com/view/NISX20270102_0003932644"
+    "https://www.newsis.com/view/NISX20270102_0003932644",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LbWpQeEJUUDJHaFdJMjF6V04tcVRrMjlaYlBfSDctaGRyMDh3VWhNOFotNERyb0p4c1pRLUNtclpTNkhScXM4bDBRSWZYQWEyMFZsS3cyUDJiVW9KRzc2LXVDU2w0Zw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqN3hwWjJxbzVaWE82eVI0MzB4M1k5S2NpNkhGMG1nNkxiSGtEWk8xaURSZldRV0tEenV4dGVJS3ZVbUJFSEw4enpzbGF1dEljZUVUTGJybkExTDBibG1SV1pSZnJTZw?oc=5",
+    "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByWXJVTFlqOE52MXdGNmI3X2p5Wk5sNEx4a3N4TEJsbE1TR09TN1lPRklKVlZEQ0l0RkoxeU9sNXQ2ekxOSEUtb1B3RDdyWFMxbG0yVDlyendQM0x5TjRUcWw4bV9udw?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yVC1oUTVKVWtfdWVRZVRfcjBwdGZYbHFhVWRMdVU2UzhtTHJ2a2hkUl9fOVUtZ1RWSnRBX3g4VGtGQ3NpMi15UTlMOGtCSjlVTHJhS2xPaTZTWWltTUdaNWx6cXhMeDlCVG5CNVhUNA?oc=5",
+    "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhS1pXaTNPYTNKUE9YWk9SbU5HbVhuSGpid2EwRmUzbnhPSWdGQVFXT05CQjNERnBVMDhINEdzaTB6Q1pXZV9PRkpQb05iVVhKMEQwSXdrcTFKbG5uTFBMdjhTcWVsVG5pTmdlWXpKcw?oc=5",
+    "https://news.google.com/rss/articles/CBMiXkFVX3lxTE15VkRfcG1oQ1k3Qmp2Y3duRUJEOW5VMVpmSkhHWmtxc1ZiOHRkWXJvYzhYSTZUcHVfZWY2WlpkUHczZW9RQ3YxZXJ5NlVDS0gtclUyeTZNRFQ4cEhNaXc?oc=5",
+    "https://www.yna.co.kr/view/AKR20270102041200099",
+    "https://www.yna.co.kr/view/AKR20270102040200075",
+    "https://www.yna.co.kr/view/AKR20270102041000065",
+    "https://www.chosun.com/international/international_general/2027/01/02/Y2WDRBOFAFAY3H3K3KABEE52XI/",
+    "https://www.chosun.com/sports/football/2027/01/02/GRSGMNDBHE3TQODCGBQTOODEHA/",
+    "https://www.chosun.com/sports/basketball/2027/01/02/MVTDCMZXGFQTEMRWGBTGCNJWMU/",
+    "https://www.chosun.com/entertainments/music/2027/01/02/G42DIZJSMM3DSYLFGVQWKZJYMM/",
+    "https://www.chosun.com/jp/politics-national-jp/2027/01/02/RCE7QRM57FGXDKASSDAR6VO5CU/",
+    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920217&plink=RSSLINK&cooper=RSSREADER",
+    "https://www.newsis.com/view/NISX20270102_0003932649",
+    "https://www.newsis.com/view/NISX20270102_0003932638"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -9131,6 +9131,12 @@
     },
     "한국경제 정치": {
       "failing_since": "2027-01-02T03:22+00:00"
+    },
+    "채널A": {
+      "failing_since": "2027-01-02T03:30+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2027-01-02T03:30+00:00"
     }
   }
 }
