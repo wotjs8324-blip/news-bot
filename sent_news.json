@@ -1,15 +1,5 @@
 {
   "seen_links": [
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919444&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919364&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919366&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919429&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919434&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919437&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919439&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919448&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919459&plink=RSSLINK&cooper=RSSREADER",
-    "https://news.sbs.co.kr/news/endPage.do?news_id=N1008919450&plink=RSSLINK&cooper=RSSREADER",
     "https://www.mk.co.kr/news/economy/12246818",
     "https://www.mk.co.kr/news/economy/12246817",
     "https://www.mk.co.kr/news/economy/12246815",
@@ -4999,7 +4989,17 @@
     "https://www.chosun.com/international/international_general/2027/01/03/MEYGEMTCMMZTCM3GGM3DGNJWG4/",
     "https://www.chosun.com/jp/international-jp/2027/01/03/LJEVV7N6IVHSZN7XCQF2ZKCERQ/",
     "https://news.sbs.co.kr/news/endPage.do?news_id=N1008920575&plink=RSSLINK&cooper=RSSREADER",
-    "https://www.newsis.com/view/NISX20270103_0003932865"
+    "https://www.newsis.com/view/NISX20270103_0003932865",
+    "https://www.yna.co.kr/view/AKR20270103003000109",
+    "https://www.yna.co.kr/view/AKR20270102063552082",
+    "https://www.yna.co.kr/view/AKR20270103002400071",
+    "https://www.chosun.com/international/us/2027/01/03/2ZX2S5OXW5F55H3JXRY6RPI5YY/",
+    "https://www.chosun.com/jp/international-jp/2027/01/03/QVQF2ERGJVAEDAXYOQZHHQT7NI/",
+    "https://www.donga.com/news/Inter/article/all/20270103/135305699/1",
+    "https://www.newsis.com/view/NISX20270102_0003932593",
+    "https://www.newsis.com/view/NISX20270103_0003932877",
+    "https://www.newsis.com/view/NISX20270103_0003932875",
+    "https://www.newsis.com/view/NISX20261231_0003930744"
   ],
   "initialized_feeds": [
     "조선일보",
@@ -5032,7 +5032,6 @@
     "한국경제 정치"
   ],
   "seen_title_keys": [
-    "이대통령한준호임명강행여야극한대치",
     "한준호임명에홍익표청문회불똥국민의힘전면보이콧kbs뉴스",
     "총학생회협회헌재탄핵심판독립적이고공정해야",
     "남해고속도로화물차추돌등교통사고잇따라3명사망ytn",
@@ -9031,7 +9030,8 @@
     "지난해수도권아파트값상승률톱10중9곳이경기동탄25껑충",
     "올해코스피상고전망7000선돌파열쇠는1월실적",
     "국회탄핵소추단대리인단과함께기자간담회ytn",
-    "월500벌어도돈안모이는결정적이유는소비인플레이션과허세"
+    "월500벌어도돈안모이는결정적이유는소비인플레이션과허세",
+    "노인은예금이자로웃고청년은대출빚에운다日금리인상의민낯"
   ],
   "opinion_date": "2027-01-02",
   "seen_opinion_links": [
@@ -9117,5 +9117,30 @@
     "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9CMms1RVdiempjeEtIZG1jNDNTSm5ZOURZSXFpVlBSbXltVFZzYWpqN0VIYXNmV0p1eTJpT3IydEI1MmJVeTlFWjJVRTM3aWZnNHN3ZUJORQ?oc=5",
     "https://www.hankyung.com/article/2027010152421"
   ],
-  "feed_health": {}
+  "feed_health": {
+    "KBS": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "YTN": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "중앙일보": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "중앙일보 경제": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "한국경제 경제": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "한국경제 증권": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "한국경제 부동산": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    },
+    "한국경제 정치": {
+      "failing_since": "2027-01-02T18:01+00:00"
+    }
+  }
 }
